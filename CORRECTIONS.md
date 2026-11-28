@@ -27811,3 +27811,9 @@ deleting and report how many days were removed.
 - MARKETS: Nov 27 closes re-confirmed by search (AP via KSL/BNN; StockAnalysis): S&P 500 7,297.49 (+114.71), Dow 50,774.94, Nasdaq 24,129.50; weekly +5.6%, best since April 2025. Editorial unchanged.
 - CYBER: SecurityWeek (Nov 26) re-fetched — CISA set Nov 28 for four MiCollab flaws and Dec 9 for the fifth (133311), consistent with page. NEW card: myColorado breach (SecurityWeek Nov 27: ~100,000 potentially affected, ~2.1M users, docs in "myCards and Documents", no payment data, notifications from Nov 27). SAP card extended with SecurityWeek/Handelsblatt detail (signing keys replaced, GitHub access limited, automated dev ops suspended; no report of tampered code reaching customers). cisa.gov alert page returned CLIENT_ERROR on direct fetch.
 - New tags: myColorado (New). Cook County "New" tag removed (was in the 1405 snapshot).
+
+## Run log — added 2026-11-28 (Saturday, AFTERNOON EDITION, archive stamp 2026-11-28-1504, ~3:04 PM ET; markets CLOSED for the weekend)
+- MMA: ESPN champions page FETCHED ~3:04 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag keep 2, Harrison 1, Silva 0, Dern 1). Rail: newest items still Ulberg/Stirling (2d) and Smith charges dropped (2d). "UFC news November 28 2026" search: no dated items. Octagon unchanged; check-time updated.
+- MARKETS: weekend, no session. Week-ahead search (Nov 30 2026) returned only prior-year/undated items. Closes and editorial unchanged (rest on verified Nov 27 entries).
+- CYBER: KEV search newest dated batch = Nov 18, older than the Nov 25 batch on page; breach/ransomware search found nothing dated Nov 28. No new verified items. Unchanged.
+- New tags: myColorado "New" tag removed (in the 1435 snapshot). No New items this edition.
