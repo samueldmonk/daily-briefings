@@ -27823,3 +27823,9 @@ deleting and report how many days were removed.
 - MARKETS: weekend, no session. Week-ahead (Nov 30 2026) and Nov 27 close searches returned only prior-year/undated items; nvdaily AP URL not in provenance. Closes and editorial unchanged (rest on verified Nov 27 entries).
 - CYBER: KEV search newest dated batch = Nov 18, older than the Nov 25 batch on page; breach/ransomware search found nothing dated Nov 28 (newest BlackFog Nov 5). Mitel MiCollab CVE-2026-133323 search: stack.watch confirms the CVE (MiCollab AWV <=10.3.0.18, published Nov 19); deadline rests on prior THN/SecurityWeek entries. SecurityWeek URL not in provenance this run. Unchanged.
 - New tags: none.
+
+## Run log — added 2026-11-28 (Saturday, AFTERNOON EDITION, archive stamp 2026-11-28-1604, ~4:04 PM ET; markets CLOSED for the weekend)
+- MMA: ESPN champions page FETCHED ~4:05 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag keep 2, Harrison 1, Silva 0, Dern 1). Rail: newest items still Ulberg/Stirling (2d) and Smith charges dropped (2d). "UFC news November 28 2026" search: no dated items. Octagon unchanged; check-time updated.
+- MARKETS: weekend, no session. Week-ahead (Nov 30 2026) and Nov 27 close searches returned only prior-year/undated items. Closes and editorial unchanged (rest on verified Nov 27 entries).
+- CYBER: KEV search newest dated batch = Nov 18, older than the Nov 25 batch on page; breach/ransomware search found nothing dated Nov 28 (newest BlackFog Nov 5). No new verified items. Unchanged.
+- New tags: none.
