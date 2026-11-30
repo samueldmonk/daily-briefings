@@ -27993,3 +27993,13 @@ deleting and report how many days were removed.
 - After-Hours section: replaced stale Friday early-close note; no sourced Nov 30 post-close movers found.
 - CYBER: NEW CISA alert Nov 30 "Adds Two Known Exploited Vulnerabilities" (cisa.gov fetch failed; title via search). Per KEV entries quoted by ZeroHour (fetched): Rejetto HFS CVE-2026-61500 (weak PRNG → admin cookie forgery → code exec), due **Dec 3, 2026**; TYPO3 CMS CVE-2026-125160 (info disclosure of upload paths/URLs, possible XSS), due **Dec 14, 2026**. CVSS for both NOT verified at vendor/NVD (ZeroHour shows 9.3 / 6.3 — not published). Ransomware use: unknown.
 - MMA: ESPN champions page fetched ~4:10 PM ET — all 11 belts match the board (Gane 1 defence; Van 1 on ESPN = known lag, board keeps 2).
+
+## Run log — added 2026-11-30 (Monday, AFTERNOON EDITION, archive stamp 2026-11-30-1636, ~4:35 PM ET run; markets CLOSED)
+- MARKETS (OFFICIAL CLOSE, verified): S&P 500 7,344.70 (+47.21, +0.65%), Dow 50,823.73 (+48.79, +0.10%), Nasdaq Comp 24,479.21 (+1.45%; +349.71 computed) — search-indexed close coverage, corroborated by Kiplinger (Karee Venema, published 4:09 PM ET, fetched: 50,823 / 7,344 / 24,479; +0.1% / +0.7% / +1.5%). All consistent with Fri closes 7,297.49 / 50,774.94 / 24,129.50. The 4:05 PM run's unverified "S&P 7,365.23 / Nasdaq 24,543.91" figures were WRONG — never publish them.
+- November (Dow Jones Market Data via Kiplinger): Dow −1.8%, S&P −3.1%, Nasdaq −3.8%; most volatile month since April 2025; Nasdaq was off >11% for the month on Nov 20. Another outlet reports Dow −1.5% / S&P −2.8% / Nasdaq −3.5% — Kiplinger's DJMD figures published, attributed.
+- Kiplinger closing movers: ANT +15.9% (safety principles; next-model pretraining delayed to at least January), PANW +10.1%, NET +11.8% (AI-breaks-encryption speculation), NVDA +1.4%, GOOGL +7.4%, AVGO +3.8%, GEV +5.6%, LOW +0.09% (Morgan Stanley Fresh Money Buy List; Wilson "it's go time").
+- After hours: no sourced post-close Nov 30 moves found; Rubrik scheduled to report after the bell (Benzinga preview snippet) — no reaction published.
+- FIX: Calendar note labeled Friday Nov 27's items ("stocks close 1 PM ET") as "Today" — relabeled "Friday (Nov 27)".
+- MMA: ESPN champions page fetched ~4:35 PM ET — all 11 belts match the board (Gane 1 defence; Van 1 on ESPN = known lag, board keeps 2). No dated Nov 30 UFC news.
+- CYBER: no KEV alert newer than the Nov 30 Rejetto/TYPO3 pair found (cisa.gov catalog page served a stale 2025 cache). No new dated breach items. Rejetto/TYPO3 New tags cleared.
+- New tags: close paragraph + ANT/cyber/GOOGL/NVDA cards (markets). All prior New tags cleared.
