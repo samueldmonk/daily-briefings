@@ -28015,3 +28015,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~5:35 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag keep 2, Harrison 1, Silva 0, Dern 1). No dated Nov 30 UFC news.
 - CYBER: no KEV alert newer than the Nov 30 Rejetto/TYPO3 pair found; no new dated breach items. Unchanged.
 - New tags: Rubrik/Vaxcyte after-hours lead paragraph + RBRK/PCVX after-hours cards. Bloom New tags cleared (carried from prior edition).
+
+## Run log — added 2026-11-30 (Monday, AFTERNOON EDITION, archive stamp 2026-11-30-1804, ~6:05 PM ET run; markets CLOSED — final run of the day)
+- MARKETS: after-hours search this run surfaced no new dated Nov 30 movers beyond those already published (CNBC live-blog snippet again: Bloom Energy up >6% after hours; Okta ~6% still NOT published, session unclear). Undated listings (Investing.com gainers page, StockMarketWatch) NOT used. Page content unchanged.
+- MMA: ESPN champions page fetched ~6:05 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag keep 2, Harrison 1, Silva 0, Dern 1). No dated Nov 30 UFC news.
+- CYBER: no KEV alert newer than the Nov 30 Rejetto/TYPO3 pair found; no new dated breach items. Unchanged.
+- New tags: none changed (no new items this run).
