@@ -27975,3 +27975,9 @@ deleting and report how many days were removed.
 - FIX: Chart of the Day still showed Friday's SanDisk (stale) — switched to SMMT (Summit, today's biggest named mover).
 - Search snippet claimed "no source calls this November the worst since 2008" — Reuters 12:13 PM (fetched prior run) does; kept, attributed.
 - New tags: AP noon paragraph + SMMT, storage, retail cards. ~12:30 PM paragraph, LIND and ANT card New tags cleared.
+
+## Run log — added 2026-11-30 (Monday, MIDDAY EDITION, archive stamp 2026-11-30-1249, ~12:47 PM ET run; markets OPEN)
+- MARKETS: No index read later than MarketScreener's 12:34 PM S&P quote / AP's noon read was retrievable (Yahoo board still 12:02:57 PM; MarketScreener index page served Friday cache; CNBC live blog fetch failed). ADDED on top of the concurrent 12:48 PM refresh: CoinDesk live blog (12:19 PM EST, fetched): Nasdaq +1.3%, S&P 500 +0.7% just after noon, both session highs; Anthropic +11.8%; Micron, Broadcom, Dell among names up >5%; Walmart, Costco, J&J lower; TeraWulf +12%, IREN +9%, Cipher Mining +11%, Hut 8 +9%; bitcoin near $59,000.
+- MMA: ESPN champions page fetched ~12:45 PM ET — all 11 belts match the board (Gane 1 defence; Van 1 defence on ESPN = known lag, board keeps 2).
+- CYBER: no KEV alert newer than Nov 27 found; GeoServer + Drupal Nov 30 due dates stand.
+- PROCESS: a concurrent run pushed at 12:48 PM; `git pull --rebase -X ours` kept ITS wallstreet page/archive.html (in a rebase "ours" = upstream). Changes were re-applied on top in a follow-up commit.
