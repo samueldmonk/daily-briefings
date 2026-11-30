@@ -27943,3 +27943,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~10:35 AM ET — all 11 belts match the board (Van 1 defence on ESPN = known lag, board keeps 2). "UFC news November 30 2026": no dated items.
 - New tags: Drupal 136716 (cyber), TipRanks ~9:50 paragraph + Targa card (markets). The ~10 AM paragraph's New tag cleared.
 - /tmp/h_2 holds a stale non-writable helper from an earlier run that EXECUTES if you heredoc to /tmp/h_$$ — always use mktemp -d.
+
+## Run log — added 2026-11-30 (Monday, MORNING EDITION, archive stamp 2026-11-30-1146, ~11:05 AM ET data; markets OPEN)
+- MARKETS (~11 AM): Yahoo Finance quote board "As of 11:02 AM EST": S&P 500 +0.35% (+25.20), Dow +0.07% (+36.22), Nasdaq Comp +0.81% (+195.69), Russell 2000 −0.34%; 10-yr 4.976%; VIX 23.30 (−2.14%); Jan WTI $84.21 (+1.36%); bitcoin −1.96%. Yahoo live blog (Ines Ferré): software stocks (CRM, NOW, ADBE, TEAM, WDAY, INTU) fell after Anthropic CEO Dario Amodei's blog post on replacing third-party dependencies with internally built software; CRM −1.30% at 11:02. Morgan Stanley (Michael Wilson) "buy stocks now" note. 24/7 Wall St. (published 11:19 AM ET, ETF data as of 10:52): Morgan Stanley named Broadcom top semi pick replacing Nvidia; AVGO +4%, NVDA −~1%, AMD +1%. A noon-hour index read was searched at ~11:46 AM and not found — headline stays "as of ~11 AM".
+- MMA: ESPN champions page fetched this run — all 11 belts match the board (Van 1 defence on ESPN = known lag, board keeps 2). No new dated items.
+- CYBER: no KEV alert newer than Nov 27 found; GeoServer + Drupal Nov 30 due dates stand. No new dated breach items; Drupal New tags cleared.
+- New tags: ~11 AM paragraph, Broadcom card, software card (markets). Prior New tags cleared.
