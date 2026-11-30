@@ -27968,3 +27968,10 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~12:40 PM ET — all 11 belts match the board (Gane 1 defence; Van 1 defence on ESPN = known lag, board keeps 2). No dated Nov 30 UFC news.
 - CYBER: no KEV alert newer than Nov 27 found; GeoServer + Drupal Nov 30 due dates stand. Jagex/RuneScape breach seen only in an aggregator snippet (mezha.net fetch failed; follow-up search found no confirmation) — NOT published.
 - New tags: ~12:30 PM paragraph, Lindblad card, Anthropic card (markets). ~12 PM paragraph, memory-chip and First Citizens card New tags cleared.
+
+## Run log — added 2026-11-30 (Monday, MIDDAY, Wall Street hourly refresh only, archive stamp 2026-11-30-1248; markets OPEN)
+- MARKETS: No index read later than MarketScreener's 12:34 PM S&P (+0.58%) retrievable — Yahoo board still stamped 12:03 PM; MarketScreener S&P index page served stale pre-market cache; CNBC live blog fetch failed. Headline/freshness stay "as of ~12:34 PM ET".
+- ADDED: AP (Stan Choe) noon-ET edition via WDIO (fetched): S&P +0.5%, Nasdaq +1%, Dow +41 pts (+0.1%); WDC +9.6%, STX +9.4%, ANT +9.9%, MU +7.3%, AVGO +4.9%; NVDA fell >2% then +0.6%; Summit Therapeutics +93.3% (10:15 AM edition: +74.6%); WMT −3.2%, BBY −1%, M +1.1%, AMZN +0.9%; Brent +0.8% 1.54; 10-yr 4.96%. TECHi (11:46 AM data): NVDA 50.06 −0.3%; ten AI hardware peers +4.1% avg. Nvidia direction differs by source/time — page says so.
+- FIX: Chart of the Day still showed Friday's SanDisk (stale) — switched to SMMT (Summit, today's biggest named mover).
+- Search snippet claimed "no source calls this November the worst since 2008" — Reuters 12:13 PM (fetched prior run) does; kept, attributed.
+- New tags: AP noon paragraph + SMMT, storage, retail cards. ~12:30 PM paragraph, LIND and ANT card New tags cleared.
