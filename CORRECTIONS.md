@@ -28009,3 +28009,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~5:05 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag keep 2, Harrison 1, Silva 0, Dern 1). No dated Nov 30 UFC news.
 - CYBER: no KEV alert newer than the Nov 30 Rejetto/TYPO3 pair found. Unchanged.
 - New tags: Bloom lead paragraph, Bloom mover card, Bloom after-hours card (markets). Closing-day mover New tags cleared.
+
+## Run log — added 2026-11-30 (Monday, AFTERNOON EDITION, archive stamp 2026-11-30-1734, ~5:35 PM ET run; markets CLOSED)
+- MARKETS (after hours): Investing.com "After-Hours Movers: BE, RBRK, PCVX" (Louis Juricic, published 4:44 PM, updated 4:46 PM ET Nov 30, fetched in full): Rubrik −10% after hours despite fiscal Q3 beat-and-raise (adj. EPS $0.27 vs $0.08 consensus; revenue $461.5M; Q4 rev guide $456–458M; FY27 adj. EPS raised to $0.70–0.72); Bloom Energy +7.5% in extended trading; Vaxcyte +20% after hours ahead of Dec 1, 8:00 AM ET VAX-31 infant Phase 2 topline call. Other outlets put Rubrik's AH drop at ~8.4% (Benzinga snippet; fetch failed) to 13.7% — Investing.com's fetched 10% published, attributed; AH moves are point-in-time. Okta "+6%" (CNBC snippet) still NOT published (session unclear).
+- MMA: ESPN champions page fetched ~5:35 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag keep 2, Harrison 1, Silva 0, Dern 1). No dated Nov 30 UFC news.
+- CYBER: no KEV alert newer than the Nov 30 Rejetto/TYPO3 pair found; no new dated breach items. Unchanged.
+- New tags: Rubrik/Vaxcyte after-hours lead paragraph + RBRK/PCVX after-hours cards. Bloom New tags cleared (carried from prior edition).
