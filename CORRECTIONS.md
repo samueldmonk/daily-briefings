@@ -27924,3 +27924,9 @@ deleting and report how many days were removed.
 - CYBER: UK DWP confirmed a cyberattack (JournalArta, Nov 28, fetched): State Pension/UC/PIP portals and Tell Us Once offline; ~2.5m regular payments/day continue; department says personal data not compromised; NCSC + GCCC investigating; ICO in contact. Added (New). No KEV batch newer than Nov 27; GeoServer Nov 30 due date stands.
 - MMA: ESPN champions page fetched ~9:05 AM ET — all 11 belts match the board (Van 1 defence on ESPN = known lag, board keeps 2). No dated Nov 30 UFC news.
 - New tags: DWP card (cyber), 8 AM futures paragraph (markets). Prior New tags cleared.
+
+## Run log — added 2026-11-30 (Monday, MORNING EDITION, archive stamp 2026-11-30-0935, ~9:35 AM ET; markets OPEN)
+- MARKETS (opening minutes): Yahoo Finance quote board read ~9:35 AM ET ("U.S. markets close in 6h 30m"): S&P 500 +0.58% (+42.56), Dow +0.50% (+255.12), Nasdaq Comp +0.77% (+186.37) — points consistent with AP Friday closes; Russell 2000 +1.71%; 10-yr 4.939%; VIX 23.70 (−0.46%); Jan WTI $84.56 (+1.78%); gold −0.88%; bitcoin −0.92%. Quote chips on same page: MRVL +6.87%, CRM −0.84% (instant not stamped — published as "about"). WLFI token −67% over 72 hrs, USD1 low $0.95 Sat → $0.99 (Yahoo live blog, David Hollerith). Levels NOT published in editorial (scorecard only).
+- MMA: ESPN champions page fetched ~9:35 AM ET — all 11 belts match the board (Van 1 defence on ESPN = known lag, board keeps 2). No new verified UFC items; Dec 5 Riyadh card unchanged (Pinto–Spivac stays REMOVED per 0806 entry even though stale listings still show it).
+- CYBER: no KEV batch newer than Nov 27 found; GeoServer Nov 30 due date stands. DWP card's "New" tag cleared (was in 0905 snapshot).
+- New tags: Opening-bell paragraph + Marvell mover card (markets). Prior New tags cleared.
