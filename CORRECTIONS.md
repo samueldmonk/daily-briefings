@@ -27949,3 +27949,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched this run — all 11 belts match the board (Van 1 defence on ESPN = known lag, board keeps 2). No new dated items.
 - CYBER: no KEV alert newer than Nov 27 found; GeoServer + Drupal Nov 30 due dates stand. No new dated breach items; Drupal New tags cleared.
 - New tags: ~11 AM paragraph, Broadcom card, software card (markets). Prior New tags cleared.
+
+## Run log — added 2026-11-30 (Monday, MIDDAY EDITION, archive stamp 2026-11-30-1157, ~11:45 AM ET data; markets OPEN)
+- MARKETS (~11:45 AM): The Canadian Press via BNN Bloomberg (published 11:43 AM ET, fetched): Dow +91.52 at 50,866.46, S&P 500 +41.14 at 7,338.63, Nasdaq Comp +283.67 at 24,413.17 — all three consistent with Friday closes (50,774.94 / 7,297.49 / 24,129.50); % moves (≈+0.18% / +0.56% / +1.18%) COMPUTED from those and labeled as such. Jan crude +89c at $83.97; Feb gold −$5.10 at $3,663.40; C$ 70.03 US cents (vs 70.19 Fri). Yahoo live-blog URL not fetchable this run (provenance block) — not re-read.
+- CYBER: Reykjavík City cyberattack — experts (via RÚV) say attackers likely sought to deploy ransomware; stopped before data were encrypted; services disconnected; City, Syndis and CERT-IS responding; no attribution (Iceland Review, Nov 30, fetched). Added (New). No KEV alert newer than Nov 27 found; GeoServer + Drupal Nov 30 due dates stand.
+- MMA: ESPN champions page fetched ~11:55 AM ET — all 11 belts match the board (Van 1 defence on ESPN = known lag, board keeps 2). No new dated UFC items.
+- New tags: ~11:45 AM paragraph (markets), Reykjavík card (cyber). ~11 AM paragraph, Broadcom and software card New tags cleared.
