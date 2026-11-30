@@ -28003,3 +28003,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~4:35 PM ET — all 11 belts match the board (Gane 1 defence; Van 1 on ESPN = known lag, board keeps 2). No dated Nov 30 UFC news.
 - CYBER: no KEV alert newer than the Nov 30 Rejetto/TYPO3 pair found (cisa.gov catalog page served a stale 2025 cache). No new dated breach items. Rejetto/TYPO3 New tags cleared.
 - New tags: close paragraph + ANT/cyber/GOOGL/NVDA cards (markets). All prior New tags cleared.
+
+## Run log — added 2026-11-30 (Monday, AFTERNOON EDITION, archive stamp 2026-11-30-1705, ~5:05 PM ET run; markets CLOSED)
+- MARKETS: Bloom Energy (BE) +18.7%, top S&P 500 gainer, rally concentrated in final hour after Bloomberg reported SpaceX plans ~4.3 GW of Bloom fuel cells at a Starbase, Texas AI data center (TCEQ air-quality permit application filed Nov 13; first public SpaceX–Bloom link; no contract terms). Earlier +6.7% on UBS Buy reiteration after an 18% four-week drop. Sources fetched: TokenPost (Enna Lee, 4:30 PM ET), Investing.com (Louis Juricic). After hours: CNBC live blog (search snippet; direct fetch client error) reported BE up >6% after hours — published, attributed to CNBC. Okta "+6%" in the same snippet NOT published (session unclear). Rubrik: no Nov 30 results/reaction found — not published.
+- MMA: ESPN champions page fetched ~5:05 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag keep 2, Harrison 1, Silva 0, Dern 1). No dated Nov 30 UFC news.
+- CYBER: no KEV alert newer than the Nov 30 Rejetto/TYPO3 pair found. Unchanged.
+- New tags: Bloom lead paragraph, Bloom mover card, Bloom after-hours card (markets). Closing-day mover New tags cleared.
