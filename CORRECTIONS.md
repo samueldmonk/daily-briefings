@@ -28080,3 +28080,8 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert or dated breach newer than prior runs found (Osaki Electric / KillSec items seen only in a Nov aggregator summary — not published). Unchanged.
 - MMA: ESPN champions page fetched ~2:35 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). No dated Dec 1 UFC news. Unchanged.
 - New tags: crypto-miners card. 2:04 PM read / OpenAI New tags cleared.
+
+## Run log — added 2026-12-01 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-01-1507, ~3:05 PM ET run; markets OPEN)
+- MARKETS: Yahoo Finance live blog re-fetched — board STILL cached at "As of 2:04:02 PM EST" (close in 1h 56m); headline now "Dow, S&P 500, Nasdaq rise as oil prices jump, Jensen Huang testifies in D.C." No later timestamped index read verifiable (searches returned only midday reads; CNBC Dec 1 movers page client error). Editorial unchanged; Lead note relabeled Afternoon Edition. Crypto-miners New tag cleared.
+- MMA (ESPN, fetched): champions page ~3:05 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). NEW: Sho Sekihara (35, flyweight, 14-6) died Nov. 29 from head injuries after a slam KO by Takumi Hamada at Rizin 55, Tokyo, Nov. 8 (his Rizin debut); Rizin announced Tuesday, independent committee to investigate (ESPN, Dec 1 1:06 PM ET). NEW: Mirko "Cro Cop" Filipovic (38-11-2), 52, retired 2019 after a stroke, faces Hatef Moeil (17-5) Feb. 6, SAP Garden, Munich, for Fight Nation Championship (ESPN, Okamoto, Dec 1 10:02 AM ET). Both added to Around the Sport with New tags.
+- CYBER: no KEV alert or dated breach newer than prior runs found. Unchanged.
