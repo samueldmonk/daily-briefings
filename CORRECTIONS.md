@@ -28099,3 +28099,8 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert newer than Nov 30 found; no new dated breach. Unchanged.
 - MMA: ESPN champions page fetched ~4:55 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). Unchanged; Sekihara/Cro Cop New tags cleared.
 - New tags: chips/correction lead paragraph, closing-movers card, Fed-odds radar bullet. All prior New tags cleared.
+
+## Run log — added 2026-12-01 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-01-1705, ~5:05 PM ET run; markets CLOSED)
+- AFTER HOURS (Investing.com "After-Hours Movers: GTLB, MDB, OKTA, NTAP, MRVL, CRDO", published 4:28 PM ET, fetched): GTLB +22% (Q3 EPS $0.24 vs $0.20, rev $293.6M vs $282.25M, FY27 guide raised); MDB −4%; OKTA −8%; NTAP +3% (FQ2 EPS $2.84 vs $2.60, rev $2.30B vs $2.10B); MRVL −4%; CRDO −6% (FQ2 EPS $1.36 vs $1.29, rev $540.2M vs $531.84M). MDB now published as a 4%–7%+ range (earlier Investing.com piece said >7%). ⚠ A search summary attributed to CNBC said MDB >8%, NTAP ~−1%, MRVL ~−2% — CNBC Dec 1 movers page returned client error, NOT fetched; NTAP card labelled "early read only". 
+- CYBER: no KEV alert dated Dec 1 found; no new dated breach. Unchanged. MMA: ESPN champions page fetched ~5:05 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). Unchanged.
+- New tags: GTLB/NTAP/CRDO after-hours cards. All prior New tags cleared.
