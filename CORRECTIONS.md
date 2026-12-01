@@ -28062,3 +28062,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert newer than Nov 30 found; Operation Endgame Gootloader/CastleRAT/StealC is a Nov 12 item (not new); "Entra Connect Health breach" traced only to a Sept 3 Cymulate research post — NOT published as a breach. Unchanged.
 - MMA: ESPN champions page fetched ~1:00 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). Unchanged.
 - New tags: 12:00 PM read, ISM detail, bitcoin paragraphs. Near-noon paragraphs + HUT/analyst-calls card New tags cleared.
+
+## Run log — added 2026-12-01 (Tuesday, MIDDAY EDITION, archive stamp 2026-12-01-1341, ~1:35 PM ET run; markets OPEN)
+- MARKETS: Yahoo Finance live blog quote board ("U.S. markets close in 2h 26m"; Dow quote "As of 1:34:08 PM EST", fetched): S&P 500 +0.73% (+53.98, 7,398.71), Dow +0.35% (+179.90, 51,003.63), Nasdaq +1.09% (+266.54, 24,745.75), R2K +0.76%, 10-yr 5.06% (+13 bp; "above 5% for first time in nearly two weeks"), VIX 19.49 (−11.25%), gold 3,623.50 (−1.15%), BTC +4.00%, Jan WTI $86.17 (+4.58%); Brent >4% to ~$91. Levels NOT published in editorial (rates table only). New: AWS Trainium3SR unveiled, AMZN into green, CBRS pared gains after >20% earlier; LULU lower on Chip Wilson remarks (no % stated — none published); Huang closed-door House Foreign Affairs hearing, Mast "damage assessment across the board", public hearing Thursday; Fed hike expected next week (Yahoo/Hollerith).
+- MMA: ESPN champions page fetched ~1:35 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). Unchanged.
+- CYBER: no KEV alert or dated breach newer than prior runs found. Unchanged.
+- New tags: 1:34 PM read, yields/Fed, Huang-hearing paragraphs; AMZN and LULU cards. 12:00 PM / ISM / bitcoin New tags cleared.
