@@ -28074,3 +28074,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert newer than Nov 30 found. "University Hospital of Guadeloupe ransomware (ANSSI)" seen only in a search summary; direct search found only 2022 Guadeloupe regional-government coverage — NOT published. Palo Alto Fragnesia / Cisco Expressway 76466 / Hex.pm are older or previously-unverified items — unchanged.
 - MMA: ESPN champions page fetched ~2:10 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). No dated Dec 1 UFC news. Unchanged.
 - New tags: 2:04 PM read + OpenAI paragraphs. 1:34 PM / yields / Huang paragraphs and AMZN/LULU card New tags cleared.
+
+## Run log — added 2026-12-01 (Tuesday, MIDDAY EDITION, archive stamp 2026-12-01-1436, ~2:35 PM ET run; markets OPEN)
+- MARKETS: Yahoo Finance live blog re-fetched — board STILL cached at "As of 2:04:02 PM EST" (close in 1h 56m); no later timestamped index read verifiable. PolitiKool tracker (S&P 7,378 +0.4%, Dow +0.2%, Nasdaq 24,557 +0.3%) carries NO as-of time — NOT published as current. AP figures surfaced only in a search summary (Washington Times fetch failed) — NOT published. Finexus 12:35 PM ET midday (fetched): CIFR +16.16%, CLSK +13.73%, MARA +13.55%, HOOD +8.67% — added as a New card. ⚠ Finexus gives JOLTS as 7.44M vs Yahoo/tl;dr 7.7M — the page keeps Yahoo's attributed 7.7M; Finexus JOLTS figure NOT used.
+- CYBER: no KEV alert or dated breach newer than prior runs found (Osaki Electric / KillSec items seen only in a Nov aggregator summary — not published). Unchanged.
+- MMA: ESPN champions page fetched ~2:35 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). No dated Dec 1 UFC news. Unchanged.
+- New tags: crypto-miners card. 2:04 PM read / OpenAI New tags cleared.
