@@ -28068,3 +28068,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~1:35 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). Unchanged.
 - CYBER: no KEV alert or dated breach newer than prior runs found. Unchanged.
 - New tags: 1:34 PM read, yields/Fed, Huang-hearing paragraphs; AMZN and LULU cards. 12:00 PM / ISM / bitcoin New tags cleared.
+
+## Run log — added 2026-12-01 (Tuesday, MIDDAY EDITION, archive stamp 2026-12-01-1412, ~2:10 PM ET run; markets OPEN)
+- MARKETS: Yahoo Finance live blog quote board ("U.S. markets close in 1h 56m"; Dow "As of 2:04:02 PM EST", fetched): S&P 500 +0.92% (+67.38, 7,412.11), Dow +0.45% (+227.89, 51,051.62), Nasdaq +1.33% (+326.04, 24,805.24) — all consistent with Nov 30 closes; R2K +0.78%; 10-yr 5.05 (+0.13); VIX 19.42 (−11.57%); gold 3,633.00 (−0.89%); BTC +4.73%; Jan WTI $86.22 (+4.64%). NVDA quote strip +0.33% (was >3% earlier). Levels NOT published in editorial (rates table only). New: OpenAI ~$45B 2026 cash burn (~80% above prior forecast), ~$35B 2026 revenue, ~$105B 2027, ~$1.25T private valuation (Yahoo citing The Information).
+- CYBER: no KEV alert newer than Nov 30 found. "University Hospital of Guadeloupe ransomware (ANSSI)" seen only in a search summary; direct search found only 2022 Guadeloupe regional-government coverage — NOT published. Palo Alto Fragnesia / Cisco Expressway 76466 / Hex.pm are older or previously-unverified items — unchanged.
+- MMA: ESPN champions page fetched ~2:10 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). No dated Dec 1 UFC news. Unchanged.
+- New tags: 2:04 PM read + OpenAI paragraphs. 1:34 PM / yields / Huang paragraphs and AMZN/LULU card New tags cleared.
