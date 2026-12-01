@@ -28117,3 +28117,9 @@ deleting and report how many days were removed.
 - MDB (Seeking Alpha, Chris Ciaccia, Dec 1 4:16 PM ET, fetched): shares "tumbled 12.4% in extended trading"; adj EPS $1.68, rev $781.7M, both above estimates; Q4 guide rev $814–819M and adj EPS $1.75–1.79 vs consensus $805.5M / $1.73; FY27 guide rev $3.055–3.06B, adj EPS $6.64–6.68, above forecasts. Card now publishes a 4% (Investing.com 4:28 PM) to 12.4% (Seeking Alpha 4:16 PM) range; consensus EPS for Q4 now $1.73 per SA (earlier card said $1.72, unsourced this run — replaced). CNBC Dec 1 movers page still client error — not used.
 - MMA: ESPN champions page fetched ~6:05 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). No new dated UFC news found. CYBER: no KEV alert dated Dec 1 found (latest Nov 30 Rejetto, due Dec 3). Unchanged.
 - New tags: MDB after-hours card only; MRVL New tag cleared.
+
+## Run log — added 2026-12-01 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-01-1834, ~6:35 PM ET run; markets CLOSED; fired after the 8 AM–6 PM window)
+- MMA: ESPN champions page fetched ~6:35 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). No new dated UFC news found beyond Sekihara / Cro Cop (already on page).
+- CYBER: no KEV alert dated Dec 1 found (latest Nov 30 Rejetto CVE-2026-61500, due Dec 3). No new dated breach. Unchanged.
+- MARKETS: no newer after-hours figures found (searches returned only undated/older roundups; an undated iTiger "24H" piece citing DELL/GTLB/MDB/CRDO moves NOT used). Close and AH cards unchanged; MDB New tag cleared.
+- ARCHIVE REPAIR: archive.html had a second generated listing appended after a truncated "</body></html" (the 1804 run's generator appended instead of replacing). Regenerated cleanly from archive/ reusing the original shell (h2.day + td.ts markup); single </html>. Future runs: rebuild from the shell up to the nav, never append.
