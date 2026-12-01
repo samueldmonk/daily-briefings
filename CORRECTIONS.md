@@ -28092,3 +28092,10 @@ deleting and report how many days were removed.
 - AFTER HOURS: MRVL fell AH (no % stated) after Q3 EPS $1.11 vs $1.10, rev $3.155B (+52%), Q4 guide $3.9B ±5% vs $3.73B (TipRanks). OKTA −~8–10% AH (sources vary) on adj EPS $1.04 vs $0.93, rev $834M vs $816M, weak Q4 profit guide. MDB fell AH (Investing.com ">7%"; TokenPost 12.4% — range NOT collapsed; published "over 7%") on EPS $1.68 vs $1.61, rev $781.7M. NetApp post-report move NOT found — not published.
 - CYBER: no KEV alert newer than Nov 30 Rejetto (due Dec 3) found. Unchanged. MMA: ESPN champions page fetched ~4:30 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). Unchanged.
 - New tags: close paragraphs, AI-names close card, MRVL/OKTA/MDB after-hours cards.
+
+## Run log — added 2026-12-01 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-01-1655, ~4:55 PM ET run; markets CLOSED)
+- MARKETS CLOSE RE-VERIFIED: The Company Chronicle (Yahoo daily data read ~4:40 PM ET, fetched) — S&P 500 7,404.20 (+0.81%), Nasdaq 24,800.05 (+1.31%), Dow 50,935.33 (+0.22%), matching the 1652 board. ⚠ JBizNews (fetched) printed S&P 7,404.61 (+59.88, +0.82%) from a 4:03 PM ET snapshot — EARLY PRINT, NOT the close; 7,404.20 kept. JBizNews also: PHLX Semis +4.71%, Nasdaq-100 +1.69%, Nov 30 closes 50,823.73 / 7,344.73 / 24,479.21 (match scorecard). Chronicle: Nasdaq 10.1% below Oct. 6 record (correction), S&P 5.3% below peak; VIX lowest close since Nov 12; BE +18.09%, CBRS +17.29%, AVGO +5.41%, MSFT −2.41%, LMT −1.87%, AAPL −0.79%; Robinhood prediction markets 95% for a 25 bp hike at Dec 8–9 FOMC (1:30 PM ET). Macy's reports Wed with CRM/SNOW/ZS (JBizNews).
+- AFTER HOURS: no newer MRVL/OKTA/MDB/NTAP figures found; NetApp move still NOT published.
+- CYBER: no KEV alert newer than Nov 30 found; no new dated breach. Unchanged.
+- MMA: ESPN champions page fetched ~4:55 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). Unchanged; Sekihara/Cro Cop New tags cleared.
+- New tags: chips/correction lead paragraph, closing-movers card, Fed-odds radar bullet. All prior New tags cleared.
