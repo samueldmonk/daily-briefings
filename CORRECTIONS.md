@@ -28140,3 +28140,8 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert dated Dec 1–2 found (latest Nov 30: Rejetto CVE-2026-61500 due Dec 3; TYPO3 CVE-2026-125160 due Dec 14). LiteLLM CVE-2026-40217 due today. Unchanged.
 - MMA: ESPN champions page fetched ~10:35 AM ET — all 11 belts match the board (Van 1 defence = known ESPN lag, board keeps 2). Sekihara/Cro Cop already on page. Unchanged.
 - New tags: 10:35 AM lead headline + read paragraph, healthcare/chips movers card (Wall Street only). Prior 10:05 New tags cleared.
+
+## Run log — added 2026-12-02 (Wednesday, MIDDAY EDITION, archive stamp 2026-12-02-1104, ~11:05 AM ET run; markets OPEN)
+- MARKETS: 24/7 Wall St. opening-bell page re-fetched ~11:05 AM ET — quote strip (delayed): Dow +0.52%, S&P 500 −0.03%, Nasdaq-100 −0.56%, R2K +0.13%. Winners: MRNA +7.68%, CRL +4.75%, IQV +4.25%, PWR +4.22% (anomalous "PSKY New Pluto Global +105.79%" row again NOT used). Losers: CTRA −8.62%, ARE −8.03%, NTAP −6.15%, SWKS −5.92%, INTC −5.52%. No intraday LEVELS published. A WebSearch summary cited aroundprague.cz (Dow +410.25/+0.81%, Nasdaq Comp −0.52%, NVDA −3.99%) — page returned client error, NOT used.
+- MMA: ESPN champions page fetched ~11:05 AM ET — all 11 belts match the board (Van 1 defence = known ESPN lag, board keeps 2). No new dated UFC news. CYBER: no KEV alert dated Dec 1–2 found; unchanged (LiteLLM CVE-2026-40217 due today, Rejetto CVE-2026-61500 due Dec 3).
+- New tags: 11:05 AM lead headline + read paragraph, movers card (Wall Street only). 10:35 read demoted to desk record.
