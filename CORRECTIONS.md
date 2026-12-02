@@ -28219,3 +28219,9 @@ deleting and report how many days were removed.
 - MARKETS: no new verified Dec 2 after-hours figures beyond the 5:05 PM run (search returned the same Investing.com AH list; Benzinga AH-session pages returned client error). Closes unchanged. Prior 5:05 New tags (AI, FIVE, NTSK/WMB, AEO/BLBD cards; close paragraph) cleared (in 1705 snapshot).
 - MMA: ESPN champions page fetched ~5:35 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2). Riyadh main-event change still "reportedly" (SI); wording kept.
 - CYBER: no KEV alert dated Dec 2 in search (latest CISA alert Nov 30: Rejetto CVE-2026-61500, TYPO3 CVE-2026-125160). Added New card: Falcon ransomware group listed Waters Corporation (NYSE: WAT) on its leak site Dec 2 with a "final deadline" message (HookPhish, fetched) — presented as an unverified criminal claim. Aggregator items (Waterbury schools, Proliance 1.6M, Hanwha Life, McLane) NOT published — no primary/fetched source this run.
+
+## Run log — added 2026-12-02 (Wednesday, AFTERNOON EDITION, ~6:05 PM ET run; markets CLOSED)
+- MARKETS: no new verified Dec 2 after-hours figures (search returned only generic/undated movers pages). Closes and AH cards unchanged.
+- MMA: ESPN champions page fetched ~6:05 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2). NEW: 1News (NZ, Dec 3 NZT, fetched) also reports Kopylov replacing Magomedov vs Adesanya — still "reportedly", citing multiple reports; Kopylov 16-5, 13 KOs, No. 14 MW. UFC has still NOT officially confirmed; "reported" wording kept.
+- CYBER: no KEV alert dated Dec 2 found in search (latest CISA alert Nov 30: Rejetto CVE-2026-61500 due Dec 3, TYPO3 CVE-2026-125160 due Dec 14). Falcon/Waters New tag cleared (in 1735 snapshot).
+- New tags: MMA 1News sentence only.
