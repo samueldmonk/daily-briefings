@@ -28214,3 +28214,8 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~5:05 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2). SI (Dec 2, 17:32Z) still says Adesanya vs. Kopylov "reportedly"; "reported" wording kept.
 - CYBER: no KEV alert dated Dec 2 found in search; unchanged.
 - New tags: four AH cards (AI, FIVE, NTSK/WMB, AEO/BLBD). Prior 4:35 New tags (close paragraph, CRM/SNOW cards) cleared (in 1636 snapshot).
+
+## Run log — added 2026-12-02 (Wednesday, AFTERNOON EDITION, ~5:35 PM ET run; markets CLOSED)
+- MARKETS: no new verified Dec 2 after-hours figures beyond the 5:05 PM run (search returned the same Investing.com AH list; Benzinga AH-session pages returned client error). Closes unchanged. Prior 5:05 New tags (AI, FIVE, NTSK/WMB, AEO/BLBD cards; close paragraph) cleared (in 1705 snapshot).
+- MMA: ESPN champions page fetched ~5:35 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2). Riyadh main-event change still "reportedly" (SI); wording kept.
+- CYBER: no KEV alert dated Dec 2 in search (latest CISA alert Nov 30: Rejetto CVE-2026-61500, TYPO3 CVE-2026-125160). Added New card: Falcon ransomware group listed Waters Corporation (NYSE: WAT) on its leak site Dec 2 with a "final deadline" message (HookPhish, fetched) — presented as an unverified criminal claim. Aggregator items (Waterbury schools, Proliance 1.6M, Hanwha Life, McLane) NOT published — no primary/fetched source this run.
