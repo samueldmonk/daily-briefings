@@ -28134,3 +28134,9 @@ deleting and report how many days were removed.
 - A WebSearch summary claimed "Jensen Huang resigned" (Nov 2026) — unsupported by any fetched source; IGNORED. Huang testified to Congress Dec 1 as CEO per prior fetched sources.
 - MMA: ESPN champions page fetched ~10:05 AM ET — all 11 belts match the board (Van 1 defence = known ESPN lag, board keeps 2). No new dated UFC news. CYBER: no KEV alert dated Dec 1–2 found; unchanged (LiteLLM due today, Rejetto due Dec 3).
 - New tags: 10:05 AM read + VIX/200-DMA paragraphs on Wall Street only. All prior New tags (WS, cyber Juniper, MMA Ewert) cleared — they were in the 0946 snapshot.
+
+## Run log — added 2026-12-02 (Wednesday, MORNING EDITION, archive stamp 2026-12-02-1035, ~10:35 AM ET run; markets OPEN)
+- MARKETS: 24/7 Wall St. opening-bell page re-fetched ~10:35 AM ET — quote strip (delayed): Dow +0.55%, S&P 500 −0.20%, Nasdaq-100 −1.01%, R2K +0.12%. Winners list: MRNA +7.42%, CRL +5.02%, IQV +4.59%, AMGN +3.76% (anomalous "PSKY New Pluto Global +105.79%" row again NOT used). Losers: CTRA −8.62%, ARE −6.51%, NTAP −6.08%, SWKS −5.83%, INTC −5.71%. No intraday LEVELS published. A WebSearch summary attributed Dow +355/+0.7%, Nasdaq −0.9%, S&P −0.2% to CNBC (timestamp unclear; CNBC page client error) — NOT used. Yahoo live blog returned a cached pre-open version only.
+- CYBER: no KEV alert dated Dec 1–2 found (latest Nov 30: Rejetto CVE-2026-61500 due Dec 3; TYPO3 CVE-2026-125160 due Dec 14). LiteLLM CVE-2026-40217 due today. Unchanged.
+- MMA: ESPN champions page fetched ~10:35 AM ET — all 11 belts match the board (Van 1 defence = known ESPN lag, board keeps 2). Sekihara/Cro Cop already on page. Unchanged.
+- New tags: 10:35 AM lead headline + read paragraph, healthcare/chips movers card (Wall Street only). Prior 10:05 New tags cleared.
