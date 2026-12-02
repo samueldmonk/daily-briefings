@@ -28225,3 +28225,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~6:05 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2). NEW: 1News (NZ, Dec 3 NZT, fetched) also reports Kopylov replacing Magomedov vs Adesanya — still "reportedly", citing multiple reports; Kopylov 16-5, 13 KOs, No. 14 MW. UFC has still NOT officially confirmed; "reported" wording kept.
 - CYBER: no KEV alert dated Dec 2 found in search (latest CISA alert Nov 30: Rejetto CVE-2026-61500 due Dec 3, TYPO3 CVE-2026-125160 due Dec 14). Falcon/Waters New tag cleared (in 1735 snapshot).
 - New tags: MMA 1News sentence only.
+
+## Run log — added 2026-12-02 (Wednesday, AFTERNOON EDITION, ~6:35 PM ET run; markets CLOSED)
+- MMA: ESPN champions page fetched ~6:35 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2). UFC.com official event page (https://www.ufc.com/event/ufc-fight-night-december-05-2026, modified Nov 30 8:11 PM ET, fetched ~6:35 PM ET) STILL bills Adesanya vs Magomedov; venue **The Venue, Riyadh**; prelims **10:00 AM EST**, main card **1:00 PM EST** Sat Dec 5. ⚠ VENUE RESOLVED in favour of the primary source: card header now "The Venue, Riyadh (UFC.com)"; Cageside/SI "ANB Arena" kept only as attributed. Countdown retargeted to 2026-12-05T10:00-05:00 (prelims). Riyadh switch still "reported".
+- MARKETS: a search summary cited StockTitan 6:04 PM ET after-hours figures (SNOW ~+7%, NTSK +11.23%, FIVE +7.11%, AEO −10.04%, AI −18.33%, BLBD −19.51%) but the fetched StockTitan page was the 4:09 PM version with no such data — NOT used. Closes / AH cards unchanged.
+- CYBER: no KEV alert dated Dec 2 found (latest seen in search: Nov 25 ten-CVE alert; Nov 30 per prior run). Unchanged.
+- New tags: MMA UFC.com-still-lists-Magomedov sentence only. 1News New tag cleared (in 1806 snapshot).
