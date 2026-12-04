@@ -28249,3 +28249,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert or new dated incident found beyond the 5:35 PM edition; content unchanged, New tags cleared.
 - MMA: Sherdog (Tyler Treese, Dec 4, fetched): ALL fighters made weight — Adesanya 185, Kopylov 186 (first UFC main event); Bruno Silva absent from UFC's official list but weighed 125.5, bout vs Jafel Filho proceeds. This now SOURCES "all fighters made weight" (the 5:35 PM run refused an unsourced "all 28" claim; the "28" count is still unsourced — not published). ESPN champions page fetched ~6:05 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2).
 - New tags: WS Modexus AH card + lead sentence; MMA weigh-in sentence. All 5:35 PM New tags cleared (in 1736 snapshot).
+
+## Run log — added 2026-12-04 (Friday, AFTERNOON EDITION, archive stamp 2026-12-04-1835, ~6:35 PM ET run; markets CLOSED)
+- MARKETS: no new Dec 4 after-hours movers found. Investing.com "After-Hours Movers: S, DOCU, PATH, VEEV, GWRE, IOT, ULTA" (Louis Juricic) is dated Dec 03, 2026 4:36 PM — a THURSDAY item; never present it as Dec 4. Closes unchanged.
+- CYBER: no new KEV alert or dated Dec 4 incident found; content unchanged.
+- MMA: ESPN champions page fetched ~6:35 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2). No new Riyadh news found.
+- New tags: all 6:05 PM New tags cleared (in 1805 snapshot); nothing new this run.
