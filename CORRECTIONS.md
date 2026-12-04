@@ -28255,3 +28255,4 @@ deleting and report how many days were removed.
 - CYBER: no new KEV alert or dated Dec 4 incident found; content unchanged.
 - MMA: ESPN champions page fetched ~6:35 PM ET — all 11 belts match the board (Van 1 = known ESPN lag; board keeps 2). No new Riyadh news found.
 - New tags: all 6:05 PM New tags cleared (in 1805 snapshot); nothing new this run.
+- ARCHIVE: gen_archive_1635.py REWRITES the archive.html shell (h2.day, different palette) — do NOT use it. Use gen_archive_shell_h3.py <repo>, which keeps the existing h3.day shell.
