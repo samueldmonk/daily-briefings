@@ -28292,3 +28292,9 @@ deleting and report how many days were removed.
 - MMA: Sherdog PBP + Uncrowned/Yahoo live blog fetched ~10:35 AM ET — NO official results posted yet. ESPN champions page fetched ~10:35 AM ET — all 11 belts match the board (Van 1 = known lag; board keeps 2). Sherdog lists next events: UFC 335 Oliveira vs. Lopes Dec 12; UFC FN 296 Rodriguez vs. Garcia Jan 16 2027; UFC FN 297 Bonfim vs. Brady Jan 23 2027; UFC 336 Van vs. Kape Jan 30 2027 (not newly published).
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: cyber Inc Ransom/Nvidia card.
+
+## Run log — added 2026-12-05 (Saturday, MORNING EDITION, ~11:05 AM ET run; markets CLOSED — weekend)
+- MMA: FIRST RIYADH PRELIM RESULTS. Anvarbek Daniyalbekov def. Robert Bryczek, UD — UFC.com official scorecards page (modified 10:22 AM ET, fetched) says 30-27 x3; Cageside Press (Jay Anderson, fetched) prints 30-27, 30-27, 30-26 — page uses UFC.com, notes the Cageside variant. Daniyalbekov's UFC debut. JunYong Park (UFC.com spelling; Cageside "Junyong") def. Marco Tulio, split decision 29-28, 29-28, 28-29 — Cageside Press (Patrick Danna, 15:55 UTC, fetched); his 10th UFC win; NOT yet on UFC.com scorecards at fetch time. Cageside: broadcast on up-to-10-minute time delay for safety concerns (Houthi missile strikes). ESPN champions page fetched ~11:05 AM ET — all 11 belts match the board (Van 1 = known lag; board keeps 2). F4W live-results page returned client error.
+- CYBER: no KEV alert or dated incident newer than the 10:35 AM edition; Inc Ransom New tag cleared.
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: MMA live-results paragraph only.
