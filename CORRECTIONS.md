@@ -28298,3 +28298,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert or dated incident newer than the 10:35 AM edition; Inc Ransom New tag cleared.
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: MMA live-results paragraph only.
+
+## Run log — added 2026-12-05 (Saturday, MORNING EDITION, archive stamp 2026-12-05-1135, ~11:35 AM ET run; markets CLOSED — weekend)
+- MMA: NEW prelim results. Pavel Andrusca def. Mahammadali Osmanli, split decision 29-28, 29-28, 28-29 — Cageside Press (Patrick Danna, 16:22 UTC, fetched) and Sherdog PBP (fetched; Sherdog spells "Mehemmedali", page uses UFC.com/Cageside "Mahammadali"); Osmanli dropped Andrusca with a right late in R1; Andrusca entered 9-0 per Sherdog (page says "stays unbeaten"; "10-0" seen only in an unfetched Bleacher Report snippet — not printed). Jafel Filho def. Bruno Silva, submission (triangle choke) 3:23 R1 — Sherdog PBP (fetched), single source. UFC.com scorecards page (modified 10:22 AM ET) still shows only Daniyalbekov's result; UFC.com prelim results page lists bouts without results. Sherdog PBP calls the venue "ANB Arena" — page keeps UFC.com "The Venue". ESPN champions page fetched ~11:35 AM ET — all 11 belts match the board (Gane 1, Volkanovski 2, Yan 1, Harrison 1, Dern 1, Makhachev 1; Van 1 = known lag, board keeps 2).
+- CYBER: no KEV alert dated December 2026 found in search; no new dated incident. Unchanged.
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: MMA "More prelim results" paragraph only; 11:05 live-results New tag cleared (in 2026-12-05-1105 snapshot).
