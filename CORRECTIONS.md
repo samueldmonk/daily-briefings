@@ -28304,3 +28304,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert dated December 2026 found in search; no new dated incident. Unchanged.
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: MMA "More prelim results" paragraph only; 11:05 live-results New tag cleared (in 2026-12-05-1105 snapshot).
+
+## Run log — added 2026-12-05 (Saturday, MIDDAY EDITION, archive stamp 2026-12-05-1205, ~12:05 PM ET run; markets CLOSED — weekend)
+- MMA: no new results since the 11:35 AM edition. Sherdog PBP (fetched ~12:05 PM ET) shows four completed prelims (Daniyalbekov UD 30-27/30-27/30-26; Jun Yong Park SD; Andrusca SD; Jafel Filho triangle choke 3:23 R1); Modestino Rodrigues vs. Matthieu (Letho) Duclos next on both Sherdog and UFC.com running orders. UFC.com prelim results page (fetched) lists bouts with no results filled in. ESPN champions page fetched ~12:05 PM ET — all 11 belts match the board (Gane 1, Volkanovski 2, Yan 1, Harrison 1, Dern 1, Makhachev 1; Van 1 = known lag, board keeps 2).
+- CYBER: no KEV alert dated December 2026 found in search (latest Nov 27/28 batches); no new dated incident. Unchanged. A search summary again framed BOD 26-04 as new in the Nov 27 bulletin — standing entry (issued June 10, 2026) holds.
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: MMA ~12:05 PM status-check paragraph only; 11:35 "More prelim results" New tag cleared (in 2026-12-05-1135 snapshot). Static edition pills set to Midday Edition.
