@@ -28268,3 +28268,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert dated December 2026 found. ⚠ A search summary claimed BOD 26-04 was issued Nov 27, 2026 — CONTRADICTS the standing entry (June 10, 2026); NOT used. Leak-site claims (Booba Team vs City of Robinson TX / Dover Township PA, Qilin, Bravox, N0n) seen only via aggregators (malware.news, hookphish) — NOT published. Accenture/INC already covered via The Record.
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: MMA fight-day odds line. 8:07 AM New tags cleared (in 2026-12-05-0807 snapshot).
+
+## Run log — added 2026-12-05 (Saturday, MORNING EDITION, ~9:05 AM ET run; markets CLOSED — weekend)
+- CYBER: NEW card — Acquia security incident (CMSWire, Dom Nicastro, Nov 25, fetched): activity began Nov 19 4:59 a.m. ET, detected Nov 21; configuration data incl. customer credentials/env vars may have been copied; "any credential stored in an Acquia environment, including Pipelines, should be treated as at-risk"; Nov 24 summary = credential harvesting, no evidence of customer data impact, no ongoing unauthorized activity. Neowin "Inception" pharma claims (Roche/AstraZeneca/AbbVie) — page returned client error; NOT published. DoorDash "AI-assisted" breach seen only in a search summary — NOT published. Search-summary "Acquia incident started Nov 27" (pulsetic) conflicts with CMSWire's Nov 19 — CMSWire used.
+- MMA: Prelims not yet started (~9:05 AM ET); no results. ESPN champions page fetched ~9:05 AM ET — all 11 belts match the board. A search summary again gave Adesanya −175 / Kopylov +145 with no attributable source and "ANB Arena" — NOT used.
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: cyber Acquia card. 8:35 AM MMA odds New tag cleared (in 2026-12-05-0834 snapshot).
