@@ -28274,3 +28274,9 @@ deleting and report how many days were removed.
 - MMA: Prelims not yet started (~9:05 AM ET); no results. ESPN champions page fetched ~9:05 AM ET — all 11 belts match the board. A search summary again gave Adesanya −175 / Kopylov +145 with no attributable source and "ANB Arena" — NOT used.
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: cyber Acquia card. 8:35 AM MMA odds New tag cleared (in 2026-12-05-0834 snapshot).
+
+## Run log — added 2026-12-05 (Saturday, MORNING EDITION, archive stamp 2026-12-05-0934, ~9:35 AM ET run; markets CLOSED — weekend)
+- MMA: prelims not yet started (10 AM ET); no results. ESPN champions page fetched ~9:35 AM ET — all 11 belts match the board (Van 1 = known lag; board keeps 2). Searches for "Adesanya vs Kopylov" returned only older Adesanya events (Imavov Feb 2025, Pyfer Mar 2026) — search-index lag, NOT evidence the card is off; UFC.com event page (per prior runs today) stands.
+- CYBER: no KEV alert dated December 2026 found; latest batch seen remains Nov 27/28 (Security Affairs). No new dated incident. Acquia New tag cleared.
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: none this run. 9:05 AM Acquia New tag cleared (in 2026-12-05-0905 snapshot).
