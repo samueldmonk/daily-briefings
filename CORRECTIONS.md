@@ -28310,3 +28310,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert dated December 2026 found in search (latest Nov 27/28 batches); no new dated incident. Unchanged. A search summary again framed BOD 26-04 as new in the Nov 27 bulletin — standing entry (issued June 10, 2026) holds.
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: MMA ~12:05 PM status-check paragraph only; 11:35 "More prelim results" New tag cleared (in 2026-12-05-1135 snapshot). Static edition pills set to Midday Edition.
+
+## Run log — added 2026-12-05 (Saturday, MIDDAY EDITION, archive stamp 2026-12-05-1235, ~12:35 PM ET run; markets CLOSED — weekend)
+- MMA: NEW prelim results — Elves Brener def. Mateusz Rebecki, TKO (punches) R2 4:01; Matthieu Letho-Duclos def. Modestino Rodrigues, UD 29-28 x3 (MMA Junkie via Yahoo, Farah Hannoun, 5:24 PM UTC, fetched; CBS Sports live-blog headline 12:23 PM ET "Elves Brener forces the referee's hand"; Cageside Press headline for Duclos). Spelling varies: Duclos / Letho Duclos / Letho-Duclos. ⚠ Jafel Filho triangle-choke time: MMA Junkie 3:21 vs Sherdog 3:23 — both noted on page. Sherdog PBP (fetched ~12:35 PM ET) had not yet filled in the Rodrigues/Duclos or Brener/Rebecki results. Remaining prelims: Hussein vs Sosa, Satybaldiev vs Gnizditskiy. ESPN champions page fetched ~12:35 PM ET — all 11 belts match the board (Van 1 = known lag; board keeps 2).
+- CYBER: no KEV alert dated December 2026 found; no new dated incident. Unchanged.
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: MMA "Latest prelim results" paragraph only (replaces the 12:05 status-check paragraph, preserved in the 2026-12-05-1205 snapshot).
