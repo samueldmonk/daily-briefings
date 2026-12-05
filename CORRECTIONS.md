@@ -28286,3 +28286,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert dated December 2026 found in search (latest late-Nov batches); no new dated incident.
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: none. MMA summary/index card now note "no official results posted as of ~10:05 AM ET".
+
+## Run log — added 2026-12-05 (Saturday, MORNING EDITION, archive stamp 2026-12-05-1035, ~10:35 AM ET run; markets CLOSED — weekend)
+- CYBER: NEW card — Inc Ransom added nvidia.com to its leak site Dec 3 claiming 650 GB (data said to date to 2019; 19 days to respond as of Dec 4); researchers question whether it repackages The Gentlemen's November archive; Nvidia's "no indication" statement was made about the EARLIER Gentlemen claim — never present it as a response to Inc (TechRadar, Sead Fadilpašić, Dec 4, fetched). Search summaries on Wolters Kluwer/Dire Wolf, Proliance, Omni, iRhythm, Foxconn/WhiteArmor not fetched — NOT published. KEV: newest batches still Dec 3 (Acronis) and Dec 4 (PingIDM x2, Azure APIM; due Dec 7) per CISA alert titles + The Hacker News. A search summary repeated the Norway NSM "energy companies" claim — still no fetched source; NOT published.
+- MMA: Sherdog PBP + Uncrowned/Yahoo live blog fetched ~10:35 AM ET — NO official results posted yet. ESPN champions page fetched ~10:35 AM ET — all 11 belts match the board (Van 1 = known lag; board keeps 2). Sherdog lists next events: UFC 335 Oliveira vs. Lopes Dec 12; UFC FN 296 Rodriguez vs. Garcia Jan 16 2027; UFC FN 297 Bonfim vs. Brady Jan 23 2027; UFC 336 Van vs. Kape Jan 30 2027 (not newly published).
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: cyber Inc Ransom/Nvidia card.
