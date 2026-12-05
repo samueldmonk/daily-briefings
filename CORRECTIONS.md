@@ -28280,3 +28280,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert dated December 2026 found; latest batch seen remains Nov 27/28 (Security Affairs). No new dated incident. Acquia New tag cleared.
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: none this run. 9:05 AM Acquia New tag cleared (in 2026-12-05-0905 snapshot).
+
+## Run log — added 2026-12-05 (Saturday, MORNING EDITION, archive stamp 2026-12-05-1005, ~10:05 AM ET run; markets CLOSED — weekend)
+- MMA: Sherdog live play-by-play (Brian Knapp, Dec 5, fetched ~10:05 AM ET) — coverage begins 10 AM ET; NO official results posted yet for any bout. UFC Fight Night 295 per Sherdog. ESPN champions page fetched ~10:05 AM ET — all 11 belts match the board (Van 1 = known lag; board keeps 2). Next card per Sherdog: UFC 335 Oliveira vs. Lopes, Dec 12 (not newly published this run).
+- CYBER: no KEV alert dated December 2026 found in search (latest late-Nov batches); no new dated incident.
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: none. MMA summary/index card now note "no official results posted as of ~10:05 AM ET".
