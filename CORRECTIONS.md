@@ -28328,3 +28328,9 @@ deleting and report how many days were removed.
 - CYBER: no newer breach or KEV alert than the 4:05 PM edition. Unchanged.
 - MARKETS: weekend; Dec 4 closes carried unchanged.
 - New tags: MMA UFC 335 odds line only; 4:07 PM New tags (Riyadh results/lead, Luke Riley, Mixpanel) cleared — in 2026-12-06-1607 snapshot.
+
+## Run log — added 2026-12-06 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-06-1705, ~5:05 PM ET run; markets CLOSED — weekend)
+- MARKETS: weekend; Dec 4 closes carried unchanged. NEW Radar item from Reuters via Kitco (Dec 4, fetched in full): Fed decision Wednesday (Dec 9) — near-certain 25 bp hike per CME FedWatch as of Thursday, small chance of 50 bp; Fed held 3.75%–4% in October after September's first hike in three years; Warsh presser + dot plot (Winograd/AllianceBernstein expects ~two 2027 hikes); Broadcom reports Wednesday; November CPI next Thursday. Older Kiplinger Fed item kept as desk record.
+- MMA: ESPN champions page fetched ~5:05 PM ET — all 11 belts match the board (Gane 1, Volkanovski 2, Yan 1, Harrison 1, Dern 1, Makhachev 1, Silva 0; Van 1 = known lag, board keeps 2). No new dated UFC news found.
+- CYBER: no KEV alert dated December 2026 and no newer breach found in search; Azure APIM CVE-2026-139934 and PingIDM CVE-2026-80325/80326 remain due Mon Dec 7. ⚠ A search summary again framed BOD 26-04 as a Nov 27 bulletin — standing entry (issued June 10, 2026) holds.
+- New tags: WS Fed-week Radar item only; 4:35 PM MMA odds New tag cleared (in 2026-12-06-1635 snapshot).
