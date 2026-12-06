@@ -28340,3 +28340,9 @@ deleting and report how many days were removed.
 - CYBER: no KEV alert dated December 2026 and no newer dated breach found in search. Unchanged.
 - MARKETS: weekend; no Sunday futures coverage found; Dec 4 closes carried unchanged.
 - New tags: MMA Sekihara + Cro Cop items only; 5:05 PM WS Fed-week New tag cleared (in 2026-12-06-1705 snapshot).
+
+## Run log — added 2026-12-06 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-06-1805, ~6:05 PM ET run; markets CLOSED — weekend)
+- CYBER: NEW card — BlackFog "State of Ransomware: November 2026" (Rebecca Harpur, last updated Dec 4, fetched): Michigan State University listed by BYOD group (claims >1M current/former students' PI; MSU said Nov 16 it is working with law enforcement incl. FBI on a separate threat); So-net (Sony group) member-database access Oct 19, potentially 2.6M records; Interlock claims 1.48 TB from Garden Valley School Division; Emperador claims 364.2 GB from Holcim (Holcim confirmed data theft early Nov). No KEV alert dated December 2026 found in search; a search summary again framed BOD 26-04 as a Nov 27 bulletin — standing entry (June 10, 2026) holds. Azure APIM / PingIDM still due Mon Dec 7.
+- MMA: ESPN champions page fetched ~6:05 PM ET — all 11 belts match the board (Gane 1, Volkanovski 2, Yan 1, Harrison 1, Dern 1, Makhachev 1, Silva 0, Ulberg 0, Strickland 0, Gaethje 0; Van 1 = known lag, board keeps 2). No new dated UFC news found.
+- MARKETS: weekend; no Sunday-evening futures coverage found in search; Dec 4 closes carried unchanged.
+- New tags: cyber BlackFog card only; 5:35 PM MMA New tags (Sekihara, Cro Cop) cleared (in 2026-12-06-1735 snapshot).
