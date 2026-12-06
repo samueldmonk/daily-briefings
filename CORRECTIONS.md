@@ -28346,3 +28346,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~6:05 PM ET — all 11 belts match the board (Gane 1, Volkanovski 2, Yan 1, Harrison 1, Dern 1, Makhachev 1, Silva 0, Ulberg 0, Strickland 0, Gaethje 0; Van 1 = known lag, board keeps 2). No new dated UFC news found.
 - MARKETS: weekend; no Sunday-evening futures coverage found in search; Dec 4 closes carried unchanged.
 - New tags: cyber BlackFog card only; 5:35 PM MMA New tags (Sekihara, Cro Cop) cleared (in 2026-12-06-1735 snapshot).
+
+## Run log — added 2026-12-06 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-06-1835, ~6:35 PM ET run; markets CLOSED — weekend, futures reopen Sunday evening)
+- MARKETS: NEW — FinanceFeeds (Dec 6, fetched in full): index futures reopen Sunday evening; CME FedWatch readings reported Friday put a 25 bp hike on Dec 9 at ~92–97%, 50 bp chance ~7% (from 14%); Fed 2:00 PM ET, presser 2:30; consumer credit Mon Dec 7; Nov CPI Thu Dec 10 8:30 AM ET; Broadcom Wed after close; Oracle Mon Dec 14. NEW — Massive (updated Dec 4, fetched): 23/5 trading — SIPs run 23h/day 5 days/week from Sunday Dec 6, first overnight session 9:00 PM ET; trading Sun 9 PM–Fri 8 PM ET with 8–9 PM pause Mon–Thu; official close still 4 PM. CNBC live blog fetch FAILED and FX Leaders is robots-blocked; search summaries of Sunday-evening futures moves conflicted (−0.1% vs Nasdaq-100 +0.4%) — NO futures percentages published.
+- MMA: ESPN champions page fetched ~6:35 PM ET — all 11 belts match the board (Van 1 = known lag; board keeps 2). No new dated UFC news found.
+- CYBER: no KEV alert dated December 2026 found in search; Azure APIM / PingIDM still due Mon Dec 7. Unchanged.
+- New tags: WS futures-reopen Lead note + 23/5 and calendar Radar items; 6:05 PM cyber BlackFog New tag cleared (in 2026-12-06-1805 snapshot).
