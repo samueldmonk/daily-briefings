@@ -28322,3 +28322,9 @@ deleting and report how many days were removed.
 - CYBER: NEW — Mixpanel disclosed a new breach (BleepingComputer, Dec 5, 3:33 PM) via a third-party open-source flaw; no vuln/count/data disclosed. No KEV alert newer than the Dec 4 batch found. Azure APIM CVE-2026-139934 and PingIDM CVE-2026-80325/80326 remain due Dec 7. FBI "automated defenses against AI-powered attacks" (BleepingComputer, Dec 6) seen in search but fetch failed — NOT published.
 - MARKETS: weekend; Dec 4 closes re-verified (S&P 7,297.07 −1.47%, Nasdaq 24,186.78 −2.37%, Dow 50,760.79 −0.77%). Week-ahead: Fed's final 2026 meeting next week (Reuters via Kitco, Dec 4).
 - Archive prune now done by FILENAME date (cutoff 21 days), not mtime.
+
+## Run log — added 2026-12-06 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-06-1635, ~4:35 PM ET run; markets CLOSED — weekend)
+- MMA: UFC 335 odds updated — Oliveira −148 / Lopes +124; Pavlovich −198 / Pereira +164 (DraftKings as listed by ESPN, Nov 28 03:13 UTC; ScoresAndStats, fetched). Its "opened −180/+150" differs from DK Network's Oct 3 opening −192/+114 — page keeps the DK Network opening figure, attributed. ScoresAndStats card still lists Susurkaev (pre-withdrawal) — ignore; Pinas vs. Ewert stands. ESPN champions page fetched ~4:35 PM ET — all 11 belts match (Van 1 = known lag; board keeps 2).
+- CYBER: no newer breach or KEV alert than the 4:05 PM edition. Unchanged.
+- MARKETS: weekend; Dec 4 closes carried unchanged.
+- New tags: MMA UFC 335 odds line only; 4:07 PM New tags (Riyadh results/lead, Luke Riley, Mixpanel) cleared — in 2026-12-06-1607 snapshot.
