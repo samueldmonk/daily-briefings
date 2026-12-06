@@ -28334,3 +28334,9 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~5:05 PM ET — all 11 belts match the board (Gane 1, Volkanovski 2, Yan 1, Harrison 1, Dern 1, Makhachev 1, Silva 0; Van 1 = known lag, board keeps 2). No new dated UFC news found.
 - CYBER: no KEV alert dated December 2026 and no newer breach found in search; Azure APIM CVE-2026-139934 and PingIDM CVE-2026-80325/80326 remain due Mon Dec 7. ⚠ A search summary again framed BOD 26-04 as a Nov 27 bulletin — standing entry (issued June 10, 2026) holds.
 - New tags: WS Fed-week Radar item only; 4:35 PM MMA odds New tag cleared (in 2026-12-06-1635 snapshot).
+
+## Run log — added 2026-12-06 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-06-1735, ~5:35 PM ET run; markets CLOSED — weekend)
+- MMA: Around the Sport — the headline-only "ESPN headlines this week" line replaced with two fetched-in-full ESPN items (Dec. 1): Sho Sekihara, 35 (14-6), died Nov. 29 from head injuries from a slam KO by Takumi Hamada at Rizin 55, Tokyo, Nov. 8 (his Rizin debut); Rizin to appoint an independent committee. Mirko "Cro Cop" Filipović (38-11-2), 52, faces Hatef Moeil (17-5) Feb. 6, SAP Garden, Munich (Fight Nation Championship). ESPN champions page fetched ~5:35 PM ET — all 11 belts match the board (Van 1 = known lag; board keeps 2).
+- CYBER: no KEV alert dated December 2026 and no newer dated breach found in search. Unchanged.
+- MARKETS: weekend; no Sunday futures coverage found; Dec 4 closes carried unchanged.
+- New tags: MMA Sekihara + Cro Cop items only; 5:05 PM WS Fed-week New tag cleared (in 2026-12-06-1705 snapshot).
