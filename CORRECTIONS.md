@@ -28376,3 +28376,8 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page re-fetched ~4:35 PM ET — all 11 belts match the board (Gane, Ulberg, Strickland, Makhachev, Gaethje, Volkanovski, Yan, Van, Harrison, Silva, Dern). No new UFC news since UFC 335 found. "New" tag on the ESPN takeaways item cleared (it is in the 2026-12-13-1605 snapshot).
 - MARKETS: weekend; Dec 11 moves re-checked (AP via La Nación; STL.News Reuters prelim Dow −0.31%, S&P +0.27%, Nasdaq +1.07%). A New Kerala item showing Dow 49,087.14 (−0.13%) conflicts and is NOT used. Unchanged.
 - CYBER: no KEV batch after Dec 11 (Security Affairs Dec 10/11 re-checked); Fortinet CVE-2026-147577 / TeamCity CVE-2026-136858 due TODAY Dec 13; Vite due Dec 14. Unchanged.
+
+## Run log — added 2026-12-13 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-13-1705, ~5:05 PM ET run; markets CLOSED — weekend)
+- MMA: ESPN champions page re-fetched ~5:05 PM ET — all 11 belts match the board (Gane, Ulberg, Strickland, Makhachev, Gaethje, Volkanovski, Yan, Van, Harrison, Silva, Dern; Van 1 = known lag, board keeps 2). ESPN MMA index shows no story newer than the UFC 335 takeaways piece. Content carried.
+- MARKETS: weekend; Dec 11 closes re-confirmed (La Nación/AP, Finviz in search: S&P 7,066.17 +0.3%, Dow 48,993.88 −0.3%, Nasdaq 23,587.96 +1.1%; week S&P −3.2%, Dow −3.5%, Nasdaq −2.5%). No Sunday futures coverage found. Unchanged.
+- CYBER: no KEV batch after Dec 11 found (Security Affairs Dec 10/11 re-checked); Fortinet/TeamCity due TODAY Dec 13; Vite due Dec 14. Unchanged. No New tags this run.
