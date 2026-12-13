@@ -28371,3 +28371,8 @@ deleting and report how many days were removed.
 - MARKETS: weekend; Dec 11 closes re-confirmed (AP via La Nación: S&P 7,066.17 +19.60, Nasdaq 23,587.96 +253.62, Dow 48,993.88 −154.71). Unchanged.
 - CYBER: no KEV batch after Dec 11 and no newer dated breach found in search. Fortinet CVE-2026-147577 / TeamCity CVE-2026-136858 due TODAY Dec 13; Vite due Dec 14. Unchanged.
 - New tags: MMA ESPN takeaways item only; 3:35 PM New tags (UFC 337, indictment, USCYBERCOM, HashiCorp) cleared (in 2026-12-13-1535 snapshot).
+
+## Run log — added 2026-12-13 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-13-1635, ~4:35 PM ET run; markets CLOSED — weekend)
+- MMA: ESPN champions page re-fetched ~4:35 PM ET — all 11 belts match the board (Gane, Ulberg, Strickland, Makhachev, Gaethje, Volkanovski, Yan, Van, Harrison, Silva, Dern). No new UFC news since UFC 335 found. "New" tag on the ESPN takeaways item cleared (it is in the 2026-12-13-1605 snapshot).
+- MARKETS: weekend; Dec 11 moves re-checked (AP via La Nación; STL.News Reuters prelim Dow −0.31%, S&P +0.27%, Nasdaq +1.07%). A New Kerala item showing Dow 49,087.14 (−0.13%) conflicts and is NOT used. Unchanged.
+- CYBER: no KEV batch after Dec 11 (Security Affairs Dec 10/11 re-checked); Fortinet CVE-2026-147577 / TeamCity CVE-2026-136858 due TODAY Dec 13; Vite due Dec 14. Unchanged.
