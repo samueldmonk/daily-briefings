@@ -28510,3 +28510,9 @@ deleting and report how many days were removed.
 - CYBER: NEW — Samsung (Crowdfund Insider, published Dec 13 6:44 PM ET, fetched): >10GB of internal documents reportedly exfiltrated via a domestic outsourcing partner managing Samsung's cloud workplace environment; attackers used valid login rights; sensitivity under review — tagged "Reported". KEV: CISA alerts dated Dec 3/7/11 seen; no batch after Dec 11. Tracker-only items (Nestlé, UK nuclear agency, Huntington, Husk Wellness) NOT published.
 - MMA: ESPN champions page fetched ~5:35 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). Rail: nothing newer than UFC 335 takeaways. Content carried.
 - New tags: WS (Investing.com after-bell Lead paragraph, Cloudflare deal sentence, PLAY and RLAY after-hours cards; prior New tags cleared); cyber (Samsung card).
+
+## Run log — added 2026-12-14 (Monday, AFTERNOON EDITION, archive stamp 2026-12-14-1805, ~6:05 PM ET run; markets CLOSED)
+- MARKETS: Investing.com "After-Hours Movers: ORCL, NET, RLAY, PLAY" re-fetched (published 4:56 PM, updated 4:58 PM ET) — ORCL +3%, NET +2.5%, RLAY +8%, PLAY +16% unchanged; its index board matches the AP closes (S&P −1.16%, Dow −1.01%). No later timed after-hours or futures report for Dec 14 found in search. Content carried; prior New tags cleared (nothing new vs 5:35 edition).
+- CYBER: no new dated Dec 14 incident found; no KEV batch after Dec 11 found. Search snippet attributing Dec 10/11 KEV deadlines to "BOD 22-01" IGNORED per the BOD 26-04 block. Samsung New tag cleared.
+- MMA: ESPN champions page fetched ~6:05 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). Rail: nothing newer than UFC 335 takeaways. Content carried.
+- New tags: none this edition.
