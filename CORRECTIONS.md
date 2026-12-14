@@ -28426,3 +28426,9 @@ deleting and report how many days were removed.
 - CYBER: no new verified items; BleepingComputer NemesIIS piece (Dec 10) re-read — Exchange CVE-2026-145693 KEV add "Monday" = Dec 7, already on page. Content carried.
 - MMA: ESPN champions page fetched ~10:00 AM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). Content carried.
 - New tags: WS only (two Lead paragraphs, four mover cards). Chart of the Day → NASDAQ:USAR.
+
+## Run log — added 2026-12-14 (Monday, MORNING EDITION, archive stamp 2026-12-14-1035, ~10:35 AM ET run; markets OPEN)
+- MARKETS: NEW timed print — Around Prague (published 16:11 CET = ~10:10 AM ET, fetched; cites Yahoo Finance market data): Dow +91.16 (+0.19%) 49,085.04, S&P 500 +44.53 (+0.63%) 7,110.70, Nasdaq +242.98 (+1.03%) 23,830.94 — all three points/levels check against the Dec 11 closes; Russell +0.78%, VIX −3.18% to 22.51; ORCL +5.5% $102.53, TSLA +4.7% $365.45 (no reason given), AMD +3.5%, AVGO +2.7%, GOOGL +1.8%, AMZN +1.6%, NFLX −3.0% $60.03, WMT/COST/LLY ~−1.0%, BMY −7.2% (Finviz-attributed); 10-yr ~4.90%, WTI +1.1% $78.07, gold −1.1%, BTC −2.1%. Index levels kept out of editorial (% + Dow points only). Nasdaq gain narrowed vs. the 9:47 MLQ reading (+1.30%).
+- CYBER: no KEV batch after Dec 11 found; no new dated breach found in search. Vite CVE-2026-140097 due TODAY Dec 14. Content carried.
+- MMA: ESPN champions page fetched ~10:35 AM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). ESPN MMA index: nothing newer than the UFC 335 takeaways piece. Content carried.
+- New tags: WS only (10:10 AM Lead paragraph; TSLA, AMD/AVGO, NFLX cards). 10:06 New tags cleared (in 1006 snapshot). Chart of the Day stays NASDAQ:USAR.
