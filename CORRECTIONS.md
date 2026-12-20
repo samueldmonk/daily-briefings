@@ -28553,3 +28553,10 @@ deleting and report how many days were removed.
 - CYBER: KEV search again surfaced only the Dec 15/16 batches already on page (govdelivery 436ab52); no new dated Dec 19–20 incident. Content carried.
 - MMA: ESPN champions page fetched ~2:15 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). No UFC news dated Dec 20 found.
 - New tags: none this edition.
+
+## Run log — added 2026-12-20 (Sunday, MIDDAY EDITION, archive stamp 2026-12-20-1453, ~2:48–2:55 PM ET run; markets CLOSED, weekend)
+- CORRECTION (MMA): Gane vs. Cain Velasquez is the **CO-MAIN EVENT** of RAF 18 (Feb. 13, Fresno), NOT the headliner — Fightful ("Cain Velasquez To Face Ciryl Gane At Real American Freestyle") and MMA Sucka ("Ciryl Gane vs Cain Velasquez confirmed for RAF 18 co-main event") both say co-main. Page wording changed from "headlining" to "in the co-main event of". Never describe it as the RAF 18 headliner.
+- MARKETS: no new session; no week-ahead preview dated the Dec 21 week found. Fri Dec 18 closes carried unchanged.
+- CYBER: KEV search again surfaced only the Dec 16 (govdelivery 436ab52) and Dec 17 (Security Affairs: PingAM/Barracuda/Drupal, due Dec 20) batches already on page; no batch dated Dec 19–20, no new dated incident. Content carried; countdowns unchanged (same calendar day).
+- MMA: ESPN champions page fetched ~2:50 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). ESPN sidebar items (Strickland vs Imavov UFC 337, indictments) already on page. No UFC news dated Dec 20 found.
+- New tags: none this edition.
