@@ -28541,3 +28541,9 @@ deleting and report how many days were removed.
 - CYBER: KEV search returned only the Dec 15/16 batches already on page (govdelivery 22-CVE bulletin); no batch after Dec 18 and no new dated Dec 19–20 incident found. Content carried; KEV countdowns unchanged (same calendar day).
 - MMA: ESPN champions page fetched ~1:15 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). No new UFC news dated Dec 20 found. Champions-board fetch note re-stamped.
 - New tags: none this edition.
+
+## Run log — added 2026-12-20 (Sunday, MIDDAY EDITION, archive stamp 2026-12-20-1354, ~1:52–1:58 PM ET run; markets CLOSED, weekend)
+- MARKETS: no new session. Fri Dec 18 close re-corroborated via search (Finviz "Dow adds 600 points as stocks secure weekly wins"; investingLive Dow +1.23%, Nasdaq +1.92%). No week-ahead preview dated this week found. Closes carried unchanged.
+- CYBER: KEV search returned only the Dec 15/16 batches already on page (govdelivery 22-CVE bulletin 436ab52); no batch after Dec 18, no new dated Dec 19–20 incident. Content carried.
+- MMA: ESPN champions page fetched ~1:53 PM ET — all 11 belts match the board (Van 1 = known lag, board keeps 2). UFC 335 (Dec 12, T-Mobile Arena) results re-confirmed from ESPN articles: Lopes KO1 Oliveira 0:58 (BMF), Pereira KO2 Pavlovich 2:28. ESPN also confirms Gane's 2nd defence = UD Hokit, UFC 334. NEW items published: UFC returns to The O2 London March 20, 2027 (ESPN, Dec 16; tickets on sale Jan 29; no bouts confirmed); Gane vs. Cain Velasquez headlines RAF 18, Feb 13, Fresno (ESPN, Dec 13; Demetrious Johnson vs. Merab Dvalishvili also on card).
+- New tags: two MMA Around the Sport items.
