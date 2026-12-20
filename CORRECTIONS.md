@@ -28560,3 +28560,9 @@ deleting and report how many days were removed.
 - CYBER: KEV search again surfaced only the Dec 16 (govdelivery 436ab52) and Dec 17 (Security Affairs: PingAM/Barracuda/Drupal, due Dec 20) batches already on page; no batch dated Dec 19–20, no new dated incident. Content carried; countdowns unchanged (same calendar day).
 - MMA: ESPN champions page fetched ~2:50 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). ESPN sidebar items (Strickland vs Imavov UFC 337, indictments) already on page. No UFC news dated Dec 20 found.
 - New tags: none this edition.
+
+## Run log — added 2026-12-20 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-20-1537, ~3:08–3:25 PM ET run; markets CLOSED, weekend)
+- MARKETS: no new session; search for a Dec 21 week-ahead/futures preview found nothing dated this week. Fri Dec 18 official closes carried unchanged.
+- CYBER: KEV search surfaced only the Dec 15/16 batches already on page (govdelivery 436ab52); no batch dated Dec 19–20, no new dated incident. Content carried; countdowns unchanged (same calendar day).
+- MMA: ESPN champions page fetched ~3:15 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). ESPN sidebar: no items newer than those already on page. No UFC news dated Dec 20 found.
+- New tags: none this edition.
