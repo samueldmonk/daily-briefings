@@ -28535,3 +28535,9 @@ deleting and report how many days were removed.
 - CYBER: search found no KEV batch after Dec 18 (latest govdelivery/Security Affairs results are Dec 15/16 batches already on page); no new dated Dec 19–20 incident found. Content carried.
 - MMA: ESPN champions page fetched ~12:35 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). No new UFC news dated Dec 20 found. Content carried; champions-board fetch note re-stamped.
 - New tags: none this edition.
+
+## Run log — added 2026-12-20 (Sunday, MIDDAY EDITION, archive stamp 2026-12-20-1311, ~1:10–1:20 PM ET run; markets CLOSED, weekend)
+- MARKETS: no new session (weekend); search for a Dec 21 week-ahead/futures preview found nothing dated this week. Fri Dec 18 official closes carried unchanged.
+- CYBER: KEV search returned only the Dec 15/16 batches already on page (govdelivery 22-CVE bulletin); no batch after Dec 18 and no new dated Dec 19–20 incident found. Content carried; KEV countdowns unchanged (same calendar day).
+- MMA: ESPN champions page fetched ~1:15 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). No new UFC news dated Dec 20 found. Champions-board fetch note re-stamped.
+- New tags: none this edition.
