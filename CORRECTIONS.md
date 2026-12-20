@@ -28584,3 +28584,9 @@ deleting and report how many days were removed.
 - CYBER: KEV search surfaced only the Dec 15/16 batches already on page (govdelivery 436ab52, Security Affairs record-22); no batch dated Dec 19–20, no new dated incident. Content carried; countdowns unchanged (same calendar day).
 - MMA: ESPN champions page fetched ~4:40 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). ESPN sidebar: newest items (Overeem vs. Zimmerman, London O2 2027, Japan return) already on page. No UFC news dated Dec 20 found.
 - New tags: none; the UFC London 2027 New tag (present in the 1621 snapshot) cleared.
+
+## Run log — added 2026-12-20 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-20-1722, ~5:20–5:35 PM ET run; markets CLOSED, weekend)
+- MARKETS: no new session; week-ahead search for Dec 21 returned only Dec 8–18 coverage. Fri Dec 18 official closes carried unchanged.
+- CYBER: KEV search surfaced only the Dec 15/16 batches already on page (govdelivery 436ab52, Security Affairs record-22); no batch dated Dec 19–20; breach/ransomware search found nothing dated Dec 19–20. Content carried; countdowns JS-computed.
+- MMA: ESPN champions page fetched ~5:25 PM ET — all 11 belts match the board (Gane, Ulberg, Strickland, Makhachev, Gaethje, Volkanovski, Yan, Van, Harrison, Silva, Dern). ESPN sidebar: no items newer than those on page. No UFC news dated Dec 20 found.
+- New tags: cleared the stale New tag on "Gane to wrestle Velasquez" (item present in every snapshot since 1354).
