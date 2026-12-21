@@ -28608,3 +28608,9 @@ deleting and report how many days were removed.
 - CYBER: KEV search surfaced only the Dec 15/16 batches already on page (govdelivery 436ab52, Security Affairs record-22); no batch dated Dec 19–20; breach/ransomware search found nothing dated Dec 19–20 (newest BlackFog tracker update Dec 4). Content carried; countdowns JS-computed.
 - MMA: ESPN champions page fetched ~6:38 PM ET — all 11 belts match the board (Gane 1, Ulberg 0, Strickland 0, Makhachev 1, Gaethje 0, Volkanovski 2, Yan 1, Van 1 = known lag/board keeps 2, Harrison 1, Silva 0, Dern 1). ESPN sidebar: no items newer than those on page. No UFC news dated Dec 20 found. Fetch notes re-stamped ~6:40 PM ET.
 - New tags: none this edition.
+
+## Run log — added 2026-12-20 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-20-1906, ~7:05–7:15 PM ET run; markets CLOSED, weekend; outside the 8 AM–6 PM window)
+- MARKETS: no new session; futures search for Sun Dec 20 found nothing dated this week. Fri Dec 18 official closes carried unchanged.
+- CYBER: KEV search surfaced only the Dec 15/16 batches already on page (govdelivery 436ab52); no batch dated Dec 19–20. NEW Breaches cards from eSecurity Planet weekly roundup (Dec 18, fetched): Redsys payment gateway (~500,000 cards potentially exposed incl. full numbers/expiry/CVV), Avant (vendor credentials; nearly 11 million people potentially affected; undetected 6+ months), Mailbird Next official installers/updates distributing malware. Tagged New.
+- MMA: ESPN champions page fetched ~7:07 PM ET — all 11 belts match the board (Gane, Ulberg, Strickland, Makhachev, Gaethje, Volkanovski, Yan, Van, Harrison, Silva, Dern; Van at 1 defence = known lag). No UFC news dated Dec 20 found.
+- New tags: three cyber Breaches cards (Redsys, Avant, Mailbird).
