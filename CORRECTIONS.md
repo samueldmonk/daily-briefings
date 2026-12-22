@@ -28708,3 +28708,10 @@ deleting and report how many days were removed.
 - CYBER: both Dec 22 KEV due dates re-confirmed as Dec 25 (iPCRiME). Ivanti still has no restoration date (CyberScoop). NEW: Valais/FMEP breach, Dark Project's Dental365 claim (UNCONFIRMED by the company).
 - MMA: ESPN champions page fetched ~5:10 PM ET — all 11 belts match (Van 1 = known lag). NEW: Costa's March/May offers (nothing booked), Figueiredo first offered Kron Gracie.
 - New tags: WS (1 lead paragraph, ANT, KBH), cyber (2 breach cards), MMA (2 Around the Sport items). Prior New tags cleared.
+
+## Run log — added 2026-12-22 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-22-1751, ~5:49–5:56 PM ET run; markets CLOSED)
+- MARKETS: Dec 22 index closes re-fetched (AP via Yahoo Finance), unchanged. Closing stock moves now sourced (Unusual Whales, 4:24 PM ET): CDNS −13.9% ($277.71), COHR −12.6%, SNPS −10.7%, LITE −8.1%. These REPLACE the StockTitan 3:01 PM ET readings for those four; MRVL, LRCX, AMAT, MP, UAMY, FLO and FMC are still 3:01 PM ET readings. Sector funds at the close: energy +1.5%, comm. services +0.9%, staples +0.8%, tech −2.3%, industrials −0.2%. Chart of the Day is now CDNS. Hub Group −9.9% after hours at 4:36 PM ET (EY not standing for reappointment). No evening futures source was found.
+- CAUTION: NY Post's Dec 22 story gives Nasdaq −1.2% / S&P −0.50%; those are NOT the official closes. StockAnalysis's after-hours page returned a stale Nov 20 copy; do not use.
+- CYBER: both Dec 22 KEV due dates re-confirmed as Dec 25 (The Circuitry). CISA's own alert appears in search, but the page could not be opened. Ivanti still has no restoration date (TechTarget). NEW: StickerApp breach.
+- MMA: ESPN champions page fetched ~5:50 PM ET — all 11 belts match (Van 1 = known lag). NEW: Magomedov vs. Mousasi grappling (Dec 24). CORRECTED: Aldo says he MUST ASK the UFC about bare-knuckle boxing (Sherdog); the page had said he already asked.
+- New tags: WS (1 lead paragraph, COHR/LITE, CDNS/SNPS, HUBG, Fed path), cyber (1 Ivanti paragraph, StickerApp), MMA (2 Around the Sport items). Prior New tags cleared.
