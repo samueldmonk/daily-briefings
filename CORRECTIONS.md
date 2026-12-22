@@ -28691,3 +28691,12 @@ deleting and report how many days were removed.
 - CYBER: both Dec 22 KEV due dates re-confirmed as Dec 25 (iPCRiME, re-fetched). CISA's own Dec 22 alert was not found by search. NEW: Don Quijote/majica (748,515 customers), SUOMIRAT (Elastic, via BreachNews), State Trustees Victoria (REPORTED by The Guardian, scope unknown).
 - MMA: ESPN champions page fetched ~4:03 PM ET — all 11 belts match (Van 1 = known lag). NEW: Krause/Molina/Minner bond terms (pleas entered Dec 14), Fiorot vs. Wang Cong at UFC Cleveland (eligible from Jan 19), Lapilus wins PFL bantamweight title.
 - New tags: WS (lead, 2 after-hours cards), cyber (Ivanti paragraph, 3 breach cards), MMA (top-story paragraph, 2 Around the Sport items). Prior New tags cleared.
+
+## Run log — added 2026-12-22 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-22-1638, ~4:34–4:45 PM ET run; markets CLOSED)
+- MARKETS — VERIFIED DEC 22 CLOSES (AP via Yahoo Finance, Yahoo closing board and Around Prague's 4:20 PM ET board agree; every point change reconciles with Dec 21): S&P 500 7,318.07 (−31.09, −0.42%), Dow 49,781.23 (−18.60, −0.04%), Nasdaq 24,745.98 (−271.30, −1.08%), R2K 2,676.87 (−18.79, −0.70%), VIX 17.35. Week to date: S&P +0.2%, Dow +0.4%, Nasdaq −0.6%, R2K −0.4%. These SUPERSEDE the 4:18 PM edition's "about −0.6% / −1.2%" readings.
+- Closing moves: NVDA −4.6%, AMD −5.8%, AVGO −2.7%, GILD +3.8%, COP +2.2% (AP); INTC −3.94%, MSTR +6.09%, XOM +1.78%, COST +1.66% (Around Prague). COHR −13.64%, LITE −8.80%, CDNS −12.80%, MP +15.85%, FLO +15.90%, FMC −10.63% are StockTitan 3:01 PM ET readings, NOT closes. WTI Feb settled $84.34 (+3.3%); Brent $93.90 (+3.6%); 10-yr 5.01%.
+- KB Home Q4 (company release): EPS $1.07, revenue $1.54B, net orders −24%. Its after-hours price move was NOT confirmed. TheStreet Pro's after-hours list returned a stale October 27 copy — do not use.
+- CYBER: both Dec 22 KEV due dates re-confirmed as Dec 25 (iPCRiME). CISA's own Dec 22 alert now appears in search, but the page could not be opened. NEW: University Hospitals (Cleveland) notice, AT&T–FCC settlement ($75M spending + $15M payment; separate from the $59M 43-state deal).
+- MMA: ESPN champions page fetched ~4:35 PM ET — all 11 belts match (Van 1 = known lag). NEW (Sherdog, Dec 22): White open to Harrison–Nunes at 145 (nothing booked), Błachowicz on Procházka.
+- New tags: WS (2 lead paragraphs, FLO, FMC, 2 KB Home cards), cyber (2 breach cards), MMA (2 Around the Sport items). Prior New tags cleared.
+- NOTE: /tmp/work is not writable; keep scripts in the outputs folder.
