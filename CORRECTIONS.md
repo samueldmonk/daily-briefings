@@ -28700,3 +28700,11 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~4:35 PM ET — all 11 belts match (Van 1 = known lag). NEW (Sherdog, Dec 22): White open to Harrison–Nunes at 145 (nothing booked), Błachowicz on Procházka.
 - New tags: WS (2 lead paragraphs, FLO, FMC, 2 KB Home cards), cyber (2 breach cards), MMA (2 Around the Sport items). Prior New tags cleared.
 - NOTE: /tmp/work is not writable; keep scripts in the outputs folder.
+
+## Run log — added 2026-12-22 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-22-1718, ~5:08–5:20 PM ET run; markets CLOSED)
+- MARKETS: Dec 22 closes carried from the 1638 edition, unchanged. KB Home after hours: −4% (Investing.com, 4:58 PM ET); Benzinga's quote box shows $36.76, −5.01%, which reconciles with the $38.70 close (+2.65% on the day). Benzinga's article text says "down 4.42% ... $36.39"; that pair does NOT reconcile with $38.70, so it is not published. Anthropic closed $137.85 (−10.65, −7.17%), replacing the 12:10 PM reading. Trump on signing the chip bill: "we'll see" (StreetInsider headline, 5:05 PM ET; article paywalled).
+- ⚠ STALE TRAP: StreetInsider's "After-Hours Movers: KBH, WOR, IONQ, TLSI, INNV" is dated SEPTEMBER 22, 2026, and says KBH ROSE 2%. Do not use it for December.
+- Intel's China AI-chip deals are COMMITMENTS; Investing.com, citing Reuters, says no firm orders have been placed. Card headline changed from "orders" to "commitments".
+- CYBER: both Dec 22 KEV due dates re-confirmed as Dec 25 (iPCRiME). Ivanti still has no restoration date (CyberScoop). NEW: Valais/FMEP breach, Dark Project's Dental365 claim (UNCONFIRMED by the company).
+- MMA: ESPN champions page fetched ~5:10 PM ET — all 11 belts match (Van 1 = known lag). NEW: Costa's March/May offers (nothing booked), Figueiredo first offered Kron Gracie.
+- New tags: WS (1 lead paragraph, ANT, KBH), cyber (2 breach cards), MMA (2 Around the Sport items). Prior New tags cleared.
