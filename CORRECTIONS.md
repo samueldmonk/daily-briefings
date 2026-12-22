@@ -28664,3 +28664,10 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~2:05 PM ET — all 11 belts match (Van 1 = known lag). NEW: St-Pierre on Gaethje/McGregor, Pimblett, Hokit–Chimaev at 205 (a playful callout, NOT a booked fight), Aldo bare-knuckle request.
 - New tags: WS (as-of paragraph, strategists), cyber (top story, 2 patch items, 1 CVE, 1 KEV, 2 breach cards), MMA (4 Around the Sport items). Prior New tags cleared.
 - archive.html: the grid background + polish CSS block was missing and has been added.
+
+## Run log — added 2026-12-22 (Tuesday, MIDDAY EDITION, archive stamp 2026-12-22-1443, ~2:41–2:50 PM ET run; markets OPEN)
+- MARKETS (intraday, not closes): Around Prague live page (Yahoo data) 2:33 PM ET: S&P 500 −0.58%, Dow −0.18%, Nasdaq −1.22%, R2K −0.66%, VIX 17.41, 10-yr 5.007%, WTI $84.17 (+2.72%), gold $3,610.60; NVDA −4.24%, AMD −6.13%, INTC −4.21%, XOM +1.89%, META +1.37%, COST +1.13%. TheStreet Pro could not be fetched; its 12:10–12:42 PM ET figures are carried.
+- NEW: S&P Global Ratings cut NVIDIA from AA to AA-, outlook negative (StockAnalysis, 12:53 PM ET). S&P says investigations have NOT established any violations. Missed by the 12:56–2:06 PM editions.
+- CYBER: both Dec 22 KEV due dates re-confirmed as Dec 25 (iPCRiME, re-fetched; CISA's own alert not found by search). NEW: Erie Indemnity 8-K, CSG staged recovery, Speedo/Yotpo, LastPass LimoLane phishing (impersonation, NOT a LastPass breach), Ivanti CVE-2026-126124 (10.0) has NO evidenced link to the cloud incident.
+- MMA: ESPN champions page fetched ~2:41 PM ET — all 11 belts match (Van 1 = known lag). NEW: Makhachev signs with RAF, Malott UFC 336 backup, Usman Nurmagomedov tease (NO signing announced), Esembaev at LFA 248, Lopes corrected to No. 4 at lightweight. Replaced outdated ESPN rankings headlines with the post-UFC 335 ones.
+- New tags: WS (3 lead paragraphs, NVDA), cyber (Ivanti paragraph, 4 breach cards), MMA (1 prospect, 3 Around the Sport items, rankings). Prior New tags cleared.
