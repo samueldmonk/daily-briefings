@@ -28715,3 +28715,10 @@ deleting and report how many days were removed.
 - CYBER: both Dec 22 KEV due dates re-confirmed as Dec 25 (The Circuitry). CISA's own alert appears in search, but the page could not be opened. Ivanti still has no restoration date (TechTarget). NEW: StickerApp breach.
 - MMA: ESPN champions page fetched ~5:50 PM ET — all 11 belts match (Van 1 = known lag). NEW: Magomedov vs. Mousasi grappling (Dec 24). CORRECTED: Aldo says he MUST ASK the UFC about bare-knuckle boxing (Sherdog); the page had said he already asked.
 - New tags: WS (1 lead paragraph, COHR/LITE, CDNS/SNPS, HUBG, Fed path), cyber (1 Ivanti paragraph, StickerApp), MMA (2 Around the Sport items). Prior New tags cleared.
+
+## Run log — added 2026-12-22 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-22-1826, ~6:13–6:26 PM ET run; markets CLOSED)
+- MARKETS: Dec 22 closes re-confirmed, unchanged, from a second outlet (HK01 via Longbridge, 4:29 PM ET): S&P 500 7,318.07, Dow 49,781.23, Nasdaq 24,745.98. NEW: AAPL −0.14%, GOOGL −0.08%, TSLA +0.16%, SK Hynix ADR −4.59%, Golden Dragon index +1.24%, dollar index 106.10. No after-hours quote later than 4:58 PM ET and no evening futures source was found. No report that the chip bill has been signed.
+- ⚠ STALE TRAP: Public.com after-hours pages (e.g. NVDA $141.75, "Dec 22, 10:00 PM EST") show the Dec 21 overnight session under a Dec 22 date. Do not use.
+- CYBER: both Dec 22 KEV due dates re-confirmed as Dec 25 (iPCRiME, The Circuitry). CISA's own alert still could not be opened. NEW: Casa breach; Guitar Center notifications start Dec 23 (SC Media). NOT published (seen only in a search summary, no article found): Muziker, Queensland Health (~29,000).
+- MMA: ESPN champions page fetched ~6:14 PM ET — all 11 belts match (Van 1 = known lag). NEW: Smith vs. Brunson at BKFC KnuckleMania 7 (Feb 27, Miami), Dvalishvili on Johnson (RAF 18).
+- New tags: WS (1 lead paragraph), cyber (Casa, Guitar Center update), MMA (2 Around the Sport items). Prior New tags cleared.
