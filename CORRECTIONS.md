@@ -28919,3 +28919,13 @@ deleting and report how many days were removed.
 - New tags: WS (1 lead paragraph, 1 radar item), cyber (2 breach cards, 1 Also Leading card), MMA (none). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
 - ARCHIVE SCRIPT: the live archive.html shell uses h3.day markup. Use `python3 gen_archive_shell_h3.py <repo path>`; gen_archive_keepshell.py fails on it.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1835; markets CLOSED)
+- RESOLVED — AFTER-HOURS MOVERS DEC 23: CRML −6.60%, USAR −6.01%, MP −5.18% (Benzinga, 5:06 PM ET; other outlets show smaller drops at other times). CMRC +24.92% and SVAQ +59.63% at 6:01 PM ET, RLMD +15.57% at 5:55 PM ET (StockTitan, read in search results only; the page that opened was the 4:24 PM ET copy). Company news confirmed from releases: Haveli buys Commerce.com at $4.15 a share; SVAQ holders approve EigenQ; Relmada files its NDV-01 IND.
+- SVAQ closing date: the release says "before the end of 2026"; a search summary of StockTitan says Dec 28. The page uses the release.
+- MARKETS: Dec 23 index closes and VIX 15.68 re-confirmed (Yahoo board). STILL OPEN: chip bill (neither signed nor vetoed in search results); no Chinese statement on the July 10 date found. NEXT RUN: markets are open Thursday until 1 PM ET.
+- FETCH NOTE: CISA's Dec 23 alert and the BigCommerce investor page gave client errors.
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26; iPCRiME) and the ServiceNow and Apple Dec 25 dates (Security Affairs) re-read, unchanged. No new item found. NOT used: a tracker's claim of a Criteo 8-K on a cyber incident (no such filing found).
+- MMA: ESPN champions page fetched ~6:35 PM ET — all 11 belts match (Van 1 = known lag). NEW: Zalal asks for Lerone Murphy at UFC 336 (a request, not a booking).
+- New tags: WS (1 lead paragraph, 4 after-hours cards), cyber (none), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
