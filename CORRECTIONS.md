@@ -28852,3 +28852,13 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~2:32 PM ET — all 11 belts match (Van 1 = known lag). Błachowicz–Procházka item expanded in place, so it has no New tag. Harrison–Nunes at 145 was already on the page: search the page before adding an item.
 - New tags: WS (3 lead paragraphs, 3 movers), cyber (3 breach cards), MMA (none). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only the authoritative blocks and the latest run logs were read this run.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1507; markets OPEN)
+- MARKETS (intraday, not closes): Investing.com board, read about 3:05 PM ET via its movers page (93CH-5102582): S&P 7,360.09 (+0.57%), Dow 50,012.52 (+0.46%), VIX 15.85, ANT $152.34 (+10.51%), NVDA $139.78 (+3.59%), SPCX $155.51 (+3.43%), HUBG −13.38%, CRWV +6.73%, SMCI +4.45%, WTI $81.29, March Brent $88.42, 10-yr 5.027%. Nasdaq Composite +0.81% (ticker tag, no level) from its main Wall Street story (5101634), whose own board looked slightly older. MP, CRML and USAR keep their earlier times.
+- NEW: StockAnalysis (12:24 PM ET) on the chip bill: Democrats control both chambers from Jan 3 and signal they would pass it again; key allied-tool limits would not apply until late 2027.
+- STILL OPEN: chip bill (signing session 4 PM ET; neither signed nor vetoed). Still no report tying Nvidia's rise to specific news. NEXT RUN: check it, and add official closes after 4 PM ET.
+- FETCH NOTE: a page opens only after its URL appears in search results; searching "investing.com US stocks movers" unlocked Investing.com. The bare TheStreet Pro page returned an October 26 stored copy: not used.
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26; iPCRiME) and ServiceNow's Dec 25 date (SecurityWeek) re-fetched and unchanged. Apple's Dec 25 date seen in search only. NEW: JR East Ekinet (2,022 login IDs; second attack, separate from the one disclosed Dec 18). MISSED BY EARLIER EDITIONS: Priceline Pharmacy Australia (Wesfarmers Health; not the U.S. travel site; no total given).
+- MMA: ESPN champions page fetched ~3:05 PM ET — all 11 belts match (Van 1 = known lag). NEW: Guest vs. Mammadov (ONE Fight Night 51). Paul's first weigh-in was 201.2.
+- New tags: WS (4 lead paragraphs, 1 mover), cyber (2 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only the authoritative blocks and the latest run logs were read this run.
