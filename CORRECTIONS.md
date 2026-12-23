@@ -28830,3 +28830,15 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~1:34 PM ET — all 11 belts match (Van 1 = known lag). NEW: Paul–Doumbe broadcast timing (Forbes, CBS Sports).
 - New tags: WS (4 lead paragraphs, 2 movers), cyber (4 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: this file is now 7.3 MB and cannot be read in full in one run; only the authoritative blocks and the latest run logs were read. It needs condensing.
+
+## Run log — added 2026-12-23 (Wednesday, MIDDAY EDITION, archive stamp 2026-12-23-1408; markets OPEN)
+- ⚠ KEV — A DEC. 23 BATCH EXISTS (SUPERSEDES "No Dec 23 KEV batch found" in today's earlier entries): Six Apart Movable Type CVE-2026-125615 (9.8) and CVE-2026-144980 (7.5), Quantum CatDV Server CVE-2026-156441 (9.1) and CVE-2026-156442 (7.7). All four due DEC. 26, 2026 (iPCRiME, from CISA's catalog, 1:48 PM ET; Patchwire and Wasteland agree on the dates they give). CISA's own alert appears in search but returned an error when opened. Movable Type needs 9.3.3 / 9.0.13 / 8.8.9 to cover both flaws; 9.3.2 / 9.0.12 / 8.8.8 fix only CVE-2026-125615. CatDV fixed in 10.8.1.
+- ServiceNow stays top of Patch Priority: its Dec 25 date is a day earlier and it also needs no login.
+- MARKETS (intraday, not closes): Investing.com board, read about 2:05 PM ET via its main Wall Street story (5101634): S&P 7,360.36 (+0.58%), Dow 50,037.65 (+0.52%), Nasdaq Composite +0.82% (ticker tag, no level), VIX 15.85, ANT $151.80 (+10.12%), NVDA $138.97 (+2.99%), WTI $80.72, March Brent $88.08, 10-yr 5.025%. Movers page (5102582): SPCX +4.60%, CRWV +5.91%, SMCI +4.62%, HUBG −14.80%, ALM +13.47%. Around Prague's article still measures from Monday's close; not used.
+- NEW: TheStreet Pro (1:15 PM ET), 33 days of 5%+ closes for the SOX this year, most since 2002. StockTitan was still at its 1:06 PM ET update.
+- STILL OPEN: chip bill (signing session 4 PM ET; neither signed nor vetoed). Still no report tying Nvidia's jump to specific news. NEXT RUN: check it, and add official closes after 4 PM ET.
+- CYBER: NEW cards: Orlando Health (missed by earlier editions; no confirmed data theft), ScyllaDB (11 customers = databases read, not all affected accounts), Axpo Poland (no total given).
+- MMA: ESPN champions page fetched ~2:05 PM ET — all 11 belts match (Van 1 = known lag). Poirier item rewritten from ESPN (1:10 PM ET).
+- TOOLING: /tmp/build.py is an old run's file that cannot be overwritten; keep scripts in the session's own folder.
+- New tags: WS (3 lead paragraphs, 1 mover), cyber (KEV panel, Patch Priority, KEV bullet, 4 table rows, 3 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only the authoritative blocks and the latest run logs were read this run.
