@@ -28897,3 +28897,14 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~4:35 PM ET — all 11 belts match (Van 1 = known lag). NEW: Makhachev's hourglass post (no fight announced).
 - New tags: WS (5 lead paragraphs, 5 movers, 1 sector line, 2 after-hours cards, 4 rate rows), cyber (1 breach card), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1707; markets CLOSED)
+- ⚠ CORRECTION — TheStreet Pro REVISED its breadth line: Dec 23 was the first FULL session since SEPT. 26, 2025 in which no S&P 500 stock fell 3% or more. The 4:37 PM ET edition said "since Nov. 28, 2025"; that is stale.
+- RESOLVED — RUSSELL 2000 DEC 23 CLOSE IS 2,688.78 (+11.91, +0.45%), per AP and Yahoo's updated board. This supersedes the "level withdrawn" entry above. AP also confirms the S&P 500 (7,378.44), Dow (50,106.46) and Nasdaq (25,028.96). Year to date, per AP: S&P +7.8%, Dow +4.3%, Nasdaq +7.7%, Russell 2000 +8.3%. VIX 15.68 re-confirmed on Yahoo.
+- RESOLVED — FARM BILL SIGNED Dec 23 at Mar-a-Lago (iHeartRadio page fetched; UPI headline and text seen in search only). Not confirmed: the SNAP-fraud executive order planned for the same event, so it was dropped.
+- STILL OPEN: chip bill (neither signed nor vetoed); no confirmed news-driven after-hours mover.
+- FETCH NOTE: StockAnalysis after-hours page returned a Nov 22 stored copy: not used. CNBC, The Hill, UPI and CISA's Dec 23 alert gave client errors; WTOP and Newstimes blocked by robots.txt.
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26; iPCRiME) and the ServiceNow and Apple Dec 25 dates (Security Affairs, SC Media) re-read, unchanged. MISSED BY EARLIER EDITIONS: Apache Traffic Server CVE-2026-150543 and CVE-2026-150577 (10.0 each per SecurityWeek; the Apache advisory was not fetched).
+- MMA: ESPN champions page fetched ~5:05 PM ET — all 11 belts match (Van 1 = known lag). No new item found.
+- New tags: WS (1 lead paragraph, 1 scorecard row, 1 radar item), cyber (1 vulnerability row), MMA (none). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
