@@ -28842,3 +28842,13 @@ deleting and report how many days were removed.
 - TOOLING: /tmp/build.py is an old run's file that cannot be overwritten; keep scripts in the session's own folder.
 - New tags: WS (3 lead paragraphs, 1 mover), cyber (KEV panel, Patch Priority, KEV bullet, 4 table rows, 3 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only the authoritative blocks and the latest run logs were read this run.
+
+## Run log — added 2026-12-23 (Wednesday, MIDDAY EDITION, archive stamp 2026-12-23-1437; markets OPEN)
+- MARKETS (intraday, not closes): Investing.com board, read about 2:35 PM ET via its premarket story (5102253) and its UK movers page (93CH-5050936): S&P 7,360.13 (+0.57%), Dow 50,026.82 (+0.49%), VIX 15.84, ANT $152.59 (+10.69%), NVDA $139.04 (+3.0%), SPCX $155.94 (+3.72%, down from +4.6%), HUBG −14.07%, MP +11.04%, WTI $81.33, March Brent $88.47, 10-yr 5.029%, 30-yr 5.428%. No Nasdaq Composite reading was on these boards; the page keeps the 2:05 PM ET figure and says so. Benzinga quote pages carry their own timestamps (SPY +0.5% at 2:17 PM, DIA +0.46% and CRML +36.11% at 2:19 PM), but some come back as hours-old stored copies: check "Last update".
+- CAUTION: Kalkine calls ANT +9.41% and SPCX +4.66% Wednesday CLOSES, but the market was still open. Not used. Benzinga gives November core PCE as +0.3% on the month and headline 3.8% a year; TheStreet Pro's unrounded figures (0.246%, 3.75%) stay on the page.
+- STILL OPEN: chip bill (signing session 4 PM ET; neither signed nor vetoed). Still no report tying Nvidia's jump to specific news. NEXT RUN: check it, and add official closes after 4 PM ET.
+- FETCH NOTE: could not be opened: CNBC live page and CISA's Dec 23 alert (client errors), SFGate/AP and securitynewsfeed.com (robots.txt), and StockTitan, the main Investing.com stories, Chalkbeat and BleepingComputer (not in the allowed URL set).
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26) and ServiceNow's Dec 25 date re-confirmed (iPCRiME, SecurityWeek re-fetched). MISSED BY EARLIER EDITIONS: Hazel Health (about 115,000 is CHICAGO only, NOT a total; Henrico's 42,500 is separate), PyMilvus 3.0.6 (no data theft shown), Petbarn (no total given).
+- MMA: ESPN champions page fetched ~2:32 PM ET — all 11 belts match (Van 1 = known lag). Błachowicz–Procházka item expanded in place, so it has no New tag. Harrison–Nunes at 145 was already on the page: search the page before adding an item.
+- New tags: WS (3 lead paragraphs, 3 movers), cyber (3 breach cards), MMA (none). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only the authoritative blocks and the latest run logs were read this run.
