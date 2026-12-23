@@ -28780,3 +28780,13 @@ deleting and report how many days were removed.
 - CYBER: ServiceNow's Dec 25 due date re-confirmed (SecurityWeek, Dec 23); Apple's Dec 25 re-confirmed in search. No Dec 23 KEV batch found. Ivanti still has no restoration date. NEW: Voya Financial (7,696 people in TX and SC only; NO total disclosed), ServiceNow fixed releases.
 - MMA: ESPN champions page fetched ~11:05 AM ET — all 11 belts match (Van 1 = known lag). NEW: Du Plessis on Makhachev (Sherdog).
 - New tags: WS (HUBG, ALM/MP, MU/MSTR, Ives paragraph, March Brent), cyber (ServiceNow releases, Voya), MMA (1 Around the Sport item). Prior New tags cleared.
+
+## Run log — added 2026-12-23 (Wednesday, MIDDAY EDITION, archive stamp 2026-12-23-1137, ~11:34 AM–11:37 AM ET run; markets OPEN)
+- MARKETS (intraday, not closes): Around Prague levels at 11:33 AM ET: 7,330.66 / 49,853.87 / 24,838.28 / R2K 2,670.44, worked out here against Tuesday's closes as about +0.2% / +0.1% / +0.4% / −0.2%. Its index and most stock percentages are STILL measured from Monday's close; do not use them. Investing.com board (no timestamp, read about 11:35 AM ET): S&P +0.14%, Dow +0.12%, ANT $150.28 (+9.0%), SPCX +5.5%, HUBG −18.3%, ALM +14.5%. WTI $81.44 (−3.4%).
+- EIA RESOLVED: crude +827,000 barrels to 423.3 million, week ended Dec 18 (The Fly via TipRanks; Business Upturn says 828,000). CAUTION: gsmglobalnews.com says −0.4 million to 424.2 million; that does not fit the prior week's 422.5 million and was not used.
+- SpaceX's roughly $250 billion Nvidia plan for 2027 is a New York Times report read only through TipRanks; keep the attribution.
+- STILL OPEN: 11:30 AM ET FRN auction result, 1 PM ET TIPS auction, chip bill (signing session 4 PM ET). NEXT RUN: check these, plus noon natural gas storage.
+- ⚠ MMA CORRECTION — Magomedov vs. Mousasi (Hype FC, Yerevan) is DEC. 30 per Sherdog (Dec 23), NOT Christmas Eve as published earlier from MMA Knockout On SI. Fixed.
+- MMA: ESPN champions page fetched ~11:35 AM ET — all 11 belts match (Van 1 = known lag). NEW: Lara–Perez arm injury.
+- CYBER: MISSED BY EARLIER EDITIONS: W3C breach (Dec 19–20) through Nu HTML Checker, GHSA-h42g-x9f9-rgvr (9.8; fixed in 26.12.22), read via KBY Technologies; the W3C post and GitHub advisory could not be fetched. Free-tier Entra logs from Dec 17 expire Dec 24. Trellix HX trio not in KEV as of Dec 23 (BreachNews). Rhysida / Chesterfield Township Police is an UNVERIFIED claim. Apple's Dec 25 due date re-confirmed (MacDailyNews, which wrongly cites the revoked BOD 22-01). No Dec 23 KEV batch found.
+- New tags: WS (4 lead paragraphs, 2 movers, 1 rate row, 1 radar item), cyber (Ivanti logs, Trellix, Nu HTML Checker ×2, 2 breach cards), MMA (2 Around the Sport items). Prior New tags cleared.
