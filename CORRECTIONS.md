@@ -28874,3 +28874,13 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~3:35 PM ET — all 11 belts match (Van 1 = known lag). NEW: referee totals for 2026 (Dean 89).
 - New tags: WS (5 lead paragraphs, 1 mover, 1 rate row), cyber (2 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only the authoritative blocks and the latest run logs were read this run.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1628; markets CLOSED)
+- MARKETS — VERIFIED DEC 23 CLOSES (JBizNews 4:14 PM ET; the finwire.io board and Yahoo's board as quoted in search agree; every change reconciles with Dec 22): S&P 500 7,378.44 (+60.37, +0.82%), Dow 50,106.46 (+325.23, +0.65%), Nasdaq 25,028.96 (+282.98, +1.14%). Russell 2000 2,688.78 (+0.45%) and VIX 15.73 (−9.34%) from the finwire.io board only. Settlements: WTI Feb $81.29 (−3.62%), Brent $90.65 (−3.46%) (Global Eye 24; WTI also JBizNews).
+- ⚠ TRADE TRUCE EXTENDED: the U.S. says it and China agreed Dec 23 to extend the Busan Agreement to JULY 10, 2027 (Bessent/Greer statement, via The Fly; NBC). "The truce expires Jan. 10" is STALE from now on. China had not commented as of 4:13 PM ET.
+- STILL OPEN: official closes for single stocks (NVDA, ANT, SPCX, MP, CRML, USAR), after-hours movers, 10-yr yield at the close, whether the farm bill was signed (no openable report confirmed it), and the chip bill (neither signed nor vetoed).
+- FETCH NOTE: web_fetch returned HTTP 429 repeatedly. CNBC, FourWeekMBA and NewsNation gave client errors. Investing.com could not be re-read, so 3:35 PM ET stock readings stay, labeled as intraday. FourWeekMBA was used from search results only.
+- CYBER: NEW: Casio/Yotpo (1,350,867 records). CISA due dates were NOT re-read this run (iPCRiME was not fetchable; search found nothing on the Dec 23 batch); they are carried from today's earlier entries.
+- MMA: ESPN champions page fetched ~4:05 PM ET — all 11 belts match (Van 1 = known lag). NEW: Paul–Doumbe weigh-in scuffle (BBC).
+- New tags: WS (5 lead paragraphs, 1 mover, 1 sector line, 3 rate rows, 1 radar item), cyber (1 breach card), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run.
