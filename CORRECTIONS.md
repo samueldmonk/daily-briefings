@@ -28884,3 +28884,16 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~4:05 PM ET — all 11 belts match (Van 1 = known lag). NEW: Paul–Doumbe weigh-in scuffle (BBC).
 - New tags: WS (5 lead paragraphs, 1 mover, 1 sector line, 3 rate rows, 1 radar item), cyber (1 breach card), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1637; markets CLOSED)
+- ⚠ CORRECTION — VIX CLOSE DEC 23 IS 15.68 (−9.6%, lowest close since Oct 13; TheStreet Pro, 4:27 PM ET), not 15.73 (finwire.io board). Yahoo's board showed 15.77 at about 4:09 PM ET.
+- ⚠ RUSSELL 2000 DEC 23 LEVEL WITHDRAWN: Yahoo's board shows 2,686.51 (+0.36%), finwire.io 2,688.78 (+0.45%). Only "about +0.4%" (TheStreet Pro) is published. NEXT RUN: confirm the level from AP or another closing report.
+- MARKETS — SINGLE-STOCK CLOSES DEC 23: NVDA $140.81 (+4.36%), ANT $152.91 (+10.92%) (Yahoo); SPCX +3%, AVGO +2.8%, SMCI +5.5%, COHR +5.3%, BE +5.1%, EBAY −2.8%, EXPE and CSGP −2.5%, SOX +1.7% (TheStreet Pro); CRML +14.29%, USAR +4.30%, MP −1.84%, SMH +1.76%, MDXG +19.86%, SA +14.54%, HUBG −11.59% (StockTitan, 4:24 PM ET). S&P 500, Dow and Nasdaq closes re-confirmed on Yahoo. S&P: highest close since Dec 3, all 11 sectors up, 406 up / 92 down.
+- RESOLVED: Nvidia's rise is tied by TheStreet Pro to the New York Times report of a $250 billion SpaceX chip order.
+- CAUTION: Particle's "Trump signs farm bill" page is a stored copy from 10:20 AM ET, BEFORE the 4 PM ET signing. Not used as confirmation. Farm-bill signing STILL OPEN; chip bill neither signed nor vetoed.
+- AFTER HOURS: only quotes from about 4:09 PM ET (ANT $153.66, NVDA $140.77). NEXT RUN: look for later movers.
+- FETCH NOTE: CISA's Dec 22 alert and NewsNation gave client errors; IBTimes blocked by robots.txt.
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26; iPCRiME) and Apple's Dec 25 date (MacDailyNews) re-read, unchanged. ServiceNow's Dec 25 date was NOT re-read; carried from today's earlier entries. NEW: Rolex Hong Kong (about 157,000, preliminary, HONG KONG only; no worldwide total).
+- MMA: ESPN champions page fetched ~4:35 PM ET — all 11 belts match (Van 1 = known lag). NEW: Makhachev's hourglass post (no fight announced).
+- New tags: WS (5 lead paragraphs, 5 movers, 1 sector line, 2 after-hours cards, 4 rate rows), cyber (1 breach card), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run.
