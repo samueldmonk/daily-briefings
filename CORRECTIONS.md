@@ -28862,3 +28862,15 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~3:05 PM ET — all 11 belts match (Van 1 = known lag). NEW: Guest vs. Mammadov (ONE Fight Night 51). Paul's first weigh-in was 201.2.
 - New tags: WS (4 lead paragraphs, 1 mover), cyber (2 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only the authoritative blocks and the latest run logs were read this run.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1536; markets OPEN)
+- ⚠ CORRECTION — THE 4 PM ET SIGNING SESSION IS FOR THE FARM BILL, at Mar-a-Lago, plus a SNAP-fraud executive order (AP via PBS News, 2:18 PM ET; Reuters headlines agree). Earlier editions listed it as the moment to watch for the CHIP bill. The AP report does not mention the chip bill.
+- MARKETS (intraday, not closes): Investing.com board, read about 3:35 PM ET via its second movers page (93CH-5102761, Dell/Disney): S&P 7,360.92 (+0.59%), Dow 50,018.26 (+0.48%), VIX 15.91, ANT $152.81 (+10.86%), NVDA $139.61 (+3.47%), SPCX $155.34 (+3.32%), CRWV +5.69%, SMCI +4.73%, HUBG −11.83%, MDXG +20.85%, RGTI −6.14%, WTI $81.43, March Brent $88.54, 10-yr 5.023%, 30-yr 5.422%. Nasdaq Composite +0.94% (ticker tag, no level; main Wall Street story 5101634). ALM +13.23% and IONQ −4.98% from the first movers page (5102582).
+- NEW: TheStreet Pro (3:29 PM ET), Bloomberg U.S. Aggregate −0.7% for 2026 through Tuesday.
+- Chip-bill deadline: Reuters says Jan 1 (received Dec 21); The Washington Sun says Jan 2. The page keeps Reuters.
+- STILL OPEN: chip bill (neither signed nor vetoed). NEXT RUN: add official closes, After-Hours Movers and the farm-bill result.
+- FETCH NOTE: could not be opened: Bloomberg live blog, U.S. News and MMA Mania (robots.txt), The Hill (client error).
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26) re-read, unchanged; ServiceNow's Dec 25 date seen in search only. MISSED BY EARLIER EDITIONS: Vestwell (675,416; notices from Dec 11), NRG Energy (SEC filing Dec 4; no total given).
+- MMA: ESPN champions page fetched ~3:35 PM ET — all 11 belts match (Van 1 = known lag). NEW: referee totals for 2026 (Dean 89).
+- New tags: WS (5 lead paragraphs, 1 mover, 1 rate row), cyber (2 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only the authoritative blocks and the latest run logs were read this run.
