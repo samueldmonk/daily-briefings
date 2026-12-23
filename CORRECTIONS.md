@@ -28908,3 +28908,14 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~5:05 PM ET — all 11 belts match (Van 1 = known lag). No new item found.
 - New tags: WS (1 lead paragraph, 1 scorecard row, 1 radar item), cyber (1 vulnerability row), MMA (none). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1810; markets CLOSED)
+- ⚠ TRUCE vs. EXPORT PAUSES: the truce runs to July 10, 2027, but the published U.S. pause on the BIS Affiliates (50%) Rule and China's published suspension of its October 2025 rare-earth controls both still end JAN. 10, 2027 unless new notices are issued (CASRAI, Dec 23, citing the Federal Register and Benchmark Mineral Intelligence). Do not write that the truce extension already extended those pauses. NEXT RUN: look for a BIS or Chinese commerce ministry notice.
+- MARKETS: Dec 23 index closes re-confirmed (AP via ABC News). STILL OPEN: chip bill (neither signed nor vetoed; White House declined to say, CBS News 5:02 PM ET); no Chinese statement on the July 10 date found; no confirmed after-hours mover.
+- CAUTION: The Motley Fool's Dec 23 wrap says communication services fell 1.05% and technology rose 0.55%, which conflicts with TheStreet Pro (all 11 sectors up, technology +1.3%). Fool sector figures not used.
+- FETCH NOTE: StockAnalysis (Nov 22) and TheStreet Pro (Oct 27) after-hours pages were stored copies: not used. The CNBC live page gave a client error. TheStreet Pro's daily page and StockTitan's Dec 23 page could not be re-opened.
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26; iPCRiME) and the ServiceNow and Apple Dec 25 dates (Security Affairs, MacDailyNews) re-read, unchanged. NEW: IKEA/Yotpo (no total given), Sault Ste. Marie, Anthropic OSS Scanner figures (company's own), Trellix patch timeline.
+- MMA: ESPN champions page fetched ~6:08 PM ET — all 11 belts match (Van 1 = known lag). No new item found.
+- New tags: WS (1 lead paragraph, 1 radar item), cyber (2 breach cards, 1 Also Leading card), MMA (none). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
+- ARCHIVE SCRIPT: the live archive.html shell uses h3.day markup. Use `python3 gen_archive_shell_h3.py <repo path>`; gen_archive_keepshell.py fails on it.
