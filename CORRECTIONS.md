@@ -28948,3 +28948,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: Bloody Elbow gave a client error; Houston Chronicle blocked by robots.txt.
 - New tags: WS (1 lead paragraph, 1 after-hours card), cyber (1 breach card), MMA (1 rankings item). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-2010; markets CLOSED; outside the 8 AM–6 PM window)
+- MARKETS: Dec 23 index closes re-confirmed (AP via CMG Plus). NEW: futures at 8:05 PM ET: S&P 500 flat, Nasdaq 100 −0.1%, Russell 2000 +0.1% (Raspberry Trades). STILL OPEN: chip bill (neither signed nor vetoed in search results); no Chinese statement confirming the July 10 date found. NEXT RUN: markets are open Thursday until 1 PM ET.
+- ⚠ BRENT DEC 23: the settlement is $90.65 (−$3.25, −3.46%; Global Eye 24 and House of Saud, citing Reuters). AP's market wrap says $88.45 (−3.2%), possibly a different contract month; AP does not say. Do not "correct" $90.65 to AP's figure.
+- CYBER: ServiceNow's Dec 25 date and CVSS 9.3 (SecurityWeek) and the DC Water claim (BreachNews) re-read, unchanged. The Dec 23 KEV batch was confirmed in search results, but the Dec 26 due date and Apple's Dec 25 date were carried, not re-read. NEW: Omaha officials decline to confirm INC Ransom's role (WOWT); WOWT calls Dec 13 a Saturday, but it was a Sunday.
+- MMA: ESPN champions page fetched ~8:05 PM ET — all 11 belts match (Van 1 = known lag). No new item found. NOT used: "Figueiredo vs. Moreno 5" (BoxingNews presents it as a flyweight MMA rematch; a Yardbarker headline calls it a grappling match).
+- FETCH NOTE: CISA's Dec 22 and Dec 23 alerts gave client errors; the iPCRiME and Nebraska Public Media pages could not be opened.
+- New tags: WS (1 lead paragraph), cyber (1 breach card), MMA (none). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
