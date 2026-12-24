@@ -28938,3 +28938,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: CISA's Dec 23 alert and swingfolio.com gave client errors; mmamania.com and securitynewsfeed.com blocked by robots.txt.
 - New tags: WS (1 radar item), cyber (1 breach card), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1935; markets CLOSED; outside the 8 AM–6 PM window)
+- MARKETS: Dec 23 index closes re-confirmed (AP via Yahoo Finance page). NEW: S&P 500 and Nasdaq 100 futures +0.1%, Russell 2000 futures +0.2%, ANT +1.2% after hours (Raspberry Trades, built 7:33 PM ET from Yahoo prices). STILL OPEN: chip bill (neither signed nor vetoed in search results); no Chinese statement confirming the July 10 date found. NEXT RUN: markets are open Thursday until 1 PM ET.
+- CAUTION: Raspberry Trades says "12 of 12 sectors" because it counts a semiconductor fund as a sector; the S&P 500 has 11. Its trend labels were not used.
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26; iPCRiME) and ServiceNow's Dec 25 date and CVSS 9.3 (SecurityWeek) re-read, unchanged. Apple's Dec 25 date was carried, not re-read. NEW: MoneyGram's $5 million New York settlement (The Record); Quest's Texas count, 212,422 (part of the 2.45 million, not in addition to it).
+- LEADS NOT USED (headlines only): CNY Fertility, Lexington, Ohio appellate courts, IceCure Medical, SyncPress WordPress campaign.
+- MMA: ESPN champions page fetched ~7:35 PM ET — all 11 belts match (Van 1 = known lag). NEW: ClutchPoints pound-for-pound list (opinion, not UFC rankings).
+- FETCH NOTE: Bloody Elbow gave a client error; Houston Chronicle blocked by robots.txt.
+- New tags: WS (1 lead paragraph, 1 after-hours card), cyber (1 breach card), MMA (1 rankings item). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
