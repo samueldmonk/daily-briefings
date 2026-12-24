@@ -28957,3 +28957,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: CISA's Dec 22 and Dec 23 alerts gave client errors; the iPCRiME and Nebraska Public Media pages could not be opened.
 - New tags: WS (1 lead paragraph), cyber (1 breach card), MMA (none). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-2036; markets CLOSED; outside the 8 AM–6 PM window)
+- MARKETS: Dec 23 index closes and VIX 15.68 re-confirmed (Yahoo board on a Motley Fool page, stored 5:44 PM ET). NEW: Anthropic volume 150.1 million shares; Quartz on resale of Nvidia chips. STILL OPEN: chip bill (neither signed nor vetoed in search results); no Chinese statement confirming the July 10 date found. NEXT RUN: markets are open Thursday until 1 PM ET. No futures reading newer than 8:05 PM ET (the Raspberry Trades page could not be opened).
+- ⚠ CAUTION: The Motley Fool (Dec 23) says Anthropic fell 11.2% on MONDAY Dec 21. That is wrong against our record: about −4% Monday and −7.2% Tuesday (to $137.85). It also says Yorkville Ives raised its Anthropic target to $200; Investing.com says the target stayed at $120 and $200 is the bull case. Neither Fool claim was used.
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26; iPCRiME) and ServiceNow and Apple, both due Dec 25 (Security Affairs), re-read, unchanged. MISSED BY EARLIER EDITIONS: the LG Energy Solution / LG CNS / LG Electronics attacks (Dec 6–8) and Osaki Electric ransomware (Nov 15–17), both from Viakoo's Dec 23 roundup on Security Boulevard; the Dark Reading and Kukmin Ilbo originals were not opened. NOT used: a search summary that Qilin claimed Osaki and that 86,565 Chubu customer records may have leaked.
+- MMA: ESPN champions page fetched ~8:35 PM ET — all 11 belts match (Van 1 = known lag). No new item found.
+- FETCH NOTE: CNBC, Babypips and Investrade gave client errors.
+- New tags: WS (1 lead paragraph, 1 radar item), cyber (2 breach cards), MMA (none). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
