@@ -28929,3 +28929,12 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~6:35 PM ET — all 11 belts match (Van 1 = known lag). NEW: Zalal asks for Lerone Murphy at UFC 336 (a request, not a booking).
 - New tags: WS (1 lead paragraph, 4 after-hours cards), cyber (none), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-23 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-23-1908; markets CLOSED; outside the 8 AM–6 PM window)
+- MARKETS: Dec 23 index closes, week and year figures and VIX 15.68 re-confirmed (AP via Yahoo Finance). NEW: Axios notes a rare-earth export ban, which Reuters says China is weighing if the chip bill becomes law, would appear to break the truce. STILL OPEN: chip bill (neither signed nor vetoed in search results); no Chinese statement on the July 10 date looked up. NEXT RUN: markets are open Thursday until 1 PM ET.
+- CAUTION: a search summary said chips "reversed higher" after hours on Trump's Wall Street Journal interview. StockTitan dates that interview report to TUESDAY evening, Dec 22. Not used for Dec 23. StockMarketWatch's after-hours list (BCPC +707%, TPC +573%) looks like bad data: not used.
+- CYBER: Dec 23 KEV batch (four flaws, due Dec 26; iPCRiME) re-read, unchanged. ServiceNow and Apple's Dec 25 date was carried; a search summary restated it for ServiceNow only. NEW: Beta Bionics 8-K (SEC filing read directly; no victim count).
+- MMA: ESPN champions page fetched ~7:05 PM ET — all 11 belts match (Van 1 = known lag). NEW: Strickland apologizes to fans over his motivation for UFC 337.
+- FETCH NOTE: CISA's Dec 23 alert and swingfolio.com gave client errors; mmamania.com and securitynewsfeed.com blocked by robots.txt.
+- New tags: WS (1 radar item), cyber (1 breach card), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
