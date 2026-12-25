@@ -28993,3 +28993,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: Washington Post and The Hill gave client errors; the PaperCut and Security Affairs pages could not be opened.
 - New tags: WS (2 lead paragraphs, 1 mover, 1 radar item), cyber (1 lead paragraph, 4 breach cards, 1 vulnerability row), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-25 (Friday, AFTERNOON EDITION, archive stamp 2026-12-25-1706; CHRISTMAS, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500 and Dow re-confirmed in search results (CNBC). CHIP BILL: still no report of a signing found. 10-YEAR: AP says 5.03% for Thursday, Cointelegraph says 5.04%; the page keeps AP.
+- NEW: bitcoin about $50,300 at 9:55 UTC (4:55 AM ET) Dec 25 (CryptoTicker); other outlets show $49,300 to $50,025 at other times. No afternoon reading was opened. Bitcoin funds +$281.7M on Dec 24, −$1.7B for December so far (Cointelegraph).
+- COINBASE: declined to say how much it lost or to link the ~$80M in withdrawals to the theft (Cointelegraph). Keep attributing every dollar figure to outside trackers.
+- CYBER: NEW ZeroTier breach (CyberInsider). Theft of controller keys is POSSIBLE, not confirmed. PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET). ServiceNow's Dec 25 deadline re-read at SecurityWeek; Apple's Dec 25 and the Dec 26 deadlines were carried. No KEV additions after Dec 23 found in search results.
+- MMA: ESPN champions page fetched ~5:05 PM ET: all 11 belts match (Van 1 = known lag). NEW: McGregor targets July 2027, BKFC afterward (MMA News).
+- FETCH NOTE: CISA's Dec 23 alert, CNBC's week-ahead page and The Company Chronicle gave client errors; PaperCut's notice and MMA News' latest-news page could not be opened.
+- New tags: WS (1 lead paragraph, 1 mover update, 1 rates row), cyber (1 lead paragraph, 1 breach card), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
