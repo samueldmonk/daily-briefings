@@ -28982,3 +28982,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC yields page and Bloody Elbow gave client errors; securitynewsfeed.com blocked by robots.txt.
 - New tags: WS (6 movers, 3 radar items), cyber (7 breach cards, 3 vulnerability rows), MMA (2 Around the Sport items). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-25 (Friday, AFTERNOON EDITION, archive stamp 2026-12-25-1636; CHRISTMAS, markets CLOSED)
+- ⚠ MISSED BY THE 4:16 PM EDITION — COINBASE THEFT, Dec 25: Coinbase confirms a deposit-processing bug was used to take "a small amount" of its OWN cash; no customer funds affected; no amount given. The $80M (CoinDesk) and $86M (Lookonchain) figures are OUTSIDE ESTIMATES: never write that Coinbase confirmed them. COIN closed +3.6% Dec 24 (StockAnalysis) and next trades Mon Dec 28.
+- CHIP BILL: still no report of a signing found. Trump, Dec 24 (ABC News): "you know I'll sign it. But a lot of the details are up to the president."
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-confirmed in search results. Fed minutes due Wednesday Dec 30 (Reuters). Reuters' week-ahead figures (S&P "more than 5%" below its record, "nearly 8%" for the year) were written before the Dec 24 close: do not use.
+- CYBER: PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET). Dec 25 KEV deadline re-read at SC Media; Dec 26 deadline seen in search results only. No KEV additions after Dec 23 found. NEW: Serrala, AMED, Sagawa Express, AirDrop CVE-2026-114015 (no CVSS verified), all from CyberSIXT; its linked originals were not opened. Movable Type CVE-2026-125615 is scored 9.8 or 9.3 depending on source.
+- LEADS NOT USED (headlines only, CyberSIXT): Tohoku Electric (6M records), SUEZ, Fujifilm, Rajasthan sites, Belgium's MR party, Isoskèle, ClickDimensions.
+- MMA: ESPN champions page fetched ~4:35 PM ET: all 11 belts match (Van 1 = known lag). NEW: KSI says the Jake Paul fight is signed; not confirmed by Paul. STRICKLAND "told to vacate" (Bloody Elbow): a search summary says this was fan reaction, not the UFC.
+- FETCH NOTE: Washington Post and The Hill gave client errors; the PaperCut and Security Affairs pages could not be opened.
+- New tags: WS (2 lead paragraphs, 1 mover, 1 radar item), cyber (1 lead paragraph, 4 breach cards, 1 vulnerability row), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
