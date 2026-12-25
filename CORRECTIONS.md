@@ -28966,3 +28966,19 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC, Babypips and Investrade gave client errors.
 - New tags: WS (1 lead paragraph, 1 radar item), cyber (2 breach cards), MMA (none). Prior New tags cleared.
 - NOTE: this file is 7.3 MB; only part of the champions block at the top and the latest run logs were read this run. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-25 (Friday, AFTERNOON EDITION, archive stamp 2026-12-25-1616; CHRISTMAS, markets CLOSED; first run since Dec 23)
+- MARKETS, FINAL CLOSES DEC 24 (1 PM ET close; AP, Reuters, Yahoo board agree): S&P 500 7,430.93 (+52.49, +0.71%); Dow 50,539.15 (+432.69, +0.86%); Nasdaq 25,187.15 (+158.19, +0.63%); Russell 2000 2,701.40 (+12.62, +0.47%). Week +1.8% / +1.9% / +1.2% / +0.5%. Year +8.6% / +5.2% / +8.4% / +8.8%. VIX 14.82. investingLive's 7,431.10 and 50,538.62 are early prints: do not use. NEXT SESSION: Monday Dec 28.
+- STOCK MOVES DEC 24 differ by outlet (Nvidia +0.7% AP/Reuters, +0.44% investingLive; Marvell −2.4% Reuters, −3.03% investingLive). Page says "about 3%" for Marvell.
+- OIL DEC 24: Feb settlements are WTI $80.93 and Brent $90.80 (Reuters, via The Company Chronicle). AP's $88.22 Brent is the MARCH contract; AP's Dec 25 "$80.23" for U.S. crude conflicts with every other source and was not used.
+- CHIP BILL: Trump told NBC News on Dec 24 he WILL SIGN and will not veto. No report of a signing found as of this run. SUPERSEDES every "has not said" line. NEXT RUN: check whether he has signed.
+- IMPERIAL BRANDS: firm-offer deadline moved from Dec 24 to JAN 15, 2027; board "minded to recommend" (Reuters).
+- CYBER: NEW TOP STORY PaperCut NG/MF zero-days, no CVEs yet, fixes 26.0.8 / 25.0.15 due Dec 28, 6 PM ET (BreachNews quoting PaperCut; PaperCut's own notice could not be opened). NEXT RUN: check for early release, CVEs and a KEV listing. Do not confuse with the August chain (CVE-2026-81578 / -82078) or the Dec 10 bulletin.
+- KEV: Dec 25 (ServiceNow, Apple) and Dec 26 (Movable Type x2, CatDV x2) deadlines re-read at Security Affairs and SecurityWeek. No additions after Dec 23 found; CISA's own pages were not opened.
+- ⚠ DO NOT USE: Security Affairs' Dec 24, 2026 story on France's Interior Ministry (Nuñez, TAJ and FPR police files). Its own source link is a Euronews article dated DECEMBER 17, 2025: it appears to be last year's event re-reported.
+- MMA: Doumbe KO6 (2:59) Jake Paul, Dec 24, Dubai (Paul 12-3, Doumbe 2-0); Overeem TKO5 Zimmerman (boxing); Chimaev def. Page 5-0 on points, ALF League 1, Dec 25 (grappling). ESPN champions page fetched ~4:15 PM ET: all 11 belts match (Van 1 = known lag).
+- STRICKLAND: headlines say he was "told to vacate" (Bloody Elbow, page could not be opened). Search summaries conflict on whether that came from the UFC or from fans. Not used; he remains champion and UFC 337 vs. Imavov stands.
+- PRUNING: a fresh clone resets file times, so "find -mtime +21" never prunes. Snapshots dated before 2026-12-04 were removed by filename date instead.
+- FETCH NOTE: CNBC yields page and Bloody Elbow gave client errors; securitynewsfeed.com blocked by robots.txt.
+- New tags: WS (6 movers, 3 radar items), cyber (7 breach cards, 3 vulnerability rows), MMA (2 Around the Sport items). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
