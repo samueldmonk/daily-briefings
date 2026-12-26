@@ -29182,3 +29182,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: securitynewsfeed.com blocked by robots.txt; BleepingComputer's home page and PaperCut's advisory could not be fetched. MMA Mania's home page came back as a months-old copy (do not use); MMA News and BreachNews home pages were copies from earlier on Dec 26.
 - New tags: WS (1 lead paragraph), cyber (2 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, AFTERNOON EDITION, archive stamp 2026-12-26-1536; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-confirmed in search results. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: 2027 earnings forecasts (FactSet via Schwab, Dec 24), bitcoin Fear and Greed Index (BBN Times). CAUTION: Schwab's Dec 24 page lists the Dow's Dec 23 change as +352.23; the right figure is +325.23. Private Banker's Nasdaq close of 25,194 is wrong; keep 25,187.15.
+- CYBER: NEW: ANA overseas tours (about 24,800 customers; separate from its Dec 12-14 mileage-club suspension), Costco Taiwan (870 records). PaperCut still has no fix (due Dec 28, 6 PM ET). REDWIRE and NESTLÉ: no report of a release found as of ~3:36 PM ET (Nestlé countdown ends about 3:57 PM ET). No KEV additions after Dec 23 found in search results; due dates were carried.
+- NOT USED: Fujicco and Mitsui Ocean Cruises breaches (aggregator headlines only, no article found).
+- NEXT RUN: check whether Emperador published the Nestlé data after 3:57 PM ET and change "is due today". Check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~3:35 PM ET: all 11 belts match (Van 1 = known lag). NEW: KSI says the Paul fight is signed for 2027 (MMA News, Dec 24). Adesanya's next opponent was not used (sources conflict).
+- FETCH NOTE: BreachNews' Nestlé page and The Hacker News' Adminer page could not be fetched in a scheduled run. MMA News' home page came back as a copy from earlier on Dec 26.
+- New tags: WS (2 lead paragraphs), cyber (2 breach cards), MMA (1 addition to the top story). Prior New tags cleared.
+- NOTE: only parts of the champions, KEV, fighter, cyber and markets blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
