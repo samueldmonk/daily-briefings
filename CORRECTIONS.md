@@ -29107,3 +29107,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC's week-ahead page gave a client error; BJPENN.com blocked by robots.txt; The Hacker News home page is not fetchable in a scheduled run.
 - New tags: WS (2 lead paragraphs, 1 mover, 1 rates row), cyber (1 paragraph, 3 breach cards), MMA (2 Around the Sport items). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MIDDAY EDITION, archive stamp 2026-12-26-1136; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-confirmed in search results (AP). CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: Iran's Hormuz tanker claims (DISPUTED: Bessent says Iran is lying about mines; shipping groups told AFP drones and missiles; tanker counts differ by Iranian source, so always attribute), oil year-to-date, XOM/CVX, regional banks. Brent $90.80 is the February contract; AP's $88.22 is March. Both are right.
+- CYBER: NEW: RSA Authentication Manager CVE-2026-103052 (9.8, no confirmed attacks, not in KEV; the related Axis flaw CVE-2026-90436 is in KEV), WalletConnect breach. KEV catalog version 2026.12.23, 1,867 entries, still current on Dec 26 (Rescana). PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET). REDWIRE: no report of a release after the 10:49 AM ET deadline found.
+- NOT USED: KLM breach (one aggregator only).
+- NEXT RUN: check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29.
+- MMA: ESPN champions page fetched ~11:35 AM ET: all 11 belts match (Van 1 = known lag). NEW: Maverick vs. Moura and Fiorot vs. Wang on the UFC Cleveland card.
+- FETCH NOTE: The Company Chronicle weekend brief and Startup Fortune (WalletConnect) gave client errors.
+- New tags: WS (2 lead paragraphs, 2 movers), cyber (1 patch item, 1 breach card, 1 vulnerability row, 1 KEV line), MMA (1 card addition, 1 Around the Sport item). Prior New tags cleared.
+- NOTE: only part of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
