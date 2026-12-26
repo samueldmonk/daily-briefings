@@ -29057,3 +29057,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: CISA's Dec 23 alert gave a client error; the two Security Affairs KEV articles could not be opened.
 - New tags: WS (2 lead paragraphs, 2 movers, 1 sector line, 1 rates row), cyber (1 paragraph addition, 2 breach cards, 1 vulnerability row), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-25 (Friday, AFTERNOON EDITION, archive stamp 2026-12-25-2007; CHRISTMAS, markets CLOSED; outside the 8 AM–6 PM window)
+- MARKETS: Dec 24 closes for all four indexes re-confirmed (Yahoo Finance quote board). CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: Japan's record 151.7 trillion yen budget (Reuters via Yahoo Finance); Thursday afternoon 2-year about 4.86% and 30-year about 5.44% (CNBC, search results only; the page itself could not be opened). No bitcoin reading later than 5:20 PM ET was used: Yahoo's board showed 49,814.68 with no time stamp.
+- CAUTION, Rapunzl: its Dec 25 briefing says SpaceX is privately held and does not trade, which conflicts with this site's Nasdaq coverage of SPCX. Used only for "not signed yet". Its report of Chinese rare-earth shares jumping Friday was NOT used (no second source found).
+- CYBER: NEW: n0n lists 22 organizations plus Publicis (unverified; many datasets look vendor-held). UPDATED: ScyllaDB (17 hours to production, source code copied), PaperCut (link between the August and December campaigns unclear). PaperCut still has no CVEs or fix in the sources read (due Dec 28, 3 PM PT = 6 PM ET). No KEV additions after Dec 23 found in search results; KEV due dates were carried.
+- NEXT RUN: from Dec 26, "due today" and "due tomorrow" wording on the cyber page and front page must move on (ServiceNow and Apple overdue; Movable Type and CatDV due that day). Check Redwire after 10:49 AM ET Dec 26 and n0n around Dec 29.
+- MMA: ESPN champions page fetched ~8:05 PM ET: all 11 belts match (Van 1 = known lag). NEW: Usman Nurmagomedov contract details, OKTAGON 100 title fights (MMA News).
+- FETCH NOTE: CISA's Dec 23 alert, Bloody Elbow and CNBC gave client errors; MMA Mania blocked by robots.txt; CoinDesk's price page returned an old copy (do not use).
+- SCRIPT NOTE: /tmp/ed.py is left over from another run and cannot be overwritten. Always write scripts into a fresh mktemp directory.
+- New tags: WS (1 lead paragraph, 2 rates rows), cyber (1 breach card, 1 card addition, 1 paragraph addition), MMA (2 Around the Sport additions). Prior New tags cleared.
+- NOTE: only part of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
