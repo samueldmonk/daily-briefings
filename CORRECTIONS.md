@@ -29117,3 +29117,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: The Company Chronicle weekend brief and Startup Fortune (WalletConnect) gave client errors.
 - New tags: WS (2 lead paragraphs, 2 movers), cyber (1 patch item, 1 breach card, 1 vulnerability row, 1 KEV line), MMA (1 card addition, 1 Around the Sport item). Prior New tags cleared.
 - NOTE: only part of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MIDDAY EDITION, archive stamp 2026-12-26-1207; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500 (7,430.93) and Dow (50,539.15) re-confirmed on Investing.com's quote board. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: Iran's threat to U.S.-linked AI infrastructure in the Gulf, average 2027 S&P 500 target of 8,638 (Truist via Investing.com; the 24% is from the Dec 16 close of 6,974, the 16% from Thursday's close is our own arithmetic), EU ban on seaborne Russian LNG from Jan. 1.
+- CYBER: NEW: Mount Alvernia Hospital (Singapore, no details given), Bank of India (services suspended Dec 24), Nexi total of about 42,000 TRANSACTIONS (not cards or people), Evidian CVE-2026-146670 (9.8 on CVSS 3.1, 9.3 on 4.0; sources differ on whether it is being exploited). PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET). REDWIRE: still no report of a release after the 10:49 AM ET deadline. No KEV additions after Dec 23 found in search results; due dates were carried.
+- NEXT RUN: check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29.
+- MMA: ESPN champions page fetched ~12:05 PM ET: all 11 belts match (Van 1 = known lag). NEW: Bryce Mitchell and the chatbot (Dec 24 story, first time on the page).
+- FETCH NOTE: Press TV and cve.report failed (robots.txt unreachable); BleepingComputer's anacron page could not be fetched.
+- New tags: WS (2 lead paragraphs, 1 radar item), cyber (3 breach cards, 1 vulnerability row), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only the start of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
