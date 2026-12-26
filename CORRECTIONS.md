@@ -29087,3 +29087,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: CISA's Dec 23 alert, The Hill and The Company Chronicle gave client errors; securitynewsfeed.com blocked by robots.txt.
 - New tags: WS (3 lead paragraphs, 1 mover, 1 rates row, 1 radar item), cyber (2 paragraphs, 4 breach cards, 1 card addition, 1 vulnerability row), MMA (1 paragraph, 1 card addition, 1 Around the Sport item). Prior New tags cleared.
 - NOTE: only part of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MORNING EDITION, archive stamp 2026-12-26-1037; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes re-confirmed (Yahoo quote board for all four indexes; AP for the S&P 500, Dow and Nasdaq). CHIP BILL: still no report of a signing found. NEW: China's commerce ministry statement (Benzinga), chip companies' China sales (24/7 Wall St., Dec 26). That article's stock moves differ from other sources (AMAT -1.78% vs. -1.52% earlier; NVDA +0.04%): do not use.
+- CYBER: NEW: PaperCut "no exceptions" on early release (Cloud Security Alliance, Dec 26), Adoptium/Temurin breach, WordPress scanning (Censys), INTERPOL HAECHI VII, and Redwire's Christmas Day "leaking" list. ADOPTIUM: The Hacker News says the download API is OFFLINE; it was back by 07:53 UTC Dec 25 (RuntimeWire, status page). Do not write that it is down.
+- PAPERCUT AUGUST CAMPAIGN: one source says domain admin was reached "within five minutes," the Cloud Security Alliance (citing GreyNoise) says seven. The page now says "within minutes."
+- KEV: no additions after Dec 23 found in search results; due dates were carried. The Alliance's note still cites the revoked BOD 22-01.
+- NEXT RUN: Redwire's deadline (10:49 AM ET Dec 26) falls just after this edition; check for a release and change "is today" and "prepared before the deadline". From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29.
+- MMA: ESPN champions page fetched ~10:35 AM ET: all 11 belts match (Van 1 = known lag). NEW: Strickland "burned out" and his coach's reply, Lopes' return to Manaus (MMA News, Dec 24).
+- New tags: WS (2 lead paragraphs), cyber (1 paragraph, 3 breach cards, 1 card addition), MMA (2 Around the Sport items). Prior New tags cleared.
+- NOTE: only part of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
