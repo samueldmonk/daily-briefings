@@ -29155,3 +29155,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: CISA's Dec 23 alert gave a client error; AP via myMotherLode and Security Affairs' KEV article could not be fetched in a scheduled run.
 - New tags: WS (1 lead paragraph, 1 mover), cyber (2 card additions), MMA none. Prior New tags cleared.
 - NOTE: only the champions and KEV blocks at the top (long lines cut) and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MIDDAY EDITION, archive stamp 2026-12-26-1406; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-confirmed in search results. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: Iran's Saturday claim of five tankers (Xinhua): counts overlap with Friday night's, so never add the daily totals together, and always attribute.
+- CYBER: NEW: Nestlé/Emperador deadline (Dec 26, about 3:57 PM ET per BreachNews' reading of the countdown; data claims unverified, but Nestlé confirmed a breach on Dec 10), Proxmox CVE-2026-158251 (9.4 on CVSS 4.0, 9.1 on 3.1; fixed in 1.6.16). PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET). REDWIRE: no report of a release found as of ~2:05 PM ET. No KEV additions after Dec 23 found in search results; due dates were carried.
+- NEXT RUN: from about 4 PM ET Dec 26, check whether Emperador published the Nestlé data and change "is due today". Check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~2:05 PM ET: all 11 belts match (Van 1 = known lag). NEW: March 6 bouts (SI). Jaden Ortega is not Brian Ortega, who has retired. SI spells his Contender Series opponent both Dasyuev and Dasuyev; this site uses Dasuyev (UFC's own post).
+- FETCH NOTE: CNBC's week-ahead page and Seeking Alpha's market report gave client errors; securitynewsfeed.com blocked by robots.txt; MMA News' latest-news page could not be opened. BreachNews and MMA News index pages came back as copies from earlier on Dec 26.
+- New tags: WS (1 lead paragraph addition), cyber (1 breach card, 1 vulnerability row), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only parts of the champions, KEV, fighter and cyber blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
