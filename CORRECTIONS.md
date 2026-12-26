@@ -29221,3 +29221,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: The420.in gave a client error; New Straits Times blocked by robots.txt. MMA News' home page was a copy from about 4 AM ET.
 - New tags: WS (1 mover, 1 addition), cyber (3 breach cards), MMA (1 card addition). Prior New tags cleared.
 - NOTE: only the start of the champions block at the top and the run logs since Dec 25 were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, AFTERNOON EDITION, archive stamp 2026-12-26-1736; weekend, markets CLOSED)
+- MARKETS: all four Dec 24 closes and the VIX re-confirmed (Swingfolio weekend wrap). CHIP BILL: still no report of a signing found. NEW: Agility Robotics (AGLT) +32.39% for the week, $17.86 Thursday close; week's sector-fund moves.
+- CYBER: NEW and missed by earlier Dec 26 runs: BLACKBOARD offline worldwide (down until at least 4:24 PM ET Dec 27; some customers affected, no data theft confirmed; CASRAI, WJAR) and POINTCLICKCARE nursing-home records offline since Dec 25 (last check found 7:12 AM ET Dec 26; no cyberattack confirmed). Also AQ Life/EGG-NAVI (780,000 records via NemesIIS), Janpara (780,673 records), Gem's missed update. NHG Health is already on the page. PaperCut still has no fix (due Dec 28, 6 PM ET). NESTLÉ: no report of a full release found. No KEV additions after Dec 23 found in search results; due dates were carried.
+- LEADS NOT USED (CyberSIXT, Dec 26): Springer Nature sites offline since Dec 24, Credibom, KOCES (Korean hospital card data), Busan Metro app, Banco Caja Social, Snappi, Pyszne.pl, pgx CVE-2026-160082. Good source: https://cybersixt.com/originals.
+- NEXT RUN: check Blackboard and PointClickCare first, then Gem and Redwire. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~5:35 PM ET: all 11 belts match (Van 1 = known lag). NEW: Sherdog's upset of the year. A search result naming Nicholas Galanti as Urbina's replacement refers to an older booking; not used.
+- FETCH NOTE: The420.in gave a client error; BleepingComputer's home page and the Blackboard and PointClickCare status pages could not be opened in a scheduled run. BreachNews' home page was a copy from 7:14 AM ET and MMA News' from about 4 AM ET.
+- New tags: WS (1 mover, 1 sector note), cyber (4 breach cards, 1 addition), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only the start of the champions block at the top and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
