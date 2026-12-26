@@ -29136,3 +29136,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: Seeking Alpha and Security Boulevard (OT news) gave client errors; maxboxing.com blocked by robots.txt.
 - New tags: WS (1 lead paragraph, 1 mover, 1 radar item), cyber (1 breach card, 1 vulnerability row), MMA none. Prior New tags cleared.
 - NOTE: only the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MIDDAY EDITION, archive stamp 2026-12-26-1306; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-confirmed in search results (Fox Business). CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: deadlines that start on signing (AsumeTech, one source: 270 days for proposed chip-tracking rules, 150 days for the allied-equipment report), Trump's "gets sent to me" (Yahoo News), yen (StockCharts, Dec 23). Sources differ on the Senate vote date (AsumeTech Dec 19; Yahoo News says the day before Monday's House vote): do not print one.
+- CYBER: NEW: anacron CVE-2026-159651 also reached Kali Linux (fixed there Dec 25) and Debian unstable, testing and experimental, Pelayo Seguros (unverified TakeOver claim, deadline Dec 30). PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET). REDWIRE: no report of a release found as of ~1:05 PM ET. No KEV additions after Dec 23 found in search results; due dates were carried.
+- NEXT RUN: check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~1:05 PM ET: all 11 belts match (Van 1 = known lag). No new items found.
+- FETCH NOTE: CNBC's week-ahead page and MMA News' Goddard article gave client errors. BreachNews and MMA News index pages came back as copies from earlier on Dec 26.
+- New tags: WS (1 lead paragraph, 1 radar item), cyber (1 paragraph, 1 breach card), MMA none. Prior New tags cleared.
+- NOTE: only parts of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
