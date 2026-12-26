@@ -29192,3 +29192,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: BreachNews' Nestlé page and The Hacker News' Adminer page could not be fetched in a scheduled run. MMA News' home page came back as a copy from earlier on Dec 26.
 - New tags: WS (2 lead paragraphs), cyber (2 breach cards), MMA (1 addition to the top story). Prior New tags cleared.
 - NOTE: only parts of the champions, KEV, fighter, cyber and markets blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, AFTERNOON EDITION, archive stamp 2026-12-26-1606; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500 and Dow re-confirmed in search results. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: obesity-drug stocks (Stocktwits via Asianet). CAUTION: Stocktwits' index table (S&P 7,428.38, Dow 50,484.22) is not the official close; keep AP's 7,430.93 and 50,539.15. Its "worst week in 14 months"/"since August 2025" lines do not agree, so neither was used.
+- CYBER: NEW: Supré card skimmer (32,000+ customers). NESTLÉ: countdown time (about 3:57 PM ET) has passed; no report of a full release found as of ~4:06 PM ET. PaperCut still has no fix (due Dec 28, 6 PM ET). REDWIRE: no report of a release found. No KEV additions after Dec 23 found in search results; due dates were carried.
+- NEXT RUN: check Nestlé and Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~4:05 PM ET: all 11 belts match (Van 1 = known lag). NEW to the page: rest of the UFC 337 undercard (MMA Junkie, Dec 16).
+- FETCH NOTE: NPR blocked by robots.txt; BreachNews' home page could not be opened in a scheduled run and its Nestlé page was a copy from 11:10 AM ET; MMA News' home page was a copy from about 4 AM ET. PaperCut's bulletin banner still links to the 2023 bulletin (do not use it for the December flaws).
+- New tags: WS (1 mover), cyber (1 breach card, 1 card addition), MMA (1 addition to the UFC 337 card). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
