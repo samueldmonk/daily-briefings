@@ -29145,3 +29145,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC's week-ahead page and MMA News' Goddard article gave client errors. BreachNews and MMA News index pages came back as copies from earlier on Dec 26.
 - New tags: WS (1 lead paragraph, 1 radar item), cyber (1 paragraph, 1 breach card), MMA none. Prior New tags cleared.
 - NOTE: only parts of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MIDDAY EDITION, archive stamp 2026-12-26-1336; weekend, markets CLOSED)
+- MARKETS: all four Dec 24 closes, the 10-year yield (5.03), VIX (14.82), gold and WTI re-confirmed on Yahoo Finance's quote board. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: Lam Research's China share (34% of fiscal 2026 revenue) and the 90 days officials would have to name covered tools and factories (TIKR), Apple and Berkshire on chip-slump days (Yahoo Finance, Dec 26).
+- CAUTION: Reuters' "more than 5% below its record" was written before Thursday's close; after it the S&P 500 is about 4.9% below, so "within 5%" on the page is right. That article's "rebounded 7% over the past week" stays unused.
+- CYBER: NEW detail on HelloFresh (France, eight brands, 16 countries) and Korea Customs Service (KakaoTalk notices, no group has claimed it). PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET). REDWIRE: no report of a release found as of ~1:35 PM ET. No KEV additions after Dec 23 found; the Dec 26 due date for Movable Type/CatDV was re-seen in search results.
+- NEXT RUN: check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~1:35 PM ET: all 11 belts match (Van 1 = known lag). No new items added.
+- FETCH NOTE: CISA's Dec 23 alert gave a client error; AP via myMotherLode and Security Affairs' KEV article could not be fetched in a scheduled run.
+- New tags: WS (1 lead paragraph, 1 mover), cyber (2 card additions), MMA none. Prior New tags cleared.
+- NOTE: only the champions and KEV blocks at the top (long lines cut) and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
