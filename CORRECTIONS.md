@@ -29097,3 +29097,13 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched ~10:35 AM ET: all 11 belts match (Van 1 = known lag). NEW: Strickland "burned out" and his coach's reply, Lopes' return to Manaus (MMA News, Dec 24).
 - New tags: WS (2 lead paragraphs), cyber (1 paragraph, 3 breach cards, 1 card addition), MMA (2 Around the Sport items). Prior New tags cleared.
 - NOTE: only part of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MIDDAY EDITION, archive stamp 2026-12-26-1106; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-confirmed in search results. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW from FinanceFeeds (Dec 26, two pages fetched): bitcoin's Friday-night drop (UTC times converted to ET), Nvidia's week (+0.43%, $141.83). NEW from Startup Fortune: Santa rally count; its S&P close of 7,430.92 is a cent off, keep 7,430.93.
+- FIXED: the Calendar note still said "Released today" for Dec 23 data; it now says "Released Wed Dec 23".
+- CYBER: NEW: HelloFresh (no customer count given), MatchWorks (~25,000), Takahashi/Cognex (unverified claim), PaperCut support-contract advice. PaperCut still has no CVEs or fix as of early Dec 26 (due Dec 28, 6 PM ET). REDWIRE: deadline passed at 10:49 AM ET; no report of a release found, but this run was only minutes later. No KEV additions after Dec 23 found in search results; due dates were carried.
+- NEXT RUN: check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29.
+- MMA: ESPN champions page fetched ~11:05 AM ET: all 11 belts match (Van 1 = known lag). NEW: Lopes on Gaethje, MVP's plans for Doumbe in France (LowKickMMA, Dec 25).
+- FETCH NOTE: CNBC's week-ahead page gave a client error; BJPENN.com blocked by robots.txt; The Hacker News home page is not fetchable in a scheduled run.
+- New tags: WS (2 lead paragraphs, 1 mover, 1 rates row), cyber (1 paragraph, 3 breach cards), MMA (2 Around the Sport items). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
