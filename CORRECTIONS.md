@@ -29164,3 +29164,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC's week-ahead page and Seeking Alpha's market report gave client errors; securitynewsfeed.com blocked by robots.txt; MMA News' latest-news page could not be opened. BreachNews and MMA News index pages came back as copies from earlier on Dec 26.
 - New tags: WS (1 lead paragraph addition), cyber (1 breach card, 1 vulnerability row), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: only parts of the champions, KEV, fighter and cyber blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MIDDAY EDITION, archive stamp 2026-12-26-1436; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-confirmed in search results. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: housing (FinancialMarkets.com, Dec 26). CAUTION: that article says Trump "has not said whether he will sign"; that is out of date (he told NBC News on Dec 24 that he will). No bitcoin reading later than 8:08 AM ET Saturday was found.
+- CYBER: NEW detail on Nestlé (listing's file size 17.0 GB vs. the 51 GB claim, proposed class action, matching samples from The Cabal) and on Redwire's earlier vendor-linked victims (Liberty Mutual, BankInfoSecurity, Dec 7). PaperCut still has no CVEs or fix for the December flaws (due Dec 28, 6 PM ET). REDWIRE: no report of a release found as of ~2:36 PM ET. No KEV additions after Dec 23 found in search results; due dates were carried.
+- NEXT RUN: from about 4 PM ET Dec 26, check whether Emperador published the Nestlé data and change "is due today". Check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~2:35 PM ET: all 11 belts match (Van 1 = known lag). NEW to the page: Battle def. Atangana, PFL Lyon, Dec 19 (MMA News).
+- FETCH NOTE: The420.in gave a client error. BreachNews and MMA News index pages came back as copies from earlier on Dec 26.
+- New tags: WS (1 lead paragraph), cyber (2 card additions), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only parts of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
