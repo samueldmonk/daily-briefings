@@ -29068,3 +29068,12 @@ deleting and report how many days were removed.
 - SCRIPT NOTE: /tmp/ed.py is left over from another run and cannot be overwritten. Always write scripts into a fresh mktemp directory.
 - New tags: WS (1 lead paragraph, 2 rates rows), cyber (1 breach card, 1 card addition, 1 paragraph addition), MMA (2 Around the Sport additions). Prior New tags cleared.
 - NOTE: only part of the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-25 (Friday, AFTERNOON EDITION, archive stamp 2026-12-25-2036; CHRISTMAS, markets CLOSED; outside the 8 AM–6 PM window)
+- MARKETS: Dec 24 closes for all four indexes re-confirmed (Yahoo Finance quote board). CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: chip funds SMH −0.7% and iShares Semiconductor −1% on Thursday, lower for the week; Moderna −1.3% Thursday plus trial data. The Stocktwits article's own close table (Dow 50,484.22, S&P 7,428.38) is an early print: do not use. No bitcoin reading later than 5:20 PM ET was used.
+- CYBER: NEW: Forgejo CVE-2026-159194 (9.9, exploited, fixed in 15.0.15 / 17.0.5, NOT in KEV as of Dec 24; one aggregator, cveinfo.dev, says no known exploitation, but the CVE record and Codeberg say otherwise), Redwire claim on Little Otter Health (unverified), Tenable detail on PaperCut's Dec 28 release. PaperCut still has no CVEs or fix (due Dec 28, 3 PM PT = 6 PM ET). No KEV additions after Dec 23 found in search results; KEV due dates were carried (Dec 25 for ServiceNow and Apple re-seen in search results).
+- NEXT RUN: from Dec 26, "due today" and "due tomorrow" wording on the cyber page and front page must move on (ServiceNow and Apple overdue; Movable Type and CatDV due that day). Check Redwire after 10:49 AM ET Dec 26 and n0n around Dec 29.
+- MMA: ESPN champions page fetched ~8:35 PM ET: all 11 belts match (Van 1 = known lag). NEW: Rodrigues vs. Borralho confirmed for UFC 337 (MMA Knockout On SI).
+- FETCH NOTE: investingLive's bitcoin page gave a server error; the Belgian CCB Forgejo advisory gave a client error; MMA Mania blocked by robots.txt.
+- New tags: WS (1 lead paragraph, 1 mover addition), cyber (1 paragraph, 1 card addition, 1 vulnerability row), MMA (1 card addition). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
