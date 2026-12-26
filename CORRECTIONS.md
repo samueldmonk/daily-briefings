@@ -29126,3 +29126,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: Press TV and cve.report failed (robots.txt unreachable); BleepingComputer's anacron page could not be fetched.
 - New tags: WS (2 lead paragraphs, 1 radar item), cyber (3 breach cards, 1 vulnerability row), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: only the start of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, MIDDAY EDITION, archive stamp 2026-12-26-1236; weekend, markets CLOSED)
+- MARKETS: all four Dec 24 closes re-confirmed (Portfolio Terminal; Kalkine). CHIP BILL: still no report of a signing found (deadline Jan. 1; RIA says "around January 2nd"). NEW from RIA (Dec 26): S&P 500 0.5% above its 200-day average, possible "death cross" as soon as Dec 29, toolmakers' weekly losses. RIA gives chips -4.7% for the week; the page keeps Reuters' -4.4% for the Philadelphia index. RIA cites a CNBC survey average 2027 target of 8,423; Truist's figure on the page is 8,638 (different surveys).
+- CYBER: NEW: Detego Global (unverified MetaEncryptor claim, deadline Dec 30), Solace CVE-2026-146900 (9.9 on CVSS 4.0; Solace's own page was not opened, details via cve.now). PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET; "Dec 29" headlines use Australian time). REDWIRE: no report of a release as of ~12:35 PM ET. No KEV additions after Dec 23 found in search results; due dates were carried.
+- FIXED: a duplicate Bryce Mitchell item on the MMA page was removed.
+- NEXT RUN: check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29 and Detego on Dec 30.
+- MMA: ESPN champions page fetched ~12:35 PM ET: all 11 belts match (Van 1 = known lag). No new items found.
+- FETCH NOTE: Seeking Alpha and Security Boulevard (OT news) gave client errors; maxboxing.com blocked by robots.txt.
+- New tags: WS (1 lead paragraph, 1 mover, 1 radar item), cyber (1 breach card, 1 vulnerability row), MMA none. Prior New tags cleared.
+- NOTE: only the champions and KEV blocks at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
