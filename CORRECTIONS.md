@@ -29035,3 +29035,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: CyberSIXT's home page, CoinGlass and UFC.com's awards article could not be fetched.
 - New tags: WS (1 lead paragraph, 1 radar item), cyber (1 lead paragraph, 1 paragraph addition, 1 Also Leading card, 1 breach card, 3 card additions, 1 vulnerability row addition), MMA (1 lead paragraph, 4 Around the Sport items). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-25 (Friday, AFTERNOON EDITION, archive stamp 2026-12-25-1906; CHRISTMAS, markets CLOSED)
+- MARKETS: Dec 24 closes for all four indexes re-confirmed (Portfolio Terminal and Kalkine pages fetched). CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: S&P 500 point contributors, $183B of Treasury auctions Dec 28-29, Fed minutes at 2 PM ET Dec 30. No bitcoin reading later than 5:20 PM ET was opened. WiseView's S&P close of 7,432.90 is wrong: do not use.
+- KEV: Dec 25 (ServiceNow, Apple) and Dec 26 (Movable Type x2, CatDV x2) deadlines re-read at isMalicious, a third-party KEV listing (copy from the evening of Dec 24); 57 additions in December. It shows ServiceNow at CVSS 10; the page keeps 9.3. No additions after Dec 23 found in search results.
+- CYBER: NEW: Redwire claims (Intermountain Health, Navient, Regence, Premier Inc; deadline 10:49 AM ET Dec 26), Eclipse/Adient claim, Lazarus BLINDINGCAN rewrite (now the spotlight; Storm-3429 moved to desk record), Webmin CVE-2026-156569 (off-by-default setting; NO fixed release confirmed; sources disagree on 2.641 / 2.681 / 2.690). PaperCut still had no CVEs or fix in the sources read (due Dec 28, 6 PM ET).
+- NEXT RUN: check whether Redwire published after its deadline, and whether Webmin 2.690 is out.
+- MMA: ESPN champions page fetched ~7:05 PM ET: all 11 belts match (Van 1 = known lag). NEW: how Chimaev scored (MiddleEasy), Overeem on Verhoeven, Super RIZIN 6 card. ACA 211 (Dec 25) result not checked.
+- FETCH NOTE: CNBC's week-ahead page and Bloody Elbow gave client errors; PaperCut's notice, CoinGlass, CyberSIXT's home page and Security Affairs could not be opened.
+- New tags: WS (2 lead paragraphs, 2 radar items), cyber (2 breach cards, 1 spotlight, 1 vulnerability row, 1 KEV line), MMA (2 Around the Sport items, 1 addition). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
