@@ -29201,3 +29201,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: NPR blocked by robots.txt; BreachNews' home page could not be opened in a scheduled run and its Nestlé page was a copy from 11:10 AM ET; MMA News' home page was a copy from about 4 AM ET. PaperCut's bulletin banner still links to the 2023 bulletin (do not use it for the December flaws).
 - New tags: WS (1 mover), cyber (1 breach card, 1 card addition), MMA (1 addition to the UFC 337 card). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, AFTERNOON EDITION, archive stamp 2026-12-26-1638; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-confirmed in search results. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: record buybacks (Deutsche Bank via Aju Press; $1.2 trillion is an estimate for the full year, not a completed total), Trump on retaliation (Reuters).
+- CYBER: NEW: Mutual of Omaha (23,483 is South Carolina only), McDrogerie.ch/Benu.ch. CAUTION: national totals for Mutual of Omaha conflict (1,037,007 vs. 121,000 on aggregator sites) and a "31,000 customers" subheading for the Swiss shops is unconfirmed; neither was used. PaperCut still has no fix (due Dec 28, 6 PM ET). REDWIRE and NESTLÉ: no report of a release found as of ~4:37 PM ET. No KEV additions after Dec 23 found in search results; due dates were carried.
+- NEXT RUN: check Nestlé and Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~4:35 PM ET: all 11 belts match (Van 1 = known lag). NEW to the page: White on a Jon Jones return (MMA News, Dec 18).
+- FETCH NOTE: CISA's KEV catalog page gave a client error. MMA News' home page was a copy from about 4 AM ET and The Perimeter's tracker a copy from about 1 AM ET.
+- New tags: WS (1 lead paragraph, 1 addition), cyber (2 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
