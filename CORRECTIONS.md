@@ -29045,3 +29045,15 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC's week-ahead page and Bloody Elbow gave client errors; PaperCut's notice, CoinGlass, CyberSIXT's home page and Security Affairs could not be opened.
 - New tags: WS (2 lead paragraphs, 2 radar items), cyber (2 breach cards, 1 spotlight, 1 vulnerability row, 1 KEV line), MMA (2 Around the Sport items, 1 addition). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-25 (Friday, AFTERNOON EDITION, archive stamp 2026-12-25-1936; CHRISTMAS, markets CLOSED; outside the 8 AM–6 PM window)
+- ⚠ CORRECTION — DEC 24 S&P 500 LOSERS: Teradyne was the worst performer (−2.7%), then Ciena and Marvell; NO S&P 500 stock fell 3% or more (TheStreet Pro, 2:02 PM ET). The "Marvell is the biggest loser, about 3%" card used investingLive's early prints and has been replaced. Las Vegas Sands is "about 4%" (TheStreet Pro 4%, investingLive 4.3%).
+- SECTORS DEC 24 differ by source: Reuters has communication services leading (+1.2%); TheStreet Pro has real estate first (+1.2%), then communication services (+1.1%). Both are printed. VIX: page keeps 14.82 (Yahoo board); TheStreet Pro says 14.83, lowest close since Sept. 22.
+- MARKETS: Dec 24 closes for all four indexes re-confirmed (The Market Breakdown page fetched). CHIP BILL: still no report of a signing found; one search summary gives Jan. 3 (end of this Congress) as a cutoff, the page keeps Al Jazeera's Jan. 1. No bitcoin reading later than 5:20 PM ET was opened.
+- KEV: search results showing CISA's catalog give ServiceNow due Dec 25, and CVE-2026-144980 and CVE-2026-156442 due Dec 26. Dates for Apple, CVE-2026-125615 and CVE-2026-156441 were carried. No additions after Dec 23 found. PaperCut still has no CVEs or fix (due Dec 28, 6 PM ET).
+- CYBER: NEW: Everest/Pennsylvania DEP and "X Corp" (Nordstrom and six others), both unverified claims. "X Corp" here is an extortion group, NOT the owner of the social network X. WEBMIN CVE-2026-156569 needs TWO settings on (full PAM conversations AND PAM-only users); earlier editions named only one. A Nuclei test is public; no fixed release confirmed.
+- NEXT RUN: check whether Redwire published after 10:49 AM ET Dec 26, and whether the chip bill was signed.
+- MMA: ESPN champions page fetched ~7:35 PM ET: all 11 belts match (Van 1 = known lag). RESOLVED: ACA 211 (Dec 25) results (FIGHT.TV).
+- FETCH NOTE: CISA's Dec 23 alert gave a client error; the two Security Affairs KEV articles could not be opened.
+- New tags: WS (2 lead paragraphs, 2 movers, 1 sector line, 1 rates row), cyber (1 paragraph addition, 2 breach cards, 1 vulnerability row), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
