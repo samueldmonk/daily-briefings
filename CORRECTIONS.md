@@ -29173,3 +29173,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: The420.in gave a client error. BreachNews and MMA News index pages came back as copies from earlier on Dec 26.
 - New tags: WS (1 lead paragraph), cyber (2 card additions), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: only parts of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, AFTERNOON EDITION, archive stamp 2026-12-26-1506; weekend, markets CLOSED)
+- MARKETS: all four Dec 24 closes, the VIX and the 10-year yield re-checked on the Yahoo Finance board. CHIP BILL: still no report of a signing found (deadline Jan. 1). NEW: shipping-attack records and Kpler oil flows (HNGN, Dec 25). CAUTION: Iranian tanker counts conflict (4, 5, 6 and 14 in different statements); never add them. No bitcoin reading later than 8:08 AM ET Saturday was found.
+- CYBER: NEW: Rogers breach (Eastern Canada; number affected not disclosed). CORRECTED: Orlando Health's cause is now confirmed as an attack using ARTEX, so the earlier "cause is not confirmed" card was replaced; data theft is still undisclosed. PaperCut still has no fix for the December flaws (due Dec 28, 6 PM ET). REDWIRE: no report of a release found as of ~3:06 PM ET. No KEV additions after Dec 23 found in search results; due dates were carried.
+- NEXT RUN: from about 4 PM ET Dec 26, check whether Emperador published the Nestlé data and change "is due today". Check Redwire again. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~3:05 PM ET: all 11 belts match (Van 1 = known lag). NEW: Amosov teases a return (Heavy, Dec 25).
+- FETCH NOTE: securitynewsfeed.com blocked by robots.txt; BleepingComputer's home page and PaperCut's advisory could not be fetched. MMA Mania's home page came back as a months-old copy (do not use); MMA News and BreachNews home pages were copies from earlier on Dec 26.
+- New tags: WS (1 lead paragraph), cyber (2 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
