@@ -29210,3 +29210,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: CISA's KEV catalog page gave a client error. MMA News' home page was a copy from about 4 AM ET and The Perimeter's tracker a copy from about 1 AM ET.
 - New tags: WS (1 lead paragraph, 1 addition), cyber (2 breach cards), MMA (1 Around the Sport item). Prior New tags cleared.
 - NOTE: only part of the champions block at the top and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, AFTERNOON EDITION, archive stamp 2026-12-26-1709; weekend, markets CLOSED)
+- MARKETS: all four Dec 24 closes, VIX, 10-year yield and oil settlements re-confirmed (Kavi Market Brief, Motley Fool quote strip). CHIP BILL: still no report of a signing found. CAUTION: Archyde's headline "Trump Signs Export Controls Modernization Act" is WRONG; its own text says he "will sign". NEW: XPLR Infrastructure +95.64% to $10.78 on Ares' $11.00 cash buyout; the 10-day signing clock (HNGN).
+- MP MATERIALS Dec 24 close conflicts between outlets ($41.56 vs. $39.67): do not print one.
+- CYBER: NEW: Gem offline (no data theft confirmed), CAISM/Unicamp radiotherapy ransomware (Brazil), Nexity/Kaliti, all from FrenchBreaches; the originals it links were not opened. PaperCut still has no fix or CVEs (due Dec 28, 6 PM ET). NESTLÉ: no report of a full release found; the BreachNews home page was a copy from 7:14 AM ET, so this is not conclusive. REDWIRE: the search returned nothing about it. No KEV additions after Dec 23 found in search results; due dates were carried.
+- LEADS NOT USED (FrenchBreaches headlines, Dec 26): Mr.Bricolage, La Poste Mobile (via INFFLUX), SEMEA and others via Maileva, Agirc-Arrco site outage.
+- NEXT RUN: check Nestlé, Redwire and Gem. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~5:05 PM ET: all 11 belts match (Van 1 = known lag). NEW: UFC Dallas is down to 13 fights (SI). A search summary said Valentin already has a new opponent; not confirmed, not used.
+- FETCH NOTE: The420.in gave a client error; New Straits Times blocked by robots.txt. MMA News' home page was a copy from about 4 AM ET.
+- New tags: WS (1 mover, 1 addition), cyber (3 breach cards), MMA (1 card addition). Prior New tags cleared.
+- NOTE: only the start of the champions block at the top and the run logs since Dec 25 were read. Unchanged page items were carried, not re-verified.
