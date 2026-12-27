@@ -29400,3 +29400,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: Tehran Times, CNBC Investing Club and one NewsBreak page could not be opened; cybersixt.com's home page was blocked as a direct link.
 - NEXT RUN: Blackboard restoration start; futures after 6 PM ET; Yonsei's lookup opens 7 PM ET; chip bill. On Dec 28: PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET). On Dec 29: iCIMS.
 - NOTE: only the start of the champions block and the latest run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-27 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-27-1706; weekend, markets CLOSED)
+- CORRECTION (MMA): ACA 211, Dec 25: Israpilov vs. Kondratiev. Earlier editions (citing FIGHT.TV) said Israpilov's corner stopped the fight. EssentiallySports (Dec 27, citing TASS for the aftermath) says he collapsed in round 3 and referee Viktor Korneev stopped it (TKO). Use the referee stoppage.
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq re-checked (Motley Fool quote bar). NEW: bitcoin $49,799.82 (Motley Fool, 4:47 PM ET) and bitcoin fund flows. CHIP BILL: searches found no report of a signing. CAUTION: a Yahoo/NJ.com story with 4,329 Monday flight cancellations is from FEBRUARY 2026, not this storm. The CBS Hormuz live page is from Dec 2.
+- CYBER: NEW: Demon Cookies phishing kit; UPDATED: LeaderboardCoup count (about 10,000, SiliconANGLE citing JFrog). BLACKBOARD: nothing newer than 1:06 PM ET found; its status page opened only as a 9:54 AM ET copy. PaperCut fix still due Dec 28, 6 PM ET. No KEV additions after Dec 23 found (search results only).
+- MMA: ESPN champions page fetched shortly after 5 PM ET: all 11 belts match (Van 1 = known lag). Still no replacement named for Robert Valentin's opponent.
+- FETCH NOTE: CNBC's week-ahead page and one NewsBreak page gave client errors; premarketdaily.com was blocked as a direct link.
+- NEXT RUN: Blackboard restoration start; futures after 6 PM ET; Yonsei's lookup opens 7 PM ET; chip bill. On Dec 28: PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET). On Dec 29: iCIMS.
+- NOTE: only the start of the champions block and the latest run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
