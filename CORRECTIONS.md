@@ -29391,3 +29391,12 @@ deleting and report how many days were removed.
 - LEADS NOT USED (CyberSIXT, Dec 27): Bancaribe, FPÖ newsletter list, Update System (Sweden), J&T Banka, Rolex, Jio Payments Bank detail.
 - NEXT RUN: Blackboard restoration start; futures after 6 PM ET; Yonsei's lookup opens 7 PM ET; chip bill; Axis Bank follow-up. On Dec 28: PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET).
 - NOTE: only the start of the champions block and the latest run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-27 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-27-1637; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq, the VIX and Treasury yields re-checked (PreMarket Daily, morning copy). CHIP BILL: searches found no report of a signing. CAUTION: Archyde and Chip Dispatch (both Dec 25) have headlines saying "Trump Signs"; their text says only that he will. Do not treat them as proof of a signing. Flight counts: nothing newer than 3:30 PM ET.
+- CYBER: NEW: iCIMS (offline since Dec 17, back Dec 29 at the earliest), Blackboard notice as reposted by NDUS, Blackboard's government cloud. BLACKBOARD: nothing newer than 1:06 PM ET found; its status page opened only as a 9:54 AM ET copy. PaperCut fix still due Dec 28, 6 PM ET. No KEV additions after Dec 23 found (search results only).
+- MMA: ESPN champions page fetched shortly after 4:30 PM ET: all 11 belts match (Van 1 = known lag). NEW: Stirling's reply to Costa, Mayweather on McGregor in BKFC. Still no replacement named for Robert Valentin's opponent.
+- LEADS NOT USED: an undated report that Trump said Iran is sending 20 tankers through Hormuz (one aggregator); WVU Parkersburg, MySchoolWorx and CU*Answers outages (DysruptionHub; page not checked for them).
+- FETCH NOTE: Tehran Times, CNBC Investing Club and one NewsBreak page could not be opened; cybersixt.com's home page was blocked as a direct link.
+- NEXT RUN: Blackboard restoration start; futures after 6 PM ET; Yonsei's lookup opens 7 PM ET; chip bill. On Dec 28: PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET). On Dec 29: iCIMS.
+- NOTE: only the start of the champions block and the latest run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
