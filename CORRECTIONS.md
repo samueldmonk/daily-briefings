@@ -29309,3 +29309,14 @@ deleting and report how many days were removed.
 - NEXT RUN: Blackboard after 4:24 PM ET today; futures after 6 PM ET; chip bill; University of Arizona; PointClickCare full return; CVSS for CVE-2026-149118. On Dec 28: PaperCut 26.0.8/25.0.15 release and Redwire deadline.
 - New tags: WS (2 lead items, 2 radar items), cyber (3 cards, 1 update, 1 CVE), MMA (2 top-story items). Prior New tags cleared.
 - NOTE: only the start of the champions block at the top and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-27 (Sunday, MIDDAY EDITION, archive stamp 2026-12-27-1106; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq, the VIX and the 10-year yield re-checked (PreMarket Daily). CHIP BILL: searches found no report of a signing; Jan 1 deadline stands. NEW: China's industrial profits (+14.8% Jan-Nov, Reuters; +4.9% in November, CGTN), overseas data, Dec 31 options expiry. October's 20.1% growth figure was seen only in search results and is not on the page.
+- CYBER: NEW: Samsung (1,625 records, supplier's certificate; same case as the Dec 13 "over 10GB" report), Sveve (Norway), authentik CVE-2026-160086 (9.1 is authentik's own rating), more holiday shutdowns. CVE-2026-149118: still not scored by NVD in a copy from 04:01 UTC Dec 27. POINTCLICKCARE: latest status read is still 9:48 PM ET Dec 26; a search result said the main platform returned at 10:49 PM, not confirmed and not on the page. BLACKBOARD: no newer update; earliest return is 4:24 PM ET Dec 27. PaperCut fix still due Dec 28, 6 PM ET (Tenable: 3 PM PT). No KEV additions after Dec 23 found.
+- MMA: ESPN champions page fetched ~11:05 AM ET: all 11 belts match (Van 1 = known lag). RESOLVED: Arman Tsarukyan's Dec 30 Hype FC opponent is GIGA CHIKADZE. NEW: Costa accepts Stirling (not booked), Prates quote, Jaden Ortega's debut (his own statement). Still no replacement named for Robert Valentin's opponent.
+- LEADS NOT USED (CyberSIXT, Dec 27): Asobica, Jio Payments Bank, five Korean public bodies, Bank of Maharashtra arrests, Toridoll (329,380), Credit Saison, Wego, BESCOM, STEPN/FSL.
+- ARCHIVE: pruned by the date in the filename (older than 21 days), because file times reset on every clone.
+- FETCH NOTE: Press TV and the New Straits Times could not be opened.
+- NEXT RUN: Blackboard after 4:24 PM ET today; futures after 6 PM ET; chip bill; University of Arizona; PointClickCare full return. On Dec 28: PaperCut 26.0.8/25.0.15 release and Redwire deadline (3:03 PM ET).
+- New tags: WS (1 lead item, 2 radar items), cyber (2 cards, 1 update, 1 CVE), MMA (1 top-story item, 2 Around the Sport items, 1 update, 1 prospect). Prior New tags cleared.
+- NOTE: only the start of the champions block at the top and the latest run logs of this file were read. Unchanged page items were carried, not re-verified.
