@@ -29357,3 +29357,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC's week-ahead page, The Hill and one MMA News page gave client errors; status.blackboard.com and biz.chosun.com were blocked.
 - NEXT RUN: Blackboard restoration start; futures after 6 PM ET; Yonsei's lookup opens 7 PM ET; chip bill. On Dec 28: PaperCut 26.0.8/25.0.15 release (6 PM ET) and Redwire deadline (3:03 PM ET).
 - NOTE: only the start of this file, parts of the champions and KEV blocks, and the latest run logs were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-27 (Sunday, MIDDAY EDITION, archive stamp 2026-12-27-1436; weekend, markets CLOSED)
+- MARKETS: S&P 500 Dec 24 close (7,430.93) re-checked in search results; other closes carried. CAUTION: some early closing reports show Nasdaq 25,193.85 and VIX 14.83; the page keeps AP's 25,187.15 (it reconciles with Wednesday's close) and 14.82. CHIP BILL: searches found no report of a signing. NEW: nor'easter and airline waivers, Houthi strikes on Riyadh power stations, CENTCOM's Dec 13 statement on mines.
+- CYBER: BLACKBOARD: nothing newer than 1:06 PM ET found; the status page opened, but only as a copy from 9:54 AM ET. NEW: 72-hour EU notification rule, AP on Vodafone, Caixa Geral de Depositos (online since Dec 24), Node.js CVE-2026-143945 (9.8 from the OpenJS Foundation; fixed in 26.15.1; score read via The Hacker News, not the CVE record itself). PaperCut fix still due Dec 28, 6 PM ET. No KEV additions after Dec 23 found.
+- MMA: ESPN champions page fetched ~2:35 PM ET: all 11 belts match (Van 1 = known lag). NEW: Rogan picks Prates, Matt Brown on Jake Paul. Still no replacement named for Robert Valentin's opponent.
+- LEADS NOT USED: Webmin CVE-2026-156569 (sources disagree on whether a fixed release exists), Credit Mutuel Arkea heist (loss figures disputed), RD Logic and Shanghai EZI leak-site claims, KSI's manager on Paul.
+- FETCH NOTE: PreMarket Daily and nodejs.org were blocked this run; NewsBreak, Japan Today and The Crypto Basic gave client errors.
+- NEXT RUN: Blackboard restoration start; futures after 6 PM ET; chip bill; storm cancellations. On Dec 28: PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET).
+- NOTE: only the start of the champions block and the latest run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
