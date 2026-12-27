@@ -29366,3 +29366,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: PreMarket Daily and nodejs.org were blocked this run; NewsBreak, Japan Today and The Crypto Basic gave client errors.
 - NEXT RUN: Blackboard restoration start; futures after 6 PM ET; chip bill; storm cancellations. On Dec 28: PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET).
 - NOTE: only the start of the champions block and the latest run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-27 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-27-1507; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes (S&P 500, Dow, Nasdaq, Russell 2000), VIX 14.82, 10-year 5.03% and oil settlements re-checked (Kavi Market Brief). CHIP BILL: searches found no report of a signing. NEW: storm gusts at airports, Dow's highest close since Dec 9, Commerce.com close at $4.16. NOTE: Kavi lists front-month (December) gold at $3,631.10; the page's $3,646.70 is a different contract or basis.
+- CYBER: ELECTROLUX now says about 18,000 customers may be affected (BreachNews, Dec 27); this replaces "cannot yet say how many." Card theft itself is not confirmed. NEW: Terminus iOS exploit (27.0 to 27.2.1; fixed in 27.3; no CVE confirmed, so do not link it to one), Open Mercato secrets, CRAI/Unieuro/Expert, CASRAI's timing for Blackboard's return (its arithmetic, not Blackboard's). BLACKBOARD: nothing newer than 1:06 PM ET found; the status page opened only as a morning copy. PaperCut fix still due Dec 28, 6 PM ET. No KEV additions after Dec 23 found.
+- MMA: ESPN champions page fetched shortly after 3 PM ET: all 11 belts match (Van 1 = known lag). NEW: Cejudo on RAF (Bloody Elbow, seen only in search results), Cormier on Topuria. Still no replacement named for Robert Valentin's opponent.
+- LEADS NOT USED: Vestwell (675,000), Orion, Eksi Sozluk, Bunnings, Singapore police on ARTEX.
+- FETCH NOTE: Bloody Elbow and The Daily Orange gave client errors.
+- NEXT RUN: Blackboard restoration start; futures after 6 PM ET; Yonsei's lookup opens 7 PM ET; chip bill; storm cancellations. On Dec 28: PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET).
+- NOTE: only the start of the champions block and the latest run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
