@@ -29251,3 +29251,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC's week-ahead page gave a client error; databreaches.net's Dec 26 page could not be opened in a scheduled run. MMA News' home page was a copy from about 4 AM ET.
 - New tags: WS (1 lead paragraph, 1 addition), cyber (1 breach card, 2 additions), MMA (1 card addition). Prior New tags cleared.
 - NOTE: only the start of the champions block at the top, the KEV/Fighters/Cybersecurity sections and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-26 (Saturday, AFTERNOON EDITION, archive stamp 2026-12-26-1905; weekend, markets CLOSED; outside the 8 AM–6 PM window)
+- MARKETS: Dec 24 closes for the S&P 500, Dow, Nasdaq and Russell 2000, the VIX and the 10-year yield re-checked (Swingfolio weekend wrap). CHIP BILL: still no report of a signing found. NEW: Case-Shiller, Chicago PMI and early bond close dates.
+- CYBER: NEW: South Korean university attack wave (Kyung Hee, GIST), Clop suspect extradited, PointClickCare's 2024 breach, more Blackboard customers (all CASRAI or Nacionale; the originals they cite were not opened). University of Arizona still restricted (AZFamily, 3:52 PM ET). PaperCut fix still due Dec 28, 6 PM ET; one site says Dec 29, which is the Australian date. No KEV additions after Dec 23 found in search results; due dates were carried. NESTLÉ, REDWIRE and SPRINGER NATURE were not re-checked this run.
+- LEADS NOT USED: Fujita Health University REDCap (about 43,000 people), Snappi (20,737), Seoul National University Hospital payment breach, ESMT.
+- NEXT RUN: check PointClickCare, Blackboard (down until at least 4:24 PM ET Dec 27), University of Arizona, Springer Nature, Nestlé and Redwire. From Dec 27, move Movable Type/CatDV to "deadline passed Dec 26" and UFC Honors voting to "open". Check n0n around Dec 29, and Detego and Pelayo on Dec 30.
+- MMA: ESPN champions page fetched ~7:05 PM ET: all 11 belts match (Van 1 = known lag). No new items added. Still no replacement named for Robert Valentin's opponent.
+- FETCH NOTE: Bloody Elbow's Dec 26 Urbina article and Schaeffer's week-ahead page could not be opened. Nacionale's PointClickCare pages were copies from Saturday morning to mid-afternoon; MMA News' home page was a copy from about 4 AM ET.
+- New tags: WS (1 radar item), cyber (2 cards, 2 additions), MMA none. Prior New tags cleared.
+- NOTE: only the start of the champions block at the top and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
