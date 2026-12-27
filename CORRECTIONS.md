@@ -29349,3 +29349,11 @@ deleting and report how many days were removed.
 - NEXT RUN: Blackboard restoration start and any second source; futures after 6 PM ET; chip bill; University of Arizona. On Dec 28: PaperCut 26.0.8/25.0.15 release and Redwire deadline (3:03 PM ET). DIAN countdown ends Dec 29, 11:04 PM ET.
 - New tags: WS (2 lead items, 2 radar items), cyber (4 cards, two of them updates), MMA (2 Around the Sport items). Prior New tags cleared.
 - NOTE: only the start of the champions block at the top and the latest run logs of this file were read, plus keyword checks for the new items. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-27 (Sunday, archive stamp 2026-12-27-1406; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes, VIX (14.82) and Treasury yields re-checked (PreMarket Daily). Searches found no report of the chip bill being signed. NEW: VIX drop and trade-truce limits, FHFA home prices on Dec 29.
+- CYBER: YONSEI UNIVERSITY confirmed on Dec 27 that national ID and bank account numbers leaked; this replaces the "extent not yet known" card. The Obsoft 420 GB figure is the group's own claim; no victim count given. NEW: Chinese universities' ransomware losses (NUIST notice), Mistral GitHub-token detail, U.S. schools hit by the Blackboard outage. All four rest on CASRAI articles citing local outlets; ChosunBiz could not be opened. No newer Blackboard update than 1:06 PM ET. No KEV additions after Dec 23 found.
+- MMA: ESPN champions page fetched shortly after 2 PM ET: all 11 belts match (Van 1 = known lag). NEW: Steveson training note (from the MMA News headline listing).
+- FETCH NOTE: CNBC's week-ahead page, The Hill and one MMA News page gave client errors; status.blackboard.com and biz.chosun.com were blocked.
+- NEXT RUN: Blackboard restoration start; futures after 6 PM ET; Yonsei's lookup opens 7 PM ET; chip bill. On Dec 28: PaperCut 26.0.8/25.0.15 release (6 PM ET) and Redwire deadline (3:03 PM ET).
+- NOTE: only the start of this file, parts of the champions and KEV blocks, and the latest run logs were read. Unchanged page items were carried, not re-verified.
