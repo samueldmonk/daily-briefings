@@ -29417,3 +29417,13 @@ deleting and report how many days were removed.
 - LEADS NOT USED: Dirty Wrap CVE-2026-145930 (Linux kTLS).
 - NEXT RUN: Blackboard restoration start; first futures prices; Yonsei's lookup opens 7 PM ET (Dec 27); chip bill. On Dec 28: PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET); from Dec 28, change "tomorrow" and "tonight" wording in the summaries. On Dec 29: iCIMS.
 - NOTE: only parts of the champions and KEV blocks at the top and the latest run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-27 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-27-1806; weekend, markets CLOSED)
+- CORRECTION (CYBER): the Caixin report on AI-assisted attacks in China counts more than 50 direct bank-to-business ACCOUNTS held by third-party payment institutions, not 50 payment FIRMS (The Company Chronicle, Dec 27, citing Investing.com and Caixin). Earlier editions' headline said "50+ Chinese payment firms". Use "accounts".
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq and the $90.80 Brent settle re-checked (The Company Chronicle weekend brief). NEW: weekend contracts (24/7 Heatmap, 1:34 PM ET), Bank of Israel governor stepping down. FUTURES: no prices from the 6 PM ET reopening could be confirmed; Raspberry Trades at 6:03 PM ET still showed pre-break quotes. CHIP BILL: searches found no report of a signing.
+- CYBER: NEW: NTT West certificate breach (nine universities, about 120,000 people). BLACKBOARD: nothing newer than 1:06 PM ET could be opened; restoration start NOT confirmed. PaperCut fix still due Dec 28, 6 PM ET. No KEV additions after Dec 23 found (search results only).
+- MMA: ESPN champions page fetched shortly after 6 PM ET: all 11 belts match (Van 1 = known lag). NEW: Aoki retirement bout and RIZIN rules. Still no replacement named for Robert Valentin's opponent.
+- LEADS NOT USED: a BIS house-price story and SpaceX shares for Trump Accounts (The Company Chronicle headlines, not opened).
+- FETCH NOTE: the NDUS status page and Yahoo's futures quote page were blocked as direct links.
+- NEXT RUN (Dec 28): first futures and oil prices; Blackboard restoration; Yonsei's lookup (opened 7 PM ET Dec 27); chip bill; PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET). Change "today", "tomorrow" and "tonight" wording in the summaries. On Dec 29: iCIMS, OKTAGON 100.
+- NOTE: only part of the champions block at the top and the latest run logs of this file were read, plus keyword checks of the pages. Unchanged page items were carried, not re-verified.
