@@ -29435,3 +29435,12 @@ deleting and report how many days were removed.
 - MMA: ESPN champions page fetched shortly after 6:30 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. Still no replacement named for Robert Valentin's opponent.
 - NEXT RUN (Dec 28): futures and oil; market reaction to the chip news; China's response; Blackboard restoration; Yonsei's lookup; PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET). Change "today", "tomorrow" and "Sunday evening" wording. On Dec 29: iCIMS, OKTAGON 100.
 - NOTE: only the start of the champions block and the latest run logs of this file were read, plus keyword checks of the pages. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-27 (Sunday, AFTERNOON EDITION, archive stamp 2026-12-27-1905; weekend, markets CLOSED)
+- MARKETS: Dec 24 closes for the S&P 500, Dow and Nasdaq and the VIX re-checked (Yahoo Finance quote bar). NEW: Trump's farm-sales complaint and the reported Chinese rare-earth response (Yahoo Finance, 5:15 PM ET). FUTURES: nothing newer than the 6:15 PM ET report. OIL: no time-stamped price from the new session. CAUTION: Yahoo's quote bar showed crude at 80.63, but that copy was saved at 5:55 PM ET, before the 6 PM reopening, so it is not a new-session price.
+- CYBER: NEW: Digital Shield (4:36 PM ET) says Blackboard has begun restoring in stages; the status page copy issued about 6:17 PM ET does not say so, so the start is still NOT confirmed. Yonsei: data types and the October breach (Kyunghyang Shinmun). Whether Yonsei's lookup opened at 7 PM ET was not checked on its own site. PaperCut fix still due Dec 28, 6 PM ET. No KEV additions after Dec 23 found (search results only).
+- MMA: ESPN champions page fetched shortly after 7 PM ET: all 11 belts match (Van 1 = known lag). NEW: Akimoto's plan for Shaidulloev. Still no replacement named for Robert Valentin's opponent.
+- LEADS NOT USED: Oracle Gulf data centers and new export curbs (Simply Wall St via Longbridge; no underlying event or date given).
+- FETCH NOTE: CNBC's Dec 27 live page gave a client error.
+- NEXT RUN (Dec 28): futures and oil; market reaction to the chip news; Blackboard restoration; Yonsei's lookup; PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET). Change "today", "tomorrow" and "Sunday evening" wording. On Dec 29: iCIMS, OKTAGON 100.
+- NOTE: only the start of the champions and KEV blocks and the latest run logs of this file were read, plus keyword checks of the pages. Unchanged page items were carried, not re-verified.
