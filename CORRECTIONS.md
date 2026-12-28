@@ -29547,3 +29547,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: Yahoo's live page opened as a 12:52 PM ET copy; Investing.com's movers page was blocked as a direct link; Daily Herald and TechNewsReel disallow fetching.
 - NEXT RUN: Redwire deadline 3:03 PM ET; PaperCut release 6 PM ET; Monday's official close for the Weekly Scorecard; whether the FAA extends the Cuba ban past 9 AM ET Tuesday. Dec 29: 7-year auction ($44B), iCIMS, OKTAGON 100.
 - NOTE: only the start of this file (champions) and today's run logs were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-28 (Monday, MIDDAY EDITION, archive stamp 2026-12-28-1406; markets OPEN)
+- MARKETS: ~2:05 PM ET (JournalArta page header; changes reconcile with the Dec 24 closes; prices may lag up to 15 minutes): Nasdaq -0.55%, S&P 500 -0.28%, Dow -0.10%. VIX 15.69 at 1:33 PM; 10-year 5.040% at 1:25 PM. This supersedes the 1:39 PM readings. NEW: Brent $89.73 at 11:30 AM (Reuters via GV Wire, close to the 90.80 February settle series); Trump "not finished" with Cuba; U.N. Security Council likely to meet Tuesday (not confirmed); U.S. oil reserve at 255.7 million barrels. No newer stock movers found; CRML (12:43 PM price) stays Chart of the Day.
+- CYBER: NEW: Rhode Island judiciary outage (attack Sunday, Dec 27; data theft and ransomware NOT confirmed); Lausanne attack confirmed by the city, which has NOT named Wasp; Wasp's 17 listings are unverified claims. PaperCut fix still due 6 PM ET. No CISA alert newer than Dec 23 found (search results only; catalog not checked).
+- MMA: ESPN champions page fetched shortly after 2 PM ET: all 11 belts match (Van 1 = known lag). Nothing new added. Still no replacement named for Robert Valentin's opponent.
+- LEADS NOT USED: Japan leaked-records total (Macnica, 637.92 million), wolfSSL bypasses without CVEs (CSA), Meta Muse, Lausanne transit (tl) and Le Temps breaches (search summary only), Linktree, Bunnings, Dataiku.
+- FETCH NOTE: CNBC and RTS gave client errors; Rhode Island Current was blocked as a direct link.
+- NEXT RUN: Redwire deadline 3:03 PM ET; official close; PaperCut release 6 PM ET; whether the FAA extends the Cuba ban past 9 AM ET Tuesday; Security Council meeting. Dec 29: 7-year auction ($44B), iCIMS, OKTAGON 100.
+- NOTE: only the top blocks and the Dec 27-28 run logs of this file were read. Unchanged page items were carried, not re-verified.
