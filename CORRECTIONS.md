@@ -29470,3 +29470,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC's Dec 27 live page gave a client error.
 - NEXT RUN (Dec 28): futures and oil; China's response to the chip news; Cuba; Blackboard (window ends 7 AM ET Dec 29 by CASRAI's arithmetic); Yonsei's lookup; PaperCut release (6 PM ET) and Redwire deadline (3:03 PM ET). Change "today", "tomorrow" and "Sunday evening" wording. On Dec 29: iCIMS, OKTAGON 100.
 - NOTE: only the start of the champions block and the Dec 27 run logs of this file were read, plus keyword checks of the pages. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-28 (Monday, MORNING EDITION, archive stamp 2026-12-28-1008; markets OPEN; first run of the day)
+- MARKETS: U.S. STRUCK CUBA early Monday (naval shipyard in Havana; AP via PBS News) and CUBA CUT DIPLOMATIC TIES (JBizNews, quoting Foreign Minister Bruno Rodríguez); this supersedes every "Cuba decision pending" line above. 9:48 AM ET: Nasdaq -1.02%, S&P 500 -0.57%, Dow -0.32% (MLQ.ai from Yahoo Finance; point changes reconcile with the Dec 24 closes). November goods deficit $162.7B, a record (TheStreet Pro). Chart of the Day is NCLH, the largest move among the stocks sourced, not a market-wide ranking.
+- CHIP BILL DATE: still split. Jan 1 (AP, CNBC via MLQ.ai) vs Jan 2 (AFP, Yahoo Finance).
+- CYBER: PaperCut fix due 23:00 UTC Dec 28 = 6 PM ET (SecurityWeek). PaperCut's own notice is titled "Tuesday 29 December 2026"; that is the same release, do not "correct" the date. Blackboard CEO letter: no unauthorized data access outside the directly impacted institutions (SecurityWeek). Rogers: second breach of 2026. No KEV additions after Dec 23 found (search results only; catalog not checked).
+- MMA: ESPN champions page fetched shortly after 10 AM ET: all 11 belts match (Van 1 = known lag). Still no replacement named for Robert Valentin's opponent.
+- FETCH NOTE: CNBC's live page gave a client error; NPR disallowed fetching.
+- NEXT RUN: newer index levels; Trump's news conference (expected ~9:30 AM ET, outcome not found); Dallas Fed (10:30 AM), 2-year auction (11:30 AM), 5-year auction (1 PM); Cuban airspace ban ends 2 PM ET; Redwire deadline 3:03 PM ET; PaperCut release 6 PM ET; Monday's official close for the Weekly Scorecard. Dec 29: iCIMS, OKTAGON 100.
+- NOTE: only the start of the champions and KEV blocks and the latest run logs of this file were read, plus keyword checks of the pages. Unchanged page items were carried, not re-verified.
