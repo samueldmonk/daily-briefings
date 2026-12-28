@@ -29525,3 +29525,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: CNBC gave a client error; Yahoo's live page opened only as a copy from 9:34 AM ET.
 - NEXT RUN: 5-year auction (1 PM); Cuban airspace ban ends 2 PM ET; Redwire deadline 3:03 PM ET; PaperCut release 6 PM ET; Monday's official close for the Weekly Scorecard. Dec 29: iCIMS, OKTAGON 100.
 - NOTE: only the start of this file and the latest run logs were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-28 (Monday, MIDDAY EDITION, archive stamp 2026-12-28-1307; markets OPEN)
+- CORRECTION (CYBER), SUPERSEDES every "restoration has started" line above: BLACKBOARD IS RESTORED for everyone except a "small number of customers" directly hit (Blackboard notice, 8:35 AM ET Dec 28, via CASRAI, 9:29 AM ET). All of today's earlier editions still said service was being restored; a correction is on the page. The University of Antwerp is keeping users out after its own tests. The status page itself was not opened.
+- CYBER: NEW: JAMSTEC research ships (118 data files, 267 people; CASRAI citing JAMSTEC). PaperCut fix still due 6 PM ET. No CISA alert newer than Dec 23 found (search results only; catalog not checked).
+- MARKETS: ~1:03 PM ET (JournalArta S&P 500 page; Nasdaq and Dow from its 1:05 PM ticker; changes reconcile with the Dec 24 closes): Nasdaq -0.73%, S&P 500 -0.37%, Dow -0.09%. VIX 15.90 at 12:28 PM. This supersedes the 12:35 PM readings. Yahoo's 12:52 PM board agreed (Nasdaq -0.79%, S&P 500 -0.39%, Dow -0.08%). USAR +13.39% stays Chart of the Day. 5-YEAR AUCTION (1 PM): result NOT found.
+- CAUTION: the percentages in the BODY of Investing.com's "Dell, Tesla among market cap stock movers" article (USAR +7.95%) are from about 10:30 AM; only its quote strip is current. JournalArta's S&P 500 session low (7,384.32) is higher than Yahoo's 9:43 AM reading; do not use it.
+- MMA: ESPN champions page fetched shortly after 1 PM ET: all 11 belts match (Van 1 = known lag). NEW: Gustavo may be out until about March; Asakura joins guest commentary (MMA Sucka). Still no replacement named for Robert Valentin's opponent.
+- FETCH NOTE: CNBC gave a client error; the CBS Miami live page opened only as a 4:50 AM ET copy.
+- NEXT RUN: 5-year auction result; whether the Cuban airspace ban ends at 2 PM ET; Redwire deadline 3:03 PM ET; PaperCut release 6 PM ET; Monday's official close for the Weekly Scorecard. Dec 29: iCIMS, OKTAGON 100.
+- NOTE: only the top blocks (champions, KEV, fighters, cyber, markets; long lines cut) and the Dec 27-28 run logs of this file were read. Unchanged page items were carried, not re-verified.
