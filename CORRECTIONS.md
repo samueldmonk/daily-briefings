@@ -29808,3 +29808,13 @@ deleting and report how many days were removed.
 - LEADS NOT USED: a utility billing supplier incident affecting Middle Tennessee governments (WSMV video headline) and Clive and Norwalk, Iowa (tracker headline); BOAD / LockBit; Info Edge; Bandhan Bank.
 - NEXT RUN: OKTAGON 100 main event result; what came out of the Mar-a-Lago meeting; final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
 - NOTE: only the top blocks (long lines cut) and the last Dec 29 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-29 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-29-1834; markets CLOSED for the day)
+- MMA: RESOLVES the OKTAGON 100 main event: Makhmud Muradov def. Krzysztof Jotko, unanimous decision, 49-46 on all three cards (InTheCage.pl and Lowking.pl, both opened; MMA.pl and CNN Prima NEWS, opened, agree on the winner). Muradov (31-8) is undisputed OKTAGON middleweight champion and also light heavyweight champion; Jotko is 30-7. All 11 results are in. Muradov says he is happy to defend the light heavyweight title against Tomasz Narkun (MMA.pl).
+- MMA: ESPN champions page fetched ~6:33 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed.
+- MARKETS: TheStreet Pro's after-hours list OPENED LIVE this run (6:29 PM ET, session Dec 29; stocks worth $2 billion or more). The page's first tables are empty placeholders; the real list is further down. No news found behind Primoris (+16.4%) or American Financial (+10.6%). Market Chameleon gave server errors twice.
+- MARKETS: closes re-checked against AP's table (search results). No report on what came out of the Mar-a-Lago meeting by about 6:35 PM ET (two searches).
+- CYBER: no KEV additions newer than the four of Dec 29 found (two searches). BOAD card: LockBit's 257 GB claim added (BeyondMachines), unverified by the bank.
+- FETCH NOTE: Bloody Elbow and Local 10 gave client errors; stockmarketwatch.com's after-hours page opened as a Dec 28 copy; The Perimeter Site's as an early Dec 29 copy.
+- NEXT RUN: what came out of the Mar-a-Lago meeting; final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
+- NOTE: only the top blocks (long lines cut) and the last Dec 29 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
