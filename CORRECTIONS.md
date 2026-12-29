@@ -29797,3 +29797,14 @@ deleting and report how many days were removed.
 - LEADS NOT USED: International Bancshares, RadNet and Oncology Institute SEC filings; SBI (4,280 customers); Unifyr; Hyosung Americas; Supreme Court of Ohio / C-Track; Nash County (N.C.).
 - NEXT RUN: OKTAGON 100 main event; what came out of the Mar-a-Lago meeting (6:30 PM ET); final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
 - NOTE: only the top blocks (long lines cut) and the last Dec 29 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-29 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-29-1807; markets CLOSED for the day)
+- MMA: OKTAGON 100 main event: iSport.cz (opened live, to 6:00 PM ET) had Muradov ahead of Jotko 39-37 going into round 5; it does not say whether that is an official score. NO FINAL RESULT found by about 6:06 PM ET (seven searches; ZawodTyper, updated 6:02 PM ET, still had none). Do not infer a winner from the 39-37 score. The ten earlier winners were re-checked against MMA Junkie via AOL, Lewy Sierpowy and ZawodTyper; all agree.
+- MMA: ESPN champions page fetched ~6:05 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed.
+- MARKETS: after-hours list is Market Chameleon's, 5:49 PM ET. S&P 500, Dow and Nasdaq closes re-checked against CNBC (search results); The Standard's Dow 50,456.72 is a preliminary tally, do not use it. No outcome of the Mar-a-Lago meeting yet (it starts at 6:30 PM ET).
+- CYBER: Tennessee wildlife agency item updated: the vendor is Brandt Information Services, several states affected, agency learned of it Dec 24 (WSMV, 5:56 PM ET). Florida's supplier is not named in the source we have, so do not state that it is Brandt.
+- CYBER: no KEV additions newer than the four of Dec 29 found (one search).
+- FETCH NOTE: The Hill, Washington Times, Tapology and CISA's Dec 29 alert gave client errors; OKTAGON's event page, Lowking.pl's live page, Yahoo News's Cuba blog and MMA Junkie's Yahoo UK copy opened as older copies. MMA Junkie's AOL copy, Lewy Sierpowy, ZawodTyper, Fights.cz and iSport.cz opened live.
+- LEADS NOT USED: a utility billing supplier incident affecting Middle Tennessee governments (WSMV video headline) and Clive and Norwalk, Iowa (tracker headline); BOAD / LockBit; Info Edge; Bandhan Bank.
+- NEXT RUN: OKTAGON 100 main event result; what came out of the Mar-a-Lago meeting; final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
+- NOTE: only the top blocks (long lines cut) and the last Dec 29 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
