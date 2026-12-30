@@ -29966,3 +29966,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: cisa.gov Dec 30 alert gave a client error; it was read in search results only. No KEV additions newer than Dec 30's eight found (one search).
 - NEXT RUN: official closes after 4 PM ET. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
 - NOTE: only part of the top block (long lines cut) and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-30-1651; markets CLOSED for the day)
+- MARKETS, OFFICIAL CLOSES Dec 30 (CNBC, read in search results): S&P 500 7,331.44 (-0.84%), Dow 49,962.51 (-493.43, -0.98%), Nasdaq Composite 24,729.82 (-206.51, -0.83%). Russell 2000 2,642.48 (-43.85, -1.63%), VIX 16.89, 10-year 5.06% (Yahoo board at the close). All reconcile with Tuesday's closes. Yahoo's board seconds after 4 PM had the S&P at 7,331.17 and the Dow at 49,961.35, and IBTimes had the Dow -493.88: preliminary, do not use.
+- MARKETS CAUTION: Business Upturn's "close" (7,333.97 / 50,000.68 / 24,739.44) was published at 3:55 PM ET, BEFORE the close. Do not use it.
+- MARKETS: Micron closed lower, an eighth straight loss. WTI settled at $76.36 (-3.26%). Brent: Global Eye 24 says $87.03 settled, AP quotes $84.35; probably different contracts, so not published. After-hours list is Market Chameleon's, 4:16 PM ET. TheStreet Pro's after-hours page opened as an Oct 26 copy.
+- CYBER: no KEV additions newer than Dec 30's eight found (one search). NEW: French National Assembly website offline (Yahoo live page only).
+- MMA: ESPN champions page fetched ~4:10 PM ET: all 11 belts match (Van 1 = known lag). No new items. UFC odds NOT refreshed.
+- NEXT RUN: AP closing table (Russell 2000, year to date), sector closes, later after-hours list. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
+- NOTE: only the top block (partly) and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
