@@ -29818,3 +29818,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: Bloody Elbow and Local 10 gave client errors; stockmarketwatch.com's after-hours page opened as a Dec 28 copy; The Perimeter Site's as an early Dec 29 copy.
 - NEXT RUN: what came out of the Mar-a-Lago meeting; final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
 - NOTE: only the top blocks (long lines cut) and the last Dec 29 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-29 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-29-1906; markets CLOSED for the day; outside the 8 AM–6 PM window)
+- MARKETS: TheStreet Pro's after-hours list opened live (6:57 PM ET, session Dec 29). LBTYK's −15.3% at 6:29 PM was GONE: it stood at $12.28, +2.08%. Do not repeat the 15.3% drop as a standing move. JEF and HII were no longer in the top 50 losers. PRIM, AFG and NSC were unchanged from 6:29 PM. No news found behind PRIM.
+- MARKETS: daily percentages for the S&P 500, Dow and Nasdaq re-checked against StockTitan (opened). VIX close: Doug Kass gives 15.51, TheStreet Pro's 4:38 PM report 15.56; the page keeps 15.56.
+- MARKETS: no report on what came out of the Mar-a-Lago meeting by about 7:05 PM ET (three searches). Outlets disagree on who attended (Infobae names four presidents; Newsweek more; Latin Times says seven of 14 stay away).
+- CYBER: no KEV additions newer than the four of Dec 29 found (one search). CyberScoop's Google story added to the Top Story.
+- MMA: ESPN champions page fetched ~7:05 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed. LowKick MMA (before the show): O2 Arena sold out, about 20,000 expected; no official attendance or bonuses found.
+- FETCH NOTE: CISA's Dec 29 alert and The Hill gave client errors; The Perimeter Site opened as an early Dec 29 copy, Yahoo's Cuba blog as a Dec 28 copy; CBS News's live blog and The Hacker News home page were not fetchable.
+- NEXT RUN: what came out of the Mar-a-Lago meeting; final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
+- NOTE: only the top blocks and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
