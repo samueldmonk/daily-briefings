@@ -29839,3 +29839,15 @@ deleting and report how many days were removed.
 - LEADS NOT USED: Sumitomo Life Vitality coins (about 9,000 customers; iPCRiME headline only).
 - NEXT RUN: what came out of the Mar-a-Lago meeting; final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
 - NOTE: only the top blocks and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-29 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-29-2006; markets CLOSED for the day; outside the 8 AM–6 PM window)
+- MARKETS, RESOLVES the final after-hours list for Dec 29: TheStreet Pro's page opened live and marked "Final for Dec 29". Largest gain FRHC +3.47%, largest drop TNET -5.64%. PRIM (+16.4%), AFG (+10.6%), NSC, AVT (-7.0%), AD, DVA and SAP, which the 1829-1936 editions carried, are NOT among the final top 50 gainers or losers. Do not repeat those moves. LBTYK finished at $11.80, -1.91%. No news found behind TNET.
+- MARKETS: closes re-checked against Motley Fool (opened, 6:20 PM ET) and AP's table (search results); all match. NEW: Xerox closed -13.56%; SpaceX closed at $154.50, almost unchanged (Motley Fool quote board).
+- MARKETS, RESOLVES the Mar-a-Lago guest list (EFE via Impacto Latino, 6:34 PM ET, citing a White House list): six presidents (Milei, Paz, Abinader, Bukele, Ali, Mulino) and Trinidad and Tobago's prime minister; other countries were sending lower-ranking officials. This replaces Infobae's four and Latin Times' "seven of 14 stay away". No report on what was said by about 8:06 PM ET (four searches).
+- MARKETS CAUTION: CNBC's Dec 29 live page (client error) still shows Tuesday-morning futures in search results (-0.4% / -0.1%); not used.
+- CYBER: no KEV additions newer than the four of Dec 29 found (one search). No new confirmed major incident found (three searches).
+- MMA: ESPN champions page fetched ~8:04 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed. NEW: MMA Mania's Rookie of the Year (Damian Pinas, 4-0).
+- FETCH NOTE: The Hill, Washington Times and CNBC gave client errors; mmamania.com disallows fetching (Yahoo's copy opened); Market Chameleon could not be fetched; BreachNews, CBS News and MMA News opened as older copies.
+- LEADS NOT USED: n0n's claim on an unnamed U.S. regional hospital system (DeXpose); SBI (4,280 customers).
+- NEXT RUN: what came out of the Mar-a-Lago dinner. Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
+- NOTE: only the top block and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
