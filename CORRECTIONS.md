@@ -29851,3 +29851,15 @@ deleting and report how many days were removed.
 - LEADS NOT USED: n0n's claim on an unnamed U.S. regional hospital system (DeXpose); SBI (4,280 customers).
 - NEXT RUN: what came out of the Mar-a-Lago dinner. Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
 - NOTE: only the top block and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-29 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-29-2036; markets CLOSED for the day; outside the 8 AM–6 PM window)
+- MARKETS, RESOLVES what Trump said at Mar-a-Lago: "We want to see a free Cuba, and I think it's going to happen"; Rubio in daily, even hourly contact with Cuba's leaders; U.S. "reserves all options"; some newer weapons technology "Could have been Iran" (Heraldo USA, 7:44 PM ET; Jerusalem Post, 7:58 PM ET; both opened). No plan for regime change announced. Representatives of 14 countries attended.
+- CAUTION: Heraldo USA lists Colombia's President Abelardo de la Espriella as attending; EFE's White House list had Colombia sending its vice president. Not resolved; do not state that he attended. The guest list was taken off the page.
+- MARKETS: S&P 500 futures -0.02% at 7:52 PM ET (CNBC, read in search results only). A search summary gave early Wednesday falls for the Kospi, Nikkei and ASX with no clear source; NOT used. Closes match the Yahoo Finance board (opened) for the S&P 500, Dow, Nasdaq and Russell 2000.
+- CYBER, NEW (a gap: no earlier edition covered it): Kakao Cloud breach of Dec 24, after NHN Cloud and Naver Cloud (DigitalToday, Seoul Economic Daily, CASRAI; all opened). Naver date differs by source (Dec 22 or 23), so none is given. CASRAI, citing Bloter, also counts KT Cloud as hit this month; not used, so do not call Kakao "the third" breach of the month.
+- CYBER: no KEV additions newer than the four of Dec 29 found (one search).
+- MMA: ESPN champions page fetched ~8:35 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed. No new items.
+- FETCH NOTE: CNBC's Dec 29 live page gave a client error; MMA News opened as a 10 AM ET copy and The Perimeter Site as a 3 AM ET copy.
+- LEADS NOT USED: Springer Nature sites back after a five-day outage (CASRAI, headline only); France Alumni data theft (CASRAI, headline only).
+- NEXT RUN: Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
+- NOTE: only the top block and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
