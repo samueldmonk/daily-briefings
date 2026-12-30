@@ -29995,3 +29995,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: marketchameleon.com/Reports/AfterHoursTrading and stocktitan.net open live. stockmarketwatch.com/movers/afterhours opened as a Dec 29 copy with obvious price errors (BCPC +685%): do not use. TheStreet Pro was rate limited; the cisa.gov Dec 30 alert gave a client error.
 - NEXT RUN: outcome of the Iran meeting; later after-hours list. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
 - NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-30-1746; markets CLOSED for the day)
+- MARKETS: official closes unchanged (CNBC figures seen again in search results). A search summary said S&P 500 futures were -0.4% and Nasdaq-100 futures -0.1% (CNBC), but no time was given: NOT used. No newer after-hours list could be opened; the 4:53 PM ET Market Chameleon copy stays. No outcome from the Iran meeting found.
+- CYBER, NEW: RS Group (UK; up to £100M revenue hit; whether data was taken is NOT known). ConfusedTCP, CVE-2026-157840, Linux kernel: scores differ (kernel.org 9.8, SUSE 8.2, researcher 8.1, Red Hat draft 7.5); remote crash is practical, code execution was lab-only. All read in BreachNews, not in the vendor pages themselves. ezTaxReturn card: IRS PIN advice added.
+- CYBER: iPCRiME's KEV page re-read: six due Jan 2, two due Jan 13, as published. No KEV additions newer than Dec 30's eight found (one search).
+- LEADS NOT USED (leak-site claims only): CommonSpirit Health, Waller County Sheriff's Office, National Beverage, KKR, Chewy.
+- MMA: ESPN champions page fetched ~5:45 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: stockanalysis.com after-hours opened as a Nov 22 copy and TheStreet Pro's as an Oct 27 copy: do not use. cisa.gov Dec 30 alert, cnbc.com and swingfolio.com gave client errors. marketchameleon.com and the Axios page were refused because they were not in this run's search results.
+- NEXT RUN: outcome of the Iran meeting; futures (reopen 6 PM ET). Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
+- NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
