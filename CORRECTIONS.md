@@ -29912,3 +29912,15 @@ deleting and report how many days were removed.
 - LEADS NOT USED: RPG Stealer (macOS; The Hacker News), Spanish Tax Agency, Town of Clarence (N.Y.), Penang, NEOWIZ Pmang, Springer Nature back online.
 - NEXT RUN: Fed minutes 2 PM ET; Eastern Cuba flight limit ends 2 PM ET. Super RIZIN 6 prelims 9:30 PM ET Dec 30, main event ~7:55 AM ET Dec 31.
 - NOTE: only the top block (long lines cut) and the last Dec 29-30 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, MIDDAY EDITION, archive stamp 2026-12-30-1406; markets OPEN)
+- MARKETS: noon ET readings (TheStreet Pro, 12:25 PM): S&P 500 -0.6% at 7,347, Dow -0.7%, QQQ -0.5%, IWM -1.5%; all 11 sectors lower; 88.3% of S&P 500 stocks lower.
+- MARKETS, GOOD SOURCE WITH A CAUTION: 247wallst.com article pages open live with a quote board, but it shows no time. Use the fund quotes (about 2:05 PM ET: SPY -0.86%, DIA -0.82%, QQQ -0.82%, IWM -1.53%). Do NOT use its index levels: the S&P 500 at 7,324.40 is labelled -1.00%, which does not match Tuesday's close of 7,393.40 (that would be -0.93%).
+- MARKETS: the Fed minutes were due at 2 PM ET; three searches just after 2 PM found only previews. NEXT RUN MUST LEAD WITH THEM. The Fed's own pages opened as morning copies.
+- MARKETS, NEW: Musk disputes The New York Times report on SpaceX and Anthropic; attribute both accounts.
+- CYBER, NEW: Baylor Scott & White Health (7,972,996 people in Texas; intruder Nov 7-11), Hazel Health in Clark County, Nevada (about 570,000), Princess Cruises phishing (no breach confirmed). No KEV additions newer than the four of Dec 29 found (one search).
+- MMA: ESPN champions page (www.espn.com) fetched ~1:50 PM ET: all 11 belts match (Van 1 = known lag).
+- MMA, SUPERSEDES earlier entries: Arman Tsarukyan has WITHDRAWN from the Jan 23 RAF 17 main event against Henry Cejudo ("upcoming UFC commitments"; LowKick MMA, Dec 30). Two older page items were corrected. Gaethje-Tsarukyan and Du Plessis-Allen at UFC 338 (March 13, Anaheim) are reports only; the UFC has announced neither.
+- FETCH NOTE: CNBC gave client errors; WTOP disallows fetching; BleepingComputer, FOX5 Vegas and the Baylor Scott & White notice were not opened (addresses not in search results), so CyberSIXT is the source for both breaches.
+- LEADS NOT USED: Monkeytype, Spanish football federation (RFEF), Ubeeo, Backloggd, MediaSignage, fake IT support theft of 44 GB (BleepingComputer), Makhachev vs. Jason Jackson at RAF 17 (LowKick MMA).
+- NOTE: only the top block and the last Dec 30 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
