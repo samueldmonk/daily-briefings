@@ -29956,3 +29956,13 @@ deleting and report how many days were removed.
 - LEADS NOT USED: Taiwan MyData lookup, NTUC Health, Coinbase loss (already covered), Snap settlement, Adient and Co-op Kyushu leak-site claims.
 - NEXT RUN: official closes after 4 PM ET. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
 - NOTE: only the top block (long lines cut) and the last Dec 29-30 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-30-1537; markets OPEN)
+- CYBER, RESOLVES the PaperCut CVE-2026-94182 question: fixed in 26.0.7 (Nov 23) and 25.0.14 (Dec 8), so 26.0.8 and 25.0.15 cover it. The update is NOT enough by itself: PaperCut also tells every customer to restrict auth.release-station.allowed-addresses (127.0.0.1 if no Release Stations) and set security.release-station.legacy-authentication-enabled=N (HOL and Brandefense, both citing PaperCut's Dec 10 bulletin; the bulletin itself could not be opened). SUPERSEDES the 1508 edition's "fixed version not confirmed". Both pages predate the Dec 30 KEV listing, so ignore their "not exploited" lines.
+- MARKETS: fund prices about 3:35 PM ET (24/7 Wall St. boards, no time shown; also on an article published at 3:32 PM): SPY -1.19%, QQQ -1.22%, DIA -1.10%, IWM -1.87%. The index levels on that board still do not match Tuesday's closes; do not use them. Yahoo's live page is still the 2:23 PM ET copy.
+- MARKETS CAUTION: a search summary said some 9:35 AM figures (Dow -87, S&P flat) were from "about 4:35 p.m."; that is wrong. No closing figures existed yet at this run.
+- MARKETS, NEW: Goldman Sachs Asset Management cut memory-chip exposure (Dec 2) while Goldman research upgraded Micron (Dec 3) (24/7 Wall St., 3:32 PM ET).
+- MMA: ESPN champions page fetched ~3:35 PM ET: all 11 belts match (Van 1 = known lag). NEW: Tsarukyan open to Lopes for the belt if Gaethje does not defend; Royval calls for Horiguchi in Nagoya, March 28; Sherdog Submission of the Year (Pimblett). UFC odds NOT refreshed.
+- FETCH NOTE: cisa.gov Dec 30 alert gave a client error; it was read in search results only. No KEV additions newer than Dec 30's eight found (one search).
+- NEXT RUN: official closes after 4 PM ET. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
+- NOTE: only part of the top block (long lines cut) and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
