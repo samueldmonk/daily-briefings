@@ -29875,3 +29875,15 @@ deleting and report how many days were removed.
 - FETCH NOTE: BleepingComputer (BunkerBuster) gave a server error; securitynewsfeed.com disallows fetching; BreachNews's home page opened as a 5:42 PM ET Dec 29 copy.
 - NEXT RUN: EIA crude inventories 10:30 AM ET; Fed minutes 2 PM ET; Eastern Cuba flight limit ends 2 PM ET. Super RIZIN 6 prelims 9:30 PM ET Dec 30, main event ~7:55 AM ET Dec 31.
 - NOTE: only the top block and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, MORNING EDITION, archive stamp 2026-12-30-1037; markets OPEN)
+- MARKETS, RESOLVES the EIA report: crude +4.960M barrels in the week to Dec 25 (Investing.com calendar, opened ~10:34 AM ET); forecast +0.5M there, -2.1M at TheStreet Pro, -525,000 in Reuters' poll (API: +8.5M). Distillates +4.383M vs 2.6M forecast. No news story on the EIA figure found yet.
+- MARKETS: index readings (S&P 500 -0.20%, Dow -0.32%) are from the quote board on that page. The board shows NO time; labelled "opened about 10:34 AM ET". No Nasdaq Composite reading there (US Tech 100 is a CFD); not given. StockTitan's 10:03 AM figures are timed.
+- MARKETS CORRECTION: Fermi (FRMI), up 10% before the open, was DOWN 1.93% at 10:03 AM ET. The 10:08 edition's "jumps about 10%" was a pre-market figure; do not repeat it as the day's move.
+- MARKETS CAUTION: Yahoo's live page opened again as a 9:38 AM ET copy. A search summary's "10:09 AM" Dow figure comes from tl;dr daily news; not used.
+- CYBER: the four Dec 16 KEV entries (Liferay, Chromium, Grafana, Adobe AEM) are due TODAY, Dec 30; the 10:08 edition listed them only deep in the KEV section. Overdue from Dec 31. No additions newer than Dec 29 found (two searches).
+- CYBER, NEW: Apache Software Foundation breach (BleepingComputer). CVE-2026-149407 (Syncope): score not verified. Gap filled: glibc CVE-2026-136270 (The Hacker News, Dec 9).
+- MMA: ESPN champions page fetched ~10:34 AM ET: all 11 belts match (Van 1 = known lag). NEW: Alex Apodaca vs. Darya Zheleznyakova, Feb 27 (SI). Dallas odds: Legal Sports Report still dated Dec 14; no change.
+- FETCH NOTE: Reuters via Investing.com hit a rate limit three times; Proactive Investors disallows fetching; NVD and the ASF notice could not be opened.
+- NEXT RUN: Fed minutes 2 PM ET; Eastern Cuba flight limit ends 2 PM ET. Super RIZIN 6 prelims 9:30 PM ET Dec 30, main event ~7:55 AM ET Dec 31.
+- NOTE: only the top blocks and the last Dec 29-30 run logs of this file were read. Unchanged page items were carried, not re-verified.
