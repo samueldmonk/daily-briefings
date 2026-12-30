@@ -29945,3 +29945,14 @@ deleting and report how many days were removed.
 - LEADS NOT USED: Innovative Employee Solutions (31,061), NTUC Health (about 4,000), Town of Clarence (N.Y.), Pawhuska (Okla.), N0n claims on five Blue Cross Blue Shield plans, Apple-Samsung memory price report.
 - NEXT RUN: official closes after 4 PM ET. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
 - NOTE: only the top block (long lines cut) and the Dec 30 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-30-1508; markets OPEN)
+- CYBER, CORRECTION: CISA added EIGHT exploited flaws on Dec 30 (published by 11:00 AM ET). The 1230, 1406, 1412 and 1436 editions wrongly said nothing was newer than Dec 29's four. LESSON: one search is not enough; also check iPCRiME's daily KEV post and the address cisa.gov/news-events/alerts/2026/MM/DD in search results.
+- CYBER, KEV DUE DATES (iPCRiME, from CISA's catalog, 11:47 AM ET; Trellix confirmed by ForeThreat, vCenter by Patchwire, PaperCut 94182 by PatchBriefing): due Jan 2, 2027: Trellix HX CVE-2026-13403, -107105, -107101; VMware vCenter CVE-2026-149566; PaperCut CVE-2026-94182, -160619. Due Jan 13, 2027: PaperCut CVE-2026-160616, -160618. This SUPERSEDES every earlier line saying the Trellix or PaperCut flaws are not in KEV.
+- CYBER, UNRESOLVED: the version that fixes PaperCut CVE-2026-94182 (9.3; published Dec 10; not one of the seven in PaperCut's Dec 29 bulletin). PatchBriefing lists no fix. NEW: Bank of Valletta, Mazda.
+- MARKETS: fund prices about 3:05 PM ET (24/7 Wall St. board, no time shown; it was on an article published at 3:02 PM): SPY -1.23%, QQQ -1.34%, DIA -1.09%, IWM -1.78%. Its index levels still do not match Tuesday's closes; do not use them. Yahoo's live page is still the 2:23 PM ET copy. CoinDesk (2:37 PM): lows of the day, Nasdaq -1.4%, S&P 500 -1.2%.
+- MARKETS, GOOD SOURCE: Benzinga article pages open live (Fed minutes, 2:42 PM ET; midday report, 12:54 PM ET). marketdowntoday.com gave a client error; federalreserve.gov minutes still not openable.
+- MMA, NEW: Islam Makhachev vs. Jason Jackson headlines RAF 17, Jan 23, Charlotte (Heavy, 2:43 PM ET). ESPN champions page fetched ~3:04 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed.
+- LEADS NOT USED: Taiwan MyData lookup, NTUC Health, Coinbase loss (already covered), Snap settlement, Adient and Co-op Kyushu leak-site claims.
+- NEXT RUN: official closes after 4 PM ET. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
+- NOTE: only the top block (long lines cut) and the last Dec 29-30 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
