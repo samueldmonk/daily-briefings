@@ -29985,3 +29985,13 @@ deleting and report how many days were removed.
 - MMA, NEW: Tsarukyan vs. Chikadze at HYPE Armenia was called off (Bloody Elbow, search results only; reason unconfirmed). Magomedov beat Mousasi by choke (Sportaran, search results only). Tapology shows a Tsarukyan win over Vladislav Bykov marked "Awaiting Results": not used. ESPN champions page fetched ~4:55 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed.
 - NEXT RUN: outcome of Trump's Iran meeting; later after-hours list. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
 - NOTE: only the top block (partly) and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-30-1716; markets CLOSED for the day)
+- MARKETS: official closes unchanged from the 1657 entry (AP figures seen again in search results). After-hours list is Market Chameleon's 4:53 PM ET copy; Dragonfly Energy (+27.5% at 4:39) is no longer among its top five gainers.
+- MARKETS, FIXED: the Fermi (FRMI) card had shown only the 10:03 AM loss of 1.9%. StockTitan has it down 17.79% at 3:06 PM ET. Closing price NOT confirmed.
+- MARKETS, IRAN: Axios and Iran International describe the Mar-a-Lago meeting as expected Wednesday evening; no outcome found. Iran's navy claims a sixth tanker fire in 24 hours (unconfirmed).
+- CYBER, NEW: Slovakia's Government Office (The Record, Dec 30), Krakow city hall (attack Dec 23-24; status as of Dec 28), Digger malware / CL-CRI-1313 (Unit 42 via Daily CyberSecurity). No KEV additions newer than Dec 30's eight found (one search).
+- MMA: ESPN champions page fetched ~5:05 PM ET: all 11 belts match (Van 1 = known lag). Makhachev vs. Jackson at RAF 17 is a crossover match, NOT a title match (MMA News). No Super RIZIN 6 results or new UFC bookings found. UFC odds NOT refreshed.
+- FETCH NOTE: marketchameleon.com/Reports/AfterHoursTrading and stocktitan.net open live. stockmarketwatch.com/movers/afterhours opened as a Dec 29 copy with obvious price errors (BCPC +685%): do not use. TheStreet Pro was rate limited; the cisa.gov Dec 30 alert gave a client error.
+- NEXT RUN: outcome of the Iran meeting; later after-hours list. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
+- NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
