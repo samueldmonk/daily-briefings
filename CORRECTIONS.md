@@ -29863,3 +29863,15 @@ deleting and report how many days were removed.
 - LEADS NOT USED: Springer Nature sites back after a five-day outage (CASRAI, headline only); France Alumni data theft (CASRAI, headline only).
 - NEXT RUN: Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
 - NOTE: only the top block and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, MORNING EDITION, archive stamp 2026-12-30-1008; markets OPEN; first run of the day)
+- MARKETS: index readings are from Yahoo's live page board (9:38 AM ET, from its countdown clock and "as of 9:37:45"): S&P 500 +0.01%, Dow +0.02%, Nasdaq -0.03%. Investing.com's quote board (opened just after 10 AM ET) shows NO time; its figures are labelled untimed. Yahoo's text said the Nasdaq was up 0.2% at the open.
+- MARKETS: Chicago PMI December 53.9 (prior 57.4); forecasts 56.0, 56.2 or 56.6 by source. FedWatch odds of a January increase 85% (CNBC via StockTitan); Tuesday's 90% was a money-market reading from Bloomberg.
+- MARKETS CAUTION: TheStreet Pro's gainers and ETF lists opened only as OCTOBER 2026 copies this run; do not use such copies. CNBC's live page gave a client error.
+- CYBER, NEW: Cacti 1.2.0-1.2.31 admin-account bypass behind some NGINX/PHP-FPM setups (GHSA-qpc4-4j9q-wc9g, 9.8, no CVE, no patch; Cyber Security News citing the advisory; the advisory itself could not be opened). Different from the November Cacti SQL injection. Voided forum leak (14,435 accounts).
+- CYBER: no KEV additions newer than the four of Dec 29 found (one search). Next deadlines: Dec 31 (SonicWall, Movable Type, Rocket) and Jan 1 (four flaws).
+- MMA: ESPN champions page fetched ~10:04 AM ET: all 11 belts match (Van 1 = known lag; ESPN's own Dec 30 story says Van and Volkanovski each defended more than once in 2026). UFC odds NOT refreshed.
+- MMA, RESOLVES the Super RIZIN 6 weigh-in (MiddleEasy): all six title contenders made weight; Karamov (68.05 kg) and Shinotsuka (58.40 kg) missed, three-point deductions, only the opponent's win counts. FightBook's tracker opened as an older copy with no weights.
+- FETCH NOTE: BleepingComputer (BunkerBuster) gave a server error; securitynewsfeed.com disallows fetching; BreachNews's home page opened as a 5:42 PM ET Dec 29 copy.
+- NEXT RUN: EIA crude inventories 10:30 AM ET; Fed minutes 2 PM ET; Eastern Cuba flight limit ends 2 PM ET. Super RIZIN 6 prelims 9:30 PM ET Dec 30, main event ~7:55 AM ET Dec 31.
+- NOTE: only the top block and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
