@@ -29887,3 +29887,15 @@ deleting and report how many days were removed.
 - FETCH NOTE: Reuters via Investing.com hit a rate limit three times; Proactive Investors disallows fetching; NVD and the ASF notice could not be opened.
 - NEXT RUN: Fed minutes 2 PM ET; Eastern Cuba flight limit ends 2 PM ET. Super RIZIN 6 prelims 9:30 PM ET Dec 30, main event ~7:55 AM ET Dec 31.
 - NOTE: only the top blocks and the last Dec 29-30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, MIDDAY EDITION, archive stamp 2026-12-30-1108; markets OPEN)
+- MARKETS: timed index reading, 10:47 AM ET (Investing.com, 10:49 AM): S&P 500 7,366.46, Nasdaq Composite 24,831.76, Dow 50,230.75. The article rounds the Dow to -0.5%; from Tuesday's close it is -0.45%, so the page says "about 0.4%" for all three. AP's 10:05 AM reading had the Nasdaq +0.1%.
+- MARKETS CAUTION: Around Prague's snapshot (published 10:35 AM ET, S&P -0.02%) is older than its publishing time suggests; not used. Investing.com says the 10-year yield "rose to 5.105%, its highest since Dec. 4" with no time, but its board showed 5.064%; not used. Investing.com says the chip export bill "became law"; StockTitan said at 6:49 AM ET that it is not yet law. Not resolved, not used.
+- MARKETS, NEW: SpaceX/Grok/Anthropic (New York Times, read only through Investing.com; outlets disagree on when access was cut, so only "last month" from that report is used); Abbott (Medicare rate for Cologuard Plus); Trump Media (Judge Oetken). EIA: commercial crude 428.3M barrels, gasoline -500,000 (OilPrice.com).
+- CYBER, RESOLVES the CVE-2026-149407 (Syncope) score: 7.2, CVSS 3.1, from CISA (Threadlinqs, citing the CVE record). NEW: ezTaxReturn (2.6M), Minnesota Department of Revenue (about 20,000).
+- CYBER: dailyciso.com/kev opens and is built from CISA's JSON feed (version 2026.12.29, 1,874 entries, saved 8:39 AM ET). It confirms every due date on the page: 4 on Dec 30, 3 on Dec 31, 6 on Jan 1. Good source when cisa.gov will not open. No additions newer than Dec 29 found (one search).
+- MMA: ESPN champions page fetched ~11:03 AM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed. CONFLICT: Shaidulloev's weight is 65.90 kg (MiddleEasy) or 65.59 kg (MMA News); both are on the page.
+- FETCH NOTE: web_fetch now opens only addresses that came from a search or fetch in the same run, so search for a page before fetching it. BleepingComputer's news page gave a client error; Yahoo's live page is still a 9:38 AM ET copy.
+- LEADS NOT USED: Texas Workforce Commission portals offline since early-to-mid December; Datasport (1M athletes); Springer Nature back online; Penang; NEOWIZ Pmang; New Caledonia government; Yellow Umbrella (Korea); SynkLoader.
+- NEXT RUN: Fed minutes 2 PM ET; Eastern Cuba flight limit ends 2 PM ET. Super RIZIN 6 prelims 9:30 PM ET Dec 30, main event ~7:55 AM ET Dec 31.
+- NOTE: only the top blocks and the last Dec 29-30 run logs of this file were read. Unchanged page items were carried, not re-verified.
