@@ -29828,3 +29828,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: CISA's Dec 29 alert and The Hill gave client errors; The Perimeter Site opened as an early Dec 29 copy, Yahoo's Cuba blog as a Dec 28 copy; CBS News's live blog and The Hacker News home page were not fetchable.
 - NEXT RUN: what came out of the Mar-a-Lago meeting; final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
 - NOTE: only the top blocks and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-29 (Tuesday, AFTERNOON EDITION, archive stamp 2026-12-29-1936; markets CLOSED for the day; outside the 8 AM–6 PM window)
+- MARKETS: TheStreet Pro's after-hours list opened live (7:25 PM ET, session Dec 29). PRIM, AFG, NSC, AVT, AD and DVA unchanged from 6:57 PM; LBTYK $12.39 (+2.99%); SAP $198.70 (-3.77%, no company news found); MIAX no longer in the top 50 losers. No news found behind PRIM.
+- MARKETS: NEW: evening futures from Investing.com (opened, 7:05 PM ET): at 6:53 PM, S&P 500 and Nasdaq-100 futures -0.1% each, Dow flat. It puts the 10-year yield's high at 5.105%, the highest since Dec 4. CAUTION: CNBC's Dec 29 live page still shows Tuesday-morning futures (-0.4% / -0.1%) in search results; do not use those as evening figures.
+- MARKETS: no report on what came out of the Mar-a-Lago meeting by about 7:35 PM ET (two searches). Honduras's president is not attending and is sending his ambassador (Latin Times, 12:23 PM ET); older previews that list him are out of date.
+- CYBER: no KEV additions newer than the four of Dec 29 found (one search). Info Edge card: Naukri not affected, number of people not given (iPCRiME).
+- MMA: ESPN champions page fetched ~7:35 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed. NEW: MMA Junkie's Comeback of the Year (Ulberg).
+- FETCH NOTE: NewsNation gave a client error; BreachNews (5:42 PM ET), MMA News and CyberDelegate opened as older copies.
+- LEADS NOT USED: Sumitomo Life Vitality coins (about 9,000 customers; iPCRiME headline only).
+- NEXT RUN: what came out of the Mar-a-Lago meeting; final after-hours list (8 PM ET). Eastern Cuba flight limit ends 2 PM ET Dec 30. Super RIZIN 6 public weigh-in 1:30 AM ET Dec 30; Chicago PMI 9:45 AM ET and Fed minutes 2 PM ET, Dec 30.
+- NOTE: only the top blocks and the last Dec 29 run logs of this file were read. Unchanged page items were carried, not re-verified.
