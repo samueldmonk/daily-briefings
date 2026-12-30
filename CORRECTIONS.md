@@ -29934,3 +29934,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: raspberrytrades.com did not come up in search, so it could not be opened this run. Yahoo's live page is still the 9:38 AM ET copy.
 - LEADS NOT USED: Henderson County, Tenn., sheriff (WBBJ, Dec 22, calls it a "cybersecurity incident"; ransomware appears only in a headline); Avant (nearly 11M, headline only); Oura IPO filing; LVMH and the Hermes heir; Systancia CVE-2026-145722 (10.0).
 - NOTE: only the top block and the last Dec 29-30 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, MIDDAY EDITION, archive stamp 2026-12-30-1436; markets OPEN)
+- MARKETS, GOOD SOURCE AGAIN: Yahoo's live page opened as a current copy (2:23 PM ET, with times on its index quotes): S&P 500 7,307.76 (-1.16%), Dow 49,896.19 (-1.11%), Nasdaq Composite 24,604.61 (-1.33%), Russell 2000 -1.63%, VIX 16.97 (+9.1%), 10-year yield 5.06%. These match Tuesday's closes.
+- MARKETS, RESOLVES the reaction to the Fed minutes: stocks fell further, Treasury yields edged lower and the dollar was slightly weaker seven minutes after the release (investingLive, 2:15 PM ET). Yahoo also says yields were little changed. Stocks were already falling before 2 PM, so do not say the minutes caused the drop.
+- MARKETS: The Company Chronicle (2:20 PM ET) quotes the minutes: vote 12-0; "a couple of participants" saw some merit in 50 basis points. Its headline says "two officials"; use "a couple". Its 2:08 PM index readings match Yahoo's closes. The Fed's own page could not be opened (address not in search results).
+- MARKETS CAUTION: a search summary of Bloomberg's live page gave the S&P 500 -0.1% and Nasdaq-100 -1.1% with no clear time; not used. Bloomberg's page disallows fetching.
+- CYBER, NEW: Fronius confirms a limited ransomware attack (GazeWire, an AI-assisted site, citing pv magazine; the pv magazine page could not be opened). No attacker named by the company. SecurityWeek (12:34 PM ET) re-confirms the Dec 31 and Jan 1 deadlines and says CISA requires a check for signs of compromise on SonicWall as well as Movable Type. No KEV additions newer than the four of Dec 29 found (one search).
+- MMA: ESPN champions page (www.espn.com) fetched ~2:35 PM ET: all 11 belts match (Van 1 = known lag). No new items. UFC odds NOT refreshed.
+- LEADS NOT USED: Innovative Employee Solutions (31,061), NTUC Health (about 4,000), Town of Clarence (N.Y.), Pawhuska (Okla.), N0n claims on five Blue Cross Blue Shield plans, Apple-Samsung memory price report.
+- NEXT RUN: official closes after 4 PM ET. Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
+- NOTE: only the top block (long lines cut) and the Dec 30 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
