@@ -29899,3 +29899,16 @@ deleting and report how many days were removed.
 - LEADS NOT USED: Texas Workforce Commission portals offline since early-to-mid December; Datasport (1M athletes); Springer Nature back online; Penang; NEOWIZ Pmang; New Caledonia government; Yellow Umbrella (Korea); SynkLoader.
 - NEXT RUN: Fed minutes 2 PM ET; Eastern Cuba flight limit ends 2 PM ET. Super RIZIN 6 prelims 9:30 PM ET Dec 30, main event ~7:55 AM ET Dec 31.
 - NOTE: only the top blocks and the last Dec 29-30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, MIDDAY EDITION, archive stamp 2026-12-30-1230; markets OPEN)
+- MARKETS: index readings: Dow -0.6%, S&P 500 -0.5% at 11:48 AM ET (Yahoo Finance) and Nasdaq Composite -0.63% (24,778.67, -157.66) at 11:54 AM ET (Nasdaq), both read in search results only. AP at 11 AM ET (opened, The Korea Times): S&P 500 -0.4%, Dow -221 points or -0.4%, Nasdaq -0.5%; 83% of S&P 500 stocks lower.
+- MARKETS CAUTION: Yahoo's text still says the Nasdaq "rose 0.2%"; that is left over from the open. CNBC showed all three indexes -0.7% in search results with no time; not used as a reading.
+- MARKETS, GOOD SOURCE: raspberrytrades.com (stock-market-today, top-stock-gainers-today, top-stock-losers-today) opens live with a build time, from Yahoo Finance prices. CAUTION: its "last session" sector table does not match Tuesday's closes (it looks like today's moves); not used.
+- MARKETS: Datadog no longer leads the gainers. No news found behind AvePoint (+12.9%), BlackBerry (+12.0%) or Agility Robotics (-9.9%).
+- CYBER, NEW: NetScaler mass exploitation of CVE-2026-19490 on Dec 24 (SOCRadar via The Hacker News); Ubiquiti UniFi OS CVE-2026-162355, 162356 (9.6) and 162357 (9.0), scores from The Hacker News, Ubiquiti's bulletin 075 not opened; P7 iPhone malware; Texas Workforce Commission; Datasport. The last two had been listed under "LEADS NOT USED" and are now covered.
+- CYBER: no KEV additions newer than the four of Dec 29 found (one search). dailyciso.com/kev is still the 8:39 AM ET copy.
+- MMA: ESPN champions page (www.espn.com) fetched ~11:45 AM ET: all 11 belts match (Van 1 = known lag). CAUTION: global.espn.com opened as a 2025 copy with old champions; do not use it. UFC odds NOT refreshed. No new items.
+- FETCH NOTE: CNBC, Investrade and SooLeader gave client errors; securitynewsfeed.com disallows fetching; Yahoo's live page is a 9:38 AM ET copy, StockTitan's a 10:11 AM ET copy and nasdaq.com/market-activity an Oct 27 copy.
+- LEADS NOT USED: RPG Stealer (macOS; The Hacker News), Spanish Tax Agency, Town of Clarence (N.Y.), Penang, NEOWIZ Pmang, Springer Nature back online.
+- NEXT RUN: Fed minutes 2 PM ET; Eastern Cuba flight limit ends 2 PM ET. Super RIZIN 6 prelims 9:30 PM ET Dec 30, main event ~7:55 AM ET Dec 31.
+- NOTE: only the top block (long lines cut) and the last Dec 29-30 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
