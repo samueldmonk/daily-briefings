@@ -30099,3 +30099,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: cisa.gov and cisoseries.com gave client errors; pro.thestreet.com/stock-market-today could not be fetched because it was not in this run's search results.
 - NEXT RUN: 2 PM ET bond close; later index moves; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, MIDDAY EDITION, archive stamp 2026-12-31-1406; markets OPEN, last session of 2026)
+- MARKETS: no timed index reading newer than Yahoo's 1:33 PM ET board (S&P 500 -1.23%) was found, so the lead stays there. 24/7 Wall St. board, opened at about 2:05 PM ET (no time shown): used for direction ("all down more than 1%") and single stocks only: FCX +12.5%, NCLH -6.2%, ARE -5.2%, LII -4.7%, CHRW +3.4%, BG +3.3%.
+- MARKETS, NEW: Trading Economics 10-year page, read at about 2:05 PM ET (no time shown): 10-year 5.21%, 30-year 5.59%, Brent $90.27 (+7.06%), WTI $80.92 (+5.98%), gold $3,580. Oil changes reconcile with Wednesday's settlements ($84.32, $76.36). Freddie Mac 30-year mortgage 7.25% (from 7.21%), highest since Nov. 19. No official closing Treasury yield seen.
+- CYBER, NEW: Brunello Cucinelli confirmed stolen files and a Dec 30 ransom demand; sum NOT disclosed. The $300,000 and $1.6 million figures belong to Emperador's EARLIER demands: do not attach them to this one. No KEV additions newer than Dec 30's eight found (one search). No report seen confirming that CSE's bank shutdown began.
+- MMA: ESPN champions page fetched ~2:05 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- TRAP: Eurasia Business News (12:25 PM ET) says stocks "ended 2026 lower" while the market was still open: not a close.
+- FETCH NOTE: cnbc.com gave a client error; bloomberg.com and securitynewsfeed.com disallow fetching; pro.thestreet.com/stock-market-today was not in this run's search results.
+- NEXT RUN: later index moves; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
