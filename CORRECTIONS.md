@@ -30005,3 +30005,17 @@ deleting and report how many days were removed.
 - FETCH NOTE: stockanalysis.com after-hours opened as a Nov 22 copy and TheStreet Pro's as an Oct 27 copy: do not use. cisa.gov Dec 30 alert, cnbc.com and swingfolio.com gave client errors. marketchameleon.com and the Axios page were refused because they were not in this run's search results.
 - NEXT RUN: outcome of the Iran meeting; futures (reopen 6 PM ET). Super RIZIN 6 prelims 9:30 PM ET tonight, main event ~7:55 AM ET Dec 31.
 - NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-30-2153; markets CLOSED for the day; outside the 8 AM–6 PM window)
+- TIMING: this run started at about 6:12 PM ET but published after 9:40 PM because of slow searches. Check the clock again before stamping.
+- MARKETS, GOOD SOURCE: pro.thestreet.com/markets/stocks/after-hours opened live, marked "Final for Dec 30, 2026". Its prices reconcile with regular closes (MSTR 62.42, HOOD 70.28). It replaces the 4:53 PM Market Chameleon list. Caris joins the S&P SmallCap 600 on Jan 5.
+- MARKETS: futures early Wednesday evening: Dow -6 points, S&P 500 -0.03%, Nasdaq-100 +0.01% (CNBC, read through HappeningNow; page saved 6:35 PM ET). Bitcoin hit $49,946 at 5:11 PM ET (Bitcoin Magazine); cause NOT known. A search summary gave $51,650 at 8 PM, but no opened page confirmed it: NOT used.
+- MARKETS CAUTION: Coinpedia's "MSTR jumps 6% after hours" is about Nov 30, not Dec 30.
+- MARKETS, IRAN: Reuters (via Al-Monitor) says the security aides met at Mar-a-Lago. No outcome found.
+- CYBER, SUPERSEDES "Coinbase gave no figure": Coinbase's own report (Tuesday) puts the Dec 25 loss at $87.5M; 298 fake deposits, 54 accounts, Solana deposit bug, no customer funds lost.
+- CYBER, UPDATED: Ansible Galaxy (exposed tokens) and Mouvement Réformateur (57,678 addresses in Have I Been Pwned). No KEV additions newer than Dec 30's eight found (one search); iPCRiME could not be reopened, so deadlines are carried.
+- MMA: ESPN champions page fetched Wednesday evening: all 11 belts match (Van 1 = known lag). No Super RIZIN 6 results at publishing time. UFC odds NOT refreshed.
+- FETCH NOTE: cnbc.com, squawknews.com and stockmarketwatch.com gave client errors; StockTitan's Dec 30 page is a 4:31 PM ET copy.
+- LEADS NOT USED: CFTC to appeal the stock perpetuals halt (Bitcoin Magazine); Wyoming governor's website; Henderson County sheriff.
+- NEXT RUN: Super RIZIN 6 results (main event ~7:55 AM ET Dec 31); Iran decision; weekly jobless claims; last trading day of 2026. KEV: three flaws due Dec 31, and the four due Dec 30 become overdue.
+- NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
