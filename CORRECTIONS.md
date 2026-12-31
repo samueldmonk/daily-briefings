@@ -30172,3 +30172,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: cbc.ca and swingfolio.com gave client errors, mlq.ai a server error; greenwichtime.com disallows fetching; 1news.co.nz timed out.
 - NEXT RUN: final after-hours list; why Spotify fell; Canada's response on car tariffs; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only the start of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1821; markets CLOSED for the day and the year)
+- MARKETS: AP closing table re-read; closes, week and year all match. No decision on Iran found (one search).
+- AFTER HOURS: TheStreet Pro list, 5:54 PM ET, replaces the 5:20 PM list: BAP +10.9%, PCOR -6.1%, KOF -10.0%, PAM +7.3%, MSTR +1.0%. CAUTION: Spotify (-7.2%) and Duolingo (+6.3%), on the 5:20 PM list, are in neither the top 50 gainers nor the top 50 losers at 5:54 PM: do not repeat those moves.
+- TARIFF, NEW: Ontario Premier Doug Ford called for a 35% Canadian tariff on U.S. vehicles (CP24, 5:38 PM ET). No federal Canadian response found.
+- CYBER, NEW: Alberta breach, 350,000 people, letters in January (The Canadian Press, 5:36 PM ET); UNVERIFIED claims against TDK (Brain Cipher) and Sotheby's (CuckLeaks). HaloPSA CVE-2026-160777 is 9.8 under CVSS 3.1 and 9.3 under CVSS 4.0: both are right. No KEV additions newer than HaloPSA found (one search).
+- MMA: ESPN champions page fetched ~6 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: thehill.com and cnbc.com gave client errors; securitynewsfeed.com disallows fetching; one ca.news.yahoo.com page timed out after 11 minutes.
+- NEXT RUN: final after-hours list; Canada's federal response on car tariffs; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
