@@ -30089,3 +30089,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: cnbc.com and cisa.gov gave client errors; bjpenn.com disallows fetching.
 - NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, MIDDAY EDITION, archive stamp 2026-12-31-1336; markets OPEN, last session of 2026)
+- MARKETS CORRECTION: the 1:06 PM edition gave the S&P 500 as down about 1.5% from the 24/7 Wall St. board, which shows no time. StockTitan (from CNBC data) has -1.35% at 1:05 PM (Dow -1.28%, Nasdaq Composite -1.58%). Do NOT use that board for index moves when a timed source is available; it is used now for single stocks only.
+- MARKETS: Yahoo live blog, 1:33 PM ET board: S&P 500 -1.23% (-89.84), Dow -1.18% (-588.16), Nasdaq Composite -1.41% (-348.17), Russell 2000 -1.63% (-43.07), VIX 19.27 (+14.6%), 10-year 5.20%; all reconcile with Wednesday's closes. S&P 500 +5.7% for 2026 at 1:05 PM (StockTitan). November close 7,344.73. All 11 sector funds lower at 1:05 PM.
+- MARKETS: Benzinga, 12:50 PM ET: 2-year 4.96%, 30-year 5.56%, WTI $80.70, gold $3,590, silver $42.58; Freeport led the Russell 1000, Anthropic was its worst.
+- CYBER: SonicWall's own notice (Dec 17) read directly: CVE-2026-152654, 9.8; 12.4.3-03670 and older affected, fixed in 12.4.3-04052, 12.5.0 not affected. NEW: Action for AIDS Singapore ransom demand (claim NOT verified by the charity). No KEV additions newer than Dec 30's eight found. No report seen confirming that CSE's bank shutdown began (a search summary said so without a source).
+- MMA: ESPN champions page fetched ~1:35 PM ET: all 11 belts match (Van 1 = known lag). UFC odds REFRESHED from MMAOddsBreaker (checked 12:29 PM ET, Dec 31). UFC 335: Pereira KO at R2 2:28; Hooper vs. Padilla NC, accidental knee to the groin, R2 1:28.
+- FETCH NOTE: cisa.gov and cisoseries.com gave client errors; pro.thestreet.com/stock-market-today could not be fetched because it was not in this run's search results.
+- NEXT RUN: 2 PM ET bond close; later index moves; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
