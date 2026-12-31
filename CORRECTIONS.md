@@ -30040,3 +30040,12 @@ deleting and report how many days were removed.
 - LEADS NOT USED: CuckLeaks vs. Sotheby's, CommonSpirit Health, National Beverage, Waller County (leak-site claims); Prism Medical Products (1.3 million, seen in search results only).
 - NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, archive stamp 2026-12-31-1049; markets OPEN, last session of 2026)
+- MARKETS: Yahoo's live blog opened live, quote board at about 10:31 AM ET: S&P 500 -0.68%, Dow -0.68% (-340.99), Nasdaq Composite -0.86%, Russell 2000 -0.85%, VIX 17.49, 10-year 5.17%. All index changes reconcile with Wednesday's closes. No later figures found.
+- MARKETS CAUTION: Yahoo's text gives 2026 gains through Wednesday as S&P +6.9%, Dow +3.3%; AP's closing table has +7.1% and +4%. AP's stay on the page. GazeWire's "Dow -269, S&P -25" are PRE-MARKET figures from Zacks, and a search summary wrongly called them closing figures: do not use.
+- CYBER, NEW: blocked attack on Anthropic (Reuters via The Hacker News); NIST cutoff of Dec 31, 2027 for new P-256 / Ed25519 use; miner crew hitting HaloPSA, PaperCut and ActiveMQ (Lupovis). The Hacker News confirms the Dec 30 KEV batch (six due Jan 2, two due Jan 13) and says CVE-2026-160618 and -160619 affect only PaperCut MF. No KEV additions newer than Dec 30's eight found (two searches).
+- MMA: ESPN champions page fetched ~10:37 AM ET: all 11 belts match (Van 1 = known lag). Nothing new found. "Jones vs. Ngannou announced for 2027" (Gulf News headline) is only an MVP pitch: do not publish as booked. UFC odds NOT refreshed.
+- FETCH NOTE: 24/7 Wall St. and Daily CISO pages were refused because they were not in this run's search results; fourweekmba.com gave a client error.
+- NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read. Unchanged page items were carried, not re-verified.
