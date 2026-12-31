@@ -30109,3 +30109,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: cnbc.com gave a client error; bloomberg.com and securitynewsfeed.com disallow fetching; pro.thestreet.com/stock-market-today was not in this run's search results.
 - NEXT RUN: later index moves; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, archive stamp 2026-12-31-1451; markets OPEN, last session of 2026)
+- MARKETS: no timed index reading newer than Yahoo's 1:33 PM ET board (S&P 500 -1.23%) was found, so the lead stays there. NEW: only 26 S&P 500 stocks higher at about 2 PM, all sector funds lower (Global Eye 24, 2:03 PM ET, AI-assisted). 24/7 Wall St. board, opened at about 2:38 PM ET (no time shown): direction only, plus FCX +12.4%.
+- MARKETS: Trading Economics, read at about 2:47 PM ET (no time shown): 10-year 5.21%, 30-year 5.59%, 2-year 5.00%, Brent $90.13 (+6.89%), WTI $80.70 (+5.69%), gold $3,578. NEW: Trump's deadline for a 50% tariff on Canadian cars is midnight Dec 31; no deal as of 2:03 PM ET (Global Eye 24, citing the FT).
+- TRAP: Global Eye 24's headline "Wall Street ends 2026 with broad selloff" was published at 2:03 PM ET, while the market was open: not a close.
+- CYBER, NEW: France Titres (ANTS) site closed on Dec 31; the interior ministry says personal data "appears" compromised, after the minister first said nothing was taken. The 120.4 million records and 70,000 ID scans are the hacker's UNCONFIRMED claim, and records are not people. impots.gouv.fr closed until Jan 4 as a PRECAUTION: do not call it hacked. ZeroTier: suspected zero-day in Legacy Central, now patched (The Hacker News). No KEV additions newer than Dec 30's eight found (two searches). No report seen confirming that CSE's bank shutdown began.
+- LEADS NOT USED: Zen Internet (UK) customer data (search summary only); Parcoursup (listed by FrenchBreaches only).
+- MMA: ESPN champions page fetched ~2:37 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: cisa.gov gave a client error; franceinfo.fr disallows fetching (headline read in search results).
+- NEXT RUN: later index moves; official closes and full-year figures after 4 PM; the Canadian car tariff; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
