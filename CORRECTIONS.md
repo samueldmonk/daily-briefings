@@ -30139,3 +30139,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: cisa.gov and cnbc.com gave client errors; tradingeconomics.com pages can be fetched only after a search returns their URLs.
 - NEXT RUN: official closes and full-year figures after 4 PM; the Canadian car tariff; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1646; markets CLOSED for the day and the year)
+- MARKETS, OFFICIAL CLOSES Dec 31: S&P 500 7,265.61 (-0.90%), Dow 49,520.78 (-441.73, -0.88%), Nasdaq Composite 24,493.17 (-0.96%) (CNBC, read in search results; Kiplinger page opened and agrees on levels). All reconcile with Wednesday's closes. 2026: S&P +6.1%, Nasdaq +5.4%, Dow +3.0%. December: fourth straight monthly loss for the S&P 500; the Nasdaq rose.
+- MARKETS CAUTION, do NOT use as closes: Invezz (49,515.09 / 7,266.93 / 24,499.64) and Business Upturn (S&P 7,258.97) are preliminary. Trading Economics and 24/7 Wall St. boards were not final. The year figures from CNBC and Kiplinger settle the earlier AP rounding of the Dow (+4% through Wednesday).
+- MARKETS, SETTLEMENTS: Brent March $90.33 (+7.13% from that contract's $84.32), WTI $80.87 (+5.91%). Kiplinger yields: 2-year 4.983%, 10-year 5.20%, 30-year 5.581%. Closing moves (Kiplinger): FCX +12.5%, HBM +13.1%, SCCO +4.5%, NCLH -5.1%, UAL -4.2%, CCL -4.0%, DAL -3.3%, MU -2.6%, SNDK -2.1%, IBM -2.2%, NVDA -1.3%.
+- MARKETS, NOT FOUND: confirmed closes for the Russell 2000, VIX, Anthropic and Datadog; sector closes. After-hours list is TheStreet Pro's 4:16 PM ET copy.
+- CYBER, NEW: Virginia state of emergency (Executive Order 27); Datadog partner data (leaked employee credentials); d0wnp0ur iPhone attack code (still in development: do not call it an active mass attack). UPDATED: France Titres offline until Monday; Paris prosecutors joined four cases. No KEV additions newer than HaloPSA found (two searches).
+- MMA: ESPN champions page fetched ~4:20 PM ET: all 11 belts match (Van 1 = known lag). The global.espn.com copy is YEARS out of date: do not use. Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: cnbc.com and cisa.gov gave client errors. Yahoo's live blog opened as a 1:33 PM ET copy.
+- NEXT RUN: AP closing table (Russell 2000), VIX and sector closes; final after-hours list; Canadian car tariff at midnight; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read. Unchanged page items were carried, not re-verified.
