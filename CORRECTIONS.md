@@ -30192,3 +30192,13 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp was full (old db_* clones owned by other sessions) and full clones stalled. What worked: clone in the home directory with --depth 1 --filter=blob:none --sparse, gc.auto 0, then stage named files with "git add --sparse". Build archive.html from "git ls-tree --name-only HEAD archive/".
 - NEXT RUN: final after-hours list; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1859; markets CLOSED for the day and the year)
+- AFTER HOURS: TheStreet Pro list, 6:55 PM ET, replaces the 5:54 PM list: BAP +10.9%, KOF -10.0%, COLM -5.0%, SAM -4.1%, EQH -3.4%, TM -3.4%, PAM +7.3%, DRS +4.0%, CRBG +3.0%. CAUTION: Procore (-6.1%) and Lazard (-4.6%) are no longer in the top 50 losers: do not repeat those moves. TIP: web_fetch only opens that page after a WebSearch returns its URL.
+- MARKETS: S&P 500, Dow and Nasdaq closes match CNBC (search results). No decision on Iran found (one search).
+- CYBER, NEW: UNVERIFIED claims by Rhysida (Waller County, Texas, Sheriff's Office; US Conec) and Qilin (National Beverage). No KEV additions newer than HaloPSA found (one search).
+- MMA: ESPN champions page fetched ~7 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: cnbc.com gave a client error; StockAnalysis's after-hours page is a November copy.
+- SANDBOX NOTE: /tmp is still full; a normal full clone into the home directory worked.
+- NEXT RUN: any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
