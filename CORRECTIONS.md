@@ -30079,3 +30079,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: cnbc.com and marketdowntoday.com gave client errors; TheStreet Pro's gainers list opened empty; the MMA News Dec 31 page was refused because it was not in this run's search results. Pages cannot be re-fetched within an hour in the same session.
 - NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, MIDDAY EDITION, archive stamp 2026-12-31-1306; markets OPEN, last session of 2026)
+- MARKETS: 24/7 Wall St. quote board, opened at about 1:05 PM ET (no time shown): S&P 500 -1.51%, Dow -1.44%, Nasdaq-100 -1.88%, Russell 2000 -1.74%, FCX +12.4%, NCLH -6.2%, XLE -0.2%. Levels do not quite match its percentages, so the page says "about" and leaves levels out. Yahoo's live blog opened with a 12:32 PM ET board: S&P 500 -1.32% (-97.05), Dow -1.24% (-621.56), Nasdaq Composite -1.55% (-384.21), Russell 2000 -1.50%, VIX 18.79 (+11.7%), 10-year 5.19%; all reconcile with Wednesday's closes.
+- MARKETS, NEW: Anthropic -6.8% at $142.89 (Motley Fool quote board, no time shown). S&P 500 on track for +5.75% for 2026 at 11:31 AM ET (Motley Fool); do not carry past the close. A search summary wrongly called Anthropic privately held: it trades as ANT.
+- CYBER, NEW: The Collection Point at Auckland Airport (9,400 customers, 1News); New Zealand Police took websites offline (separate from the Christmas Eve supplier breach). Lausanne CONFIRMED personal data was stolen (Keystone-SDA, Dec 30): SUPERSEDES the line that it had not. The Vanderbilt ransomware story is from NOVEMBER 2026: not new. No KEV additions newer than Dec 30's eight found (two searches). No report seen confirming that CSE's bank shutdown began.
+- LEADS NOT USED: Renti (15,558 users, search results only); A2A Energia attack and Italy's 1,422 incidents in three months (Fanpage).
+- MMA: ESPN champions page fetched ~1:05 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: cnbc.com and cisa.gov gave client errors; bjpenn.com disallows fetching.
+- NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
