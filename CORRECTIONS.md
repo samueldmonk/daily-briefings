@@ -30150,3 +30150,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: cnbc.com and cisa.gov gave client errors. Yahoo's live blog opened as a 1:33 PM ET copy.
 - NEXT RUN: AP closing table (Russell 2000), VIX and sector closes; final after-hours list; Canadian car tariff at midnight; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1708; markets CLOSED for the day and the year)
+- MARKETS, NEW: Trump signed a proclamation on Dec 31 raising the tariff on Canadian passenger vehicles to 35% from 25%, NOT 50%; Canadian core auto parts also 35%; USMCA-qualifying goods pay on non-U.S. content only; effective within one week of a Federal Register notice (White House fact sheet, 4:36 PM ET). SUPERSEDES every line saying the tariff could double at midnight. A second proclamation sets up lower tariff rates for automakers that expand U.S. production.
+- MARKETS, CLOSES FOUND: Russell 2000 2,618.83 (-26.35, -1.00%); VIX 17.90 (+6.41%); Anthropic $144.70 (-5.65%); New York copper $6.031 (+10%) (Vista Partners, 4:28 PM ET; its S&P 500, Dow and Nasdaq levels match CNBC's). Gold $3,586.20 (+1.49%), JetBlue -13.13%, Frontier -10.29% (Motley Fool, 4:29 PM ET). Still not found: sector closes, the Russell 2000's 2026 gain.
+- MARKETS CAUTION: Motley Fool's text gives the S&P 500 as 7,267 (-0.87%), a preliminary figure; its own quote board shows 7,265.61 (-0.90%). Use 7,265.61. Yahoo gives the Nasdaq's 2026 gain as 5.3%, CNBC and Kiplinger 5.4%.
+- AFTER HOURS: TheStreet Pro list, 5:03 PM ET, replaces the 4:16 PM list: PAM +7.3%, KOF -10.0%, COLM -5.0%.
+- CYBER, NEW: SynkLoader fake IT support data theft (BleepingComputer, Dec 30). No KEV additions newer than HaloPSA found (one search).
+- MMA: ESPN champions page fetched ~4:50 PM ET: all 11 belts match (Van 1 = known lag). NEW: Kline on Dern (Sherdog, Dec 30). UFC odds NOT refreshed.
+- FETCH NOTE: cisa.gov gave a client error; nbcnews.com disallows fetching; Yahoo's live blog opened as a 1:33 PM ET copy.
+- NEXT RUN: AP closing table; final after-hours list; Federal Register notice and Canada's response on car tariffs; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
