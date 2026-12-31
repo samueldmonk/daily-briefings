@@ -30019,3 +30019,13 @@ deleting and report how many days were removed.
 - LEADS NOT USED: CFTC to appeal the stock perpetuals halt (Bitcoin Magazine); Wyoming governor's website; Henderson County sheriff.
 - NEXT RUN: Super RIZIN 6 results (main event ~7:55 AM ET Dec 31); Iran decision; weekly jobless claims; last trading day of 2026. KEV: three flaws due Dec 31, and the four due Dec 30 become overdue.
 - NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-30 (Wednesday, AFTERNOON EDITION, archive stamp 2026-12-30-2156; markets CLOSED for the day; outside the 8 AM–6 PM window)
+- MARKETS, NEW: oil jumped late Wednesday: Brent $86.80 (+2.9%), WTI $78.68 (+3%) at about 9:21 PM ET (Bloomberg via Swissinfo; TradingKey agrees). Cause: a New York Times report that Trump is seriously weighing major strikes on Iran; no final decision. S&P and Nasdaq-100 futures about -0.1%. Bitcoin $50,889.
+- MARKETS CAUTION: Brent's +2.9% is NOT measured from the $87.03 settlement. It fits the $84.35 that AP quoted, so the two are probably different contract months. Do not compute a change between them.
+- CYBER, SUPERSEDES "7.97 million": Baylor Scott & White totals 8,775,696 people, 7,972,996 of them in Texas (BreachNews, citing the Texas filing). iPCRiME's KEV page re-read: six due Jan 2, two due Jan 13. No KEV additions newer than Dec 30's eight found (one search).
+- MMA: ESPN champions page fetched ~9:55 PM ET: all 11 belts match (Van 1 = known lag). No Super RIZIN 6 results found (two searches). UFC odds NOT refreshed.
+- FETCH NOTE: cnbc.com, seattletimes.com and cagesidepress.com gave client errors; mmamania.com refused by robots.txt; FightBook's results page opened as a pre-show copy.
+- LEADS NOT USED (leak-site claims only): US Conec, National Beverage, five Blue Cross Blue Shield plans, "Company #11".
+- NEXT RUN: Super RIZIN 6 results (main event ~7:55 AM ET Dec 31); Iran decision; weekly jobless claims; last trading day of 2026. KEV: three flaws due Dec 31, and the four due Dec 30 become overdue.
+- NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
