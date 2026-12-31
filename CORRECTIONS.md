@@ -30049,3 +30049,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: 24/7 Wall St. and Daily CISO pages were refused because they were not in this run's search results; fourweekmba.com gave a client error.
 - NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, MIDDAY EDITION, archive stamp 2026-12-31-1107; markets OPEN, last session of 2026)
+- MMA, RESOLVES the UFC Dallas (Jan 16) vacancy: Andre Petroski replaces Gilbert Urbina against Robert Valentin (MiddleEasy, 8:08 PM ET, Dec 30; joint Instagram post by both fighters; no UFC announcement seen). SUPERSEDES every earlier "no named replacement" line; the story was already out when the Dec 31 10:08 and 10:49 editions said none was found.
+- MMA: ESPN champions page (www.espn.com) fetched ~11:05 AM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed.
+- MARKETS: 24/7 Wall St. quote board, opened shortly after 11 AM ET (no time shown): S&P 500 -0.91%, Dow -0.94%, Nasdaq-100 -1.18%, Russell 2000 -1.24%, FCX +13.1%. Its levels do not quite match Wednesday's closes (its S&P level works out to -0.90%, its Dow to -0.90%), so the page says "about" and leaves levels out. Yahoo's live page is still the 10:31 AM ET copy.
+- MARKETS: Brent $89.27 (+5.9%), about 90% of S&P 500 stocks lower, S&P on pace for +6.7% for 2026 (AP, 10:27 AM ET). Do not carry the 6.7% past the close.
+- CYBER, CORRECTION: vCenter CVE-2026-149566 also has a 9.0.x fix, 9.0.2.0400; it is the third vCenter flaw exploited in two months (SecurityWeek, Dec 31). NEW: RPG Stealer (Mac), Starlink terminal research. No KEV additions newer than Dec 30's eight found (one search).
+- FETCH NOTE: cnbc.com and local10.com gave client errors; securitynewsfeed.com disallows fetching; stockmarketwatch.com's S&P 500 page shows no usable time.
+- NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
