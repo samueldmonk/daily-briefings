@@ -30029,3 +30029,14 @@ deleting and report how many days were removed.
 - LEADS NOT USED (leak-site claims only): US Conec, National Beverage, five Blue Cross Blue Shield plans, "Company #11".
 - NEXT RUN: Super RIZIN 6 results (main event ~7:55 AM ET Dec 31); Iran decision; weekly jobless claims; last trading day of 2026. KEV: three flaws due Dec 31, and the four due Dec 30 become overdue.
 - NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, MORNING EDITION, archive stamp 2026-12-31-1008; markets OPEN, last session of 2026)
+- MARKETS: opening moves from AP (9:40 AM ET) and the 24/7 Wall St. quote board opened shortly after 10 AM (S&P 500 -0.57%, Dow -0.71%, Nasdaq-100 -0.77%, Russell 2000 -1.06%). That board shows index levels with no time: levels NOT used. Lead: Iran report lifts oil; 10-year 5.139%; copper tariff (15% from Jan 1, 30% from Jan 1, 2028), FCX +13.7%.
+- MARKETS CAUTION: 2-year yield conflicts (Benzinga 4.89%, Quartz 4.814% "up 5 bp", which does not fit Wednesday's 4.845%). SSBCrack's year-to-date figures (S&P +6.9%, Dow +3.3%) differ from AP's (+7.1%, about +4%): NOT used.
+- CYBER, NEW: Zoho breach (vendor notice; date and number affected NOT known), Galeries Lafayette, NIST follow-up on at-risk encryption (Dec 30). Security Affairs (9:52 AM ET, Dec 31) confirms the Dec 30 KEV batch: six due Jan 2, two due Jan 13. Security Affairs still cites BOD 22-01, which is revoked. No KEV additions newer than Dec 30's eight found (one search).
+- CYBER: Acronis Backup CVE-2026-152070 and -152079 are due Jan 1 (Daily CISO, from CISA's feed); now listed on the page.
+- MMA, FINAL: Super RIZIN 6. Shaidulloev def. Akimoto, RNC, R3 2:23 (now 21-0); Sabatello def. Tilenov, UD 29-28 x3; Kuziutina def. Oshima, UD 30-27 x3, vacant super atomweight title; Aoki def. Sakuraba, UD, and retires 50-13 (1 NC); Karamov vs. Mitsui is a no contest. One Aoki scorecard differs by outlet (30-26 or 30-27). YA-MAN is listed as Ren Sugiyama. ESPN champions page fetched Thursday morning: all 11 UFC belts match (Van 1 = known lag). UFC odds NOT refreshed.
+- FETCH NOTE: cnbc.com and mlq.ai would not open; Yahoo's live blog opened as a 7:41 AM ET copy.
+- LEADS NOT USED: CuckLeaks vs. Sotheby's, CommonSpirit Health, National Beverage, Waller County (leak-site claims); Prism Medical Products (1.3 million, seen in search results only).
+- NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 30 run logs of this file were read. Unchanged page items were carried, not re-verified.
