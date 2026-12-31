@@ -30161,3 +30161,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: cisa.gov gave a client error; nbcnews.com disallows fetching; Yahoo's live blog opened as a 1:33 PM ET copy.
 - NEXT RUN: AP closing table; final after-hours list; Federal Register notice and Canada's response on car tariffs; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1757; markets CLOSED for the day and the year)
+- MARKETS CORRECTION: the Russell 2000's official Dec 31 close is 2,621.44 (-23.73, -0.90%; week -79.95, -3.0%; 2026 +5.6%) and the VIX closed at 17.69 (+0.87, +5.17%) (AP closing table and Yahoo Finance board, 5:06 PM ET). SUPERSEDES the 5:08 PM edition's 2,618.83 / -1.00% and 17.90 / +6.4%, taken from Vista Partners' 4:28 PM report. TIP: wait for the AP table before publishing a Russell 2000 or VIX close.
+- MARKETS, SECTOR CLOSES FOUND (sector funds, StockTitan, AI-written, updated 4:32 PM ET): energy +0.11%, the only gainer; industrials -1.49%, technology -1.37%, real estate -1.33%. Trekor Metals +24.18%. The Treasury Department's daily 10-year measure is 5.21%, the highest year-end level since 1999; Kiplinger's 5.20% is a market quote, so both can stand.
+- AFTER HOURS: TheStreet Pro list, 5:20 PM ET: SPOT -7.2% (no reason found), DUOL +6.3%, KOF -10.0%, PAM +7.3%.
+- TARIFF: no Canadian government response found; Reuters says it had not yet replied. TRAP: searches return Carney's August 2025 "disappointed" statement about an EARLIER 35% tariff: do not use it for this one.
+- CYBER, NEW: WhiteArmor's UNVERIFIED claim against Thrustmaster (34GB, $2 million). No KEV additions newer than HaloPSA found (one search).
+- MMA: ESPN champions page fetched ~5:25 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: cbc.ca and swingfolio.com gave client errors, mlq.ai a server error; greenwichtime.com disallows fetching; 1news.co.nz timed out.
+- NEXT RUN: final after-hours list; why Spotify fell; Canada's response on car tariffs; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only the start of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
