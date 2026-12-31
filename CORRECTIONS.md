@@ -30130,3 +30130,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: cnbc.com and thelocal.fr gave client errors.
 - NEXT RUN: official closes and full-year figures after 4 PM; the Canadian car tariff; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1543; markets OPEN, last session of 2026)
+- CYBER CORRECTION: CISA added a NEW KEV entry on Dec 31: HaloPSA CVE-2026-160777 (Halo2Shell), federal due date JAN 3, 2027 (iPCRiME from CISA's catalog, 11:47 AM ET; Patchwire, 16:15 UTC; CISA alert title seen in search results, page gave a client error). Earlier editions this afternoon said nothing newer than Dec 30's eight had been added: WRONG. Any line saying HaloPSA is not on CISA's list is stale. CVE-2026-160778 was not listed as of Dec 28. SEARCH TIP: query "CISA Adds" plus the date path (2026/12/31).
+- MARKETS: Trading Economics stock page, read ~3:37 PM ET (no time shown): S&P 500 -0.96% (-70.15), Dow -0.97% (-484.71), Nasdaq-100 -1.09%, Russell 2000 -0.84% (-22.18), VIX 17.97. Dow and Russell points reconcile exactly with Wednesday's closes, the S&P within about half a point. 24/7 Wall St. board (~3:36 PM): S&P -0.97%, Dow -1.02%, Russell -1.07%, FCX +13.1%. AP (KRCG, 1:18 PM ET prices): S&P -1.4%, about 93% of stocks lower, on pace for +5.6% in 2026; a fourth losing month would be the longest streak since 2011.
+- MARKETS: Trading Economics bond page (~3:37 PM): 10-year 5.21%, 30-year 5.59%, 2-year 5.00%, Brent $90.10, WTI $80.65, gold $3,576. No official closing yield seen.
+- MMA: ESPN champions page fetched ~3:36 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: cisa.gov and cnbc.com gave client errors; tradingeconomics.com pages can be fetched only after a search returns their URLs.
+- NEXT RUN: official closes and full-year figures after 4 PM; the Canadian car tariff; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
