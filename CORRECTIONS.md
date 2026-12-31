@@ -30059,3 +30059,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: cnbc.com and local10.com gave client errors; securitynewsfeed.com disallows fetching; stockmarketwatch.com's S&P 500 page shows no usable time.
 - NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, MIDDAY EDITION, archive stamp 2026-12-31-1136; markets OPEN, last session of 2026)
+- MARKETS: Yahoo's live blog opened with an 11:32 AM ET board: S&P 500 -1.16% (-84.86), Dow -1.06% (-531.20), Nasdaq Composite -1.40% (-346.99), Russell 2000 -1.24%, VIX 18.57 (+10.4%), 10-year 5.18%, bitcoin $49,324. All index changes reconcile with Wednesday's closes. CNBC's headline puts the S&P 500's 2026 gain at less than 6% (search results only); AP's earlier 6.7% is now out of date.
+- MARKETS, NEW: Anthropic (ANT) -5.4% at 10:53 AM ET. Share sales open up on Jan 5 (up to 303M), Jan 19 and Feb 2 (up to 353M each), from the prospectus via Yahoo.
+- CYBER, NEW: CSE closes online services for more than 200 Italian banks from 6 PM Dec 31 to 7 AM Jan 4, Italian time (Pollar News, an AI-written summary; the hours match Cassa di Ravenna's notice). Woolworths: about A$1 billion in lost sales, Dec 8-30; SUPERSEDES the A$180 million figure for Dec 8-13. PrivatBank DDoS on Dec 31. No KEV additions newer than Dec 30's eight found (two searches).
+- MMA: ESPN champions page fetched ~11:35 AM ET: all 11 belts match (Van 1 = known lag). RIZIN Hawaii venue is the Neal S. Blaisdell Center, March 27. Magomedov vs. Mousasi was the replacement main event at HYPE Armenia. UFC odds NOT refreshed.
+- FETCH NOTE: cnbc.com and marketdowntoday.com gave client errors; theguardian.com and ilsole24ore.com were refused because they were not in this run's search results.
+- LEADS NOT USED: TDK, Openly, Sotheby's (leak-site claims); ICICI Bank outage (the bank ruled out a breach).
+- NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read. Unchanged page items were carried, not re-verified.
