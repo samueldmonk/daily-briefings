@@ -30182,3 +30182,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: thehill.com and cnbc.com gave client errors; securitynewsfeed.com disallows fetching; one ca.news.yahoo.com page timed out after 11 minutes.
 - NEXT RUN: final after-hours list; Canada's federal response on car tariffs; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1855; markets CLOSED for the day and the year)
+- MARKETS: AP closing table re-read; closes, week, year and VIX all match. No decision on Iran found (one search). Araghchi quote added (TWZ).
+- TARIFF, NEW: Canadian PM Mark Carney called the 35% car tariff "entirely unjustified" and a CUSMA violation; Ottawa is reviewing it (BBC, 6:26 PM ET; Fox Business, 6:35 PM ET). This SUPERSEDES "no federal Canadian response yet". No Federal Register notice as of Thursday evening.
+- AFTER HOURS: NOT refreshed. TheStreet Pro's list came back as an October copy and StockAnalysis as a November copy; the 5:54 PM ET prices are carried.
+- CYBER, NEW: TUI Airways breach via a booking supplier; UNVERIFIED OBSOFT claim against CommonSpirit Health. HaloPSA KEV due date Jan 3 re-confirmed (Resilix, from CISA's catalog). France: summary now says "offline", not "until Monday"; only the Reuters report gives Monday, and it was not found repeated this run.
+- MMA: ESPN champions page fetched ~6:50 PM ET: all 11 belts match (Van 1 = known lag). F4W names Shaidulloev RIZIN and PFL featherweight champion. UFC odds NOT refreshed.
+- SANDBOX NOTE: /tmp was full (old db_* clones owned by other sessions) and full clones stalled. What worked: clone in the home directory with --depth 1 --filter=blob:none --sparse, gc.auto 0, then stage named files with "git add --sparse". Build archive.html from "git ls-tree --name-only HEAD archive/".
+- NEXT RUN: final after-hours list; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
