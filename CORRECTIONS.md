@@ -30069,3 +30069,13 @@ deleting and report how many days were removed.
 - LEADS NOT USED: TDK, Openly, Sotheby's (leak-site claims); ICICI Bank outage (the bank ruled out a breach).
 - NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, MIDDAY EDITION, archive stamp 2026-12-31-1221; markets OPEN, last session of 2026)
+- MARKETS: 24/7 Wall St. quote board, opened at about 12:05 PM ET (no time shown): S&P 500 -1.25%, Dow -1.20%, Nasdaq-100 -1.61%, Russell 2000 -1.44%, FCX +12.1%, energy fund XLE -0.1%. Its levels still do not quite match Wednesday's closes, so the page says "about" and leaves levels out. Yahoo's live page is still the 11:32 AM ET copy.
+- MARKETS, NEW: gold down 18.6% for 2026 through Wednesday, worst year since 2013; 10-year on course for its highest year-end since 1999; energy +39.9% and communication services -5.2% for 2026 through Wednesday (all TheStreet Pro). Jobless claims forecast differs by source: 190,000 (Yahoo, Invezz) or 185,000 (TheStreet Pro); actual 188,000.
+- CYBER, NEW: 37signals (Basecamp, HEY), about 76,000 ACCOUNTS, not people; earlier access cannot be ruled out. Indonesia's Dukcapil ransomware: services restored Dec 30, no sign of a data leak so far; the "Sorry" strain name comes from one outlet in search results only: NOT used. No KEV additions newer than Dec 30's eight found (one search).
+- CYBER: CSE's bank shutdown was DUE to start at noon ET; no report confirming that it started was seen. CSE's earlier shutdown ran Dec 25-28 (Il Fatto Quotidiano).
+- MMA: ESPN champions page fetched ~12:05 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: cnbc.com and marketdowntoday.com gave client errors; TheStreet Pro's gainers list opened empty; the MMA News Dec 31 page was refused because it was not in this run's search results. Pages cannot be re-fetched within an hour in the same session.
+- NEXT RUN: later index moves; 2 PM ET bond close; official closes and full-year figures after 4 PM; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 30-31 run logs of this file were read, plus keyword checks. Unchanged page items were carried, not re-verified.
