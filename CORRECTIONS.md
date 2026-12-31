@@ -30120,3 +30120,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: cisa.gov gave a client error; franceinfo.fr disallows fetching (headline read in search results).
 - NEXT RUN: later index moves; official closes and full-year figures after 4 PM; the Canadian car tariff; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1526; markets OPEN, last session of 2026)
+- MARKETS: Trading Economics stock page, read shortly after 3 PM ET (no time shown): S&P 500 -1.07% (-78.34), Dow -1.04% (-518.49), Nasdaq-100 -1.29%, Russell 2000 -1.16%, VIX 18.17. S&P, Dow and Russell point changes reconcile exactly with Wednesday's closes, and the 24/7 Wall St. board agreed (S&P -1.06%, Dow -1.08%), so it replaces Yahoo's 1:33 PM ET board as the lead. No later Nasdaq COMPOSITE reading found.
+- MARKETS: Trading Economics bond page: 10-year 5.21%, 30-year 5.59%, 2-year 5.00%, Brent $90.15 (+6.91%), WTI $80.63 (+5.59%), gold $3,577. FCX +12.5% (24/7 board). Yahoo, StockTitan and Benzinga copies had not updated. No official closing yield seen.
+- CYBER, NEW: Vail Resorts: Have I Been Pwned confirmed the leaked files are Vail's; 8.9 million unique EMAIL ADDRESSES, not a confirmed count of people (BleepingComputer, Dec 31). SUPERSEDES the line that nobody had confirmed the data theft. Zoho will notify affected customers directly. No KEV additions newer than Dec 30's eight found (one search).
+- MMA: ESPN champions page fetched shortly after 3 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found (one search). UFC odds NOT refreshed.
+- LEAD NOT USED: ManageEngine says its customers are not affected by the Zoho breach (seen only as a reader comment; page could not be fetched).
+- FETCH NOTE: cnbc.com and thelocal.fr gave client errors.
+- NEXT RUN: official closes and full-year figures after 4 PM; the Canadian car tariff; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
