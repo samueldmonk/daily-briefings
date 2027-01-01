@@ -30240,3 +30240,14 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is full and a full clone timed out; git clone --depth 5 into the home directory took 3 seconds.
 - NEXT RUN: cause of the Iran explosions. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due (change "today"/"tomorrow" wording); six due Jan 2; HaloPSA Jan 3. Markets closed Jan 1.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, MIDDAY EDITION, archive stamp 2027-01-01-1254; markets CLOSED for New Year's Day; first run of the day)
+- MARKETS: no trading. Dec 31 closes re-confirmed on Yahoo Finance's Jan 1 board (S&P 500 7,265.61; Dow 49,520.78; Nasdaq 24,493.17; Russell 2000 2,621.44; 10-year 5.20%; VIX 17.69). Week ahead: JOLTS and ISM manufacturing Jan 5, ADP Jan 6, factory orders and ISM services Jan 7, December jobs report Jan 8.
+- IRAN: cause of the explosions still NOT known as of 9:52 AM ET; U.S. and Iranian officials deny strikes. Tehran hosts five foreign ministers on Sunday, Jan 3. Iran's claim of four more tankers hitting mines is NOT independently confirmed.
+- TARIFF: no start date or Federal Register notice yet for the 35% Canadian car tariff (Toronto Sun, 11:20 AM ET, Jan 1).
+- CYBER: SonicWall SMA 1000, Movable Type and Rocket (due Dec 31) are now OVERDUE. Due Jan 1: Nu HTML Checker, GLPI, GenericObject, CAREL boss, Acronis Backup x2. No KEV additions newer than HaloPSA (NamiQ, from CISA's catalog, Jan 1). NEW: PTSB (Ireland; the bank says no customer data compromised), A2A (Italy; read through Time News only), Linksys RE6700 CVE-2026-162960 (VulDB score 10.0, CVSS 4.0; no fix named). "Fifth state" cyber emergency = Maryland, Missouri, Kansas, Wyoming, Virginia, all in DECEMBER: do not write "this month".
+- MMA: MVP MMA cuts now lead the page. "350 released" is Sergio Pettis's figure, NOT confirmed by MVP. Larry Landless died at 62. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). UFC.com still lists Urbina vs. Valentin; Petroski's replacement is from the fighters' own post (MiddleEasy). UFC.com has Rodriguez -130 / Garcia +110, the reverse of MMAOddsBreaker; other odds NOT refreshed.
+- FETCH NOTE: thehill.com, albawaba.com and bloodyelbow.com gave client errors; sportsnewsreport.com disallows fetching; dailyciso.com/kev could not be opened.
+- ARCHIVE NOTE: gen_archive_keepshell.py no longer matches the live archive.html shell (it uses h3.day). Replace everything between the first '<h3 class="day">' and '<footer'.
+- NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
