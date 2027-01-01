@@ -30318,3 +30318,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: mmanews.com daily roundup and irishstar.com gave client errors.
 - NEXT RUN: check whether the Iran meeting produced a decision. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened (FrenchBreaches): Sellsy, VINCI Autoroutes via Basware, Teads, Stryker, Prada and Poste Italiane claims.
 - NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1700; markets CLOSED for New Year's Day)
+- CYBER, NEW: Rocket.Chat CVE-2026-162163 exploited (CyberSIXT, citing the vendor advisory, which could NOT be opened; CVE record CVSS 4.0 9.3 / CVSS 3.1 9.1, and CyberSIXT gives 9.8 for Rocket.Chat; NOT in KEV as far as found, so no deadline). Kuehne+Nagel (access confirmed, exposure NOT confirmed; the 104.6 GB seller claim is unverified), Sellsy (number affected NOT given), Dutch golf federation NGF (445,009 is the April 2026 membership count, NOT a breach figure). No KEV additions newer than HaloPSA found (two searches).
+- IRAN: no outcome of Trump's Jan 1 meeting found (three searches). Al Faya: three crew missing; NOT established that it is the tanker in the first Sohar report.
+- MARKETS: no trading; Dec 31 index closes seen again in search results, other figures not re-checked. Brent reopens Sunday Jan 3, 6 PM ET.
+- MMA, NEW: Donn Davis post. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 4:24 PM edition were removed.
+- FETCH NOTE: mmanews.com and CNBC week-ahead pages gave client errors; mmamania.com is blocked by robots.txt.
+- SANDBOX NOTE: /tmp was full of old db_* clones owned by another user, so the STEP 0 clone failed there. Cloning with --depth 5 into the home directory worked.
+- NEXT RUN: check whether the Iran meeting produced a decision and whether CISA adds Rocket.Chat. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened (CyberSIXT): Belgian insurer, GoldSilberShop, Blue Light Card, Saraswat Bank, Animax; also VINCI Autoroutes via Basware.
+- NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
