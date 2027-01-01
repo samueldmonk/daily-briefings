@@ -30202,3 +30202,14 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is still full; a normal full clone into the home directory worked.
 - NEXT RUN: any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-1906; markets CLOSED for the day and the year)
+- MARKETS, NEW: 58 S&P 500 stocks rose and 439 fell; sixth straight final-day loss, longest in data back to 1929; 2-year yield's highest close since April 30, 2024 (TheStreet Pro, 4:37 PM ET). Its sector figures (energy +0.3%) differ from StockTitan's fund figures (+0.11%): both are shown with credit. No decision on Iran found (two searches).
+- AFTER HOURS: TheStreet Pro's list still showed the 6:55 PM ET ranking; unchanged.
+- CYBER, NEW: Virginia DSS says SNAP EBT card data and some residents' personal information were accessed; January TANF one day late; CommonHelp restored (WSET, 1:46 PM ET). This SUPERSEDES "the effect on residents is still being assessed". Also Luxembourg's data.public.lu and Spuerkeess, and Xchanging Italy (one secondary source, Bytes Europe; a search found no second report); Orlando Health's Dec 30 update (Hackread). No KEV additions newer than HaloPSA found (one search).
+- FRANCE TRAP: the minister first said no data was taken (still repeated by HOL); the ministry later said personal data appeared compromised. Keep the later statement.
+- MMA: ESPN champions page fetched ~7:05 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: wric.com gave a client error; dysruptionhub.com could not be opened (not returned by a search).
+- SANDBOX NOTE: /tmp is still full; cloning into the home directory with --depth 20 worked.
+- NEXT RUN: any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
