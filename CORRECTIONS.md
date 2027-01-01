@@ -30251,3 +30251,12 @@ deleting and report how many days were removed.
 - ARCHIVE NOTE: gen_archive_keepshell.py no longer matches the live archive.html shell (it uses h3.day). Replace everything between the first '<h3 class="day">' and '<footer'.
 - NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, MIDDAY EDITION, archive stamp 2027-01-01-1312; markets CLOSED for New Year's Day)
+- MARKETS: no trading; Dec 31 closes match Upstox (Jan 1). NEW: Araghchi "ready for war" (said Thursday, BEFORE the explosions); Iran's claim of seven burning tankers was NOT verified by Reuters. Next market holiday: Mon Jan 18. No cause for the Iran explosions found (three searches).
+- CYBER, NEW: TriHealth (Cincinnati; files copied, patient data NOT confirmed, attacker NOT confirmed), OTP banka and PBZ (Croatia; no totals given), Greater Oregon Behavioral Health via vendor Binti (Aug 10 intrusion; copying NOT confirmed). No KEV additions newer than HaloPSA found (two searches).
+- MMA, NEW: Bidarian's defence of the MVP MMA cuts. "60-80% of the roster" is Ariel Helwani's figure, NOT confirmed by MVP. A Jones vs. Ngannou fight is only a target for Dec 24, 2027: NOT booked. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" and "Updated" tags from the 12:54 PM edition were removed; only items absent from that edition carry "New".
+- FETCH NOTE: cbc.ca gave a client error; mmamania.com and zambianobserver.com disallow fetching.
+- NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: DCB Bank, Endowus, AccountantsWorld, GNP Seguros, Zapier (Gizmo Times).
+- NOTE: only part of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
