@@ -30260,3 +30260,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: cbc.ca gave a client error; mmamania.com and zambianobserver.com disallow fetching.
 - NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: DCB Bank, Endowus, AccountantsWorld, GNP Seguros, Zapier (Gizmo Times).
 - NOTE: only part of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, MIDDAY EDITION, archive stamp 2027-01-01-1335; markets CLOSED for New Year's Day)
+- MARKETS: no trading; all figures carried from Dec 31. NEW on Iran: officials there deny an attack; the controlled-explosions warning in western Bandar Abbas is "reportedly" only (The Lahore Times). Cause still NOT known. CAUTION: Euronews dates Trump's "nothing imminent" remark to Wednesday; other sources say Thursday evening, which the page keeps.
+- CYBER, NEW: Zapier (queries ran Mar 30 to Jul 27, 2026; number affected NOT given), Plaud (copying NOT confirmed), AccountantsWorld (personal data types NOT confirmed), GNP Seguros (copying NOT confirmed), Bittensor (229,000 TAO, about $36 million). No KEV additions newer than HaloPSA found (one search).
+- MMA, NEW: KSI on the MVP MMA cuts. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 1:12 PM edition were removed.
+- ARCHIVE NOTE: gen_archive_dayh3_v2.py works with the live archive.html shell.
+- NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: Ixina France, EveHR, Kaseya's warning on Simplesat/Rewst/MSPbots, Volkanovski's reported split from coach Joe Lopez (forum thread title only).
+- NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
