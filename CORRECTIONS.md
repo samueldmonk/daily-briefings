@@ -30278,3 +30278,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: mmanews.com daily roundup gave a client error; schaeffersresearch.com could not be fetched.
 - NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: Ixina France, EveHR, Kaseya's warning on Simplesat/Rewst/MSPbots, CommSec, PowerSchool settlement.
 - NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, MIDDAY EDITION, archive stamp 2027-01-01-1435; markets CLOSED for New Year's Day)
+- MARKETS: no trading. NEW: S&P 500 must close above 7,378.44 on Jan 5 to finish the Santa Claus window with a gain; about 80% odds of a January Fed increase; LSEG payrolls poll 67,000 (all FinFlash). CAUTION: FinFlash gives the 10-year's Thursday move as 12 basis points; the page keeps Kiplinger's 14.4.
+- IRAN: cause of the explosions still NOT confirmed. Hamer Intelligence Services, relying on social media posts, says Hormozgan officials blamed Friday-morning sounds on Revolutionary Guard anti-ship missile launches. Keep it marked unconfirmed.
+- CYBER, NEW: MSPbots, Rewst Classic and Simplesat incidents (ForeThreat, citing vendor notices; number affected NOT given, entry method NOT known). OMPLocker added to the threat actor section. No confirmed KEV additions newer than HaloPSA found (one search).
+- MMA, NEW: Volkanovski's split from Joe Lopez and Freestyle MMA (Australian MMA, unnamed sources; also MMA Junkie). No statement from either man seen. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 2:05 PM edition were removed.
+- FETCH NOTE: mmanews.com daily roundup gave a client error; the Al Jazeera live blog could not be opened (not returned by a search).
+- NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: Ixina France, EveHR, CommSec, PowerSchool settlement.
+- NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
