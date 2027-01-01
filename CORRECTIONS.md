@@ -30288,3 +30288,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: mmanews.com daily roundup gave a client error; the Al Jazeera live blog could not be opened (not returned by a search).
 - NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: Ixina France, EveHR, CommSec, PowerSchool settlement.
 - NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1505; markets CLOSED for New Year's Day)
+- MARKETS: no trading; Dec 31 closes re-checked on Yahoo Finance (copy saved 8:39 AM ET, Jan 1). Yahoo gives the Nasdaq's 2026 gain as 5.3%; the page keeps Kiplinger's 5.4%. NEW: Iran claims 13 tankers hit over two nights (NOT confirmed). Cause of the Iran explosions still NOT known (two searches).
+- CYBER, NEW: mycar, Peter Alexander and Smiggle (numbers affected NOT given); Chemist Warehouse took its site down but has NOT reported a breach; CommSec via AU10TIX (number NOT given); PowerSchool's $1.2 million New York settlement (the state of the federal class action is disputed between sources: do not write that it settled); Matilda International Hospital (about 1,170 is the regulator's early estimate). HaloPSA due date Jan 3 re-confirmed (The Hacker News). No KEV additions newer than HaloPSA found (one search).
+- MMA, NEW: Fabian Edwards confirmed his MVP MMA release to MMA Island (Bloody Elbow, read in search results only); Luke Trainer's release rests on the same single reporter. Holloway wants Lopes in March or April: NOT booked. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 2:35 PM edition were removed.
+- FETCH NOTE: cnbc.com, securityboulevard.com and bloodyelbow.com gave client errors; the NamiQ page could not be opened (not returned by a search).
+- NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: Ixina France, EveHR, Equifax Australia / Pepper Money, Grazia website iPhone exploit.
+- NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
