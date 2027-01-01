@@ -30297,3 +30297,14 @@ deleting and report how many days were removed.
 - FETCH NOTE: cnbc.com, securityboulevard.com and bloodyelbow.com gave client errors; the NamiQ page could not be opened (not returned by a search).
 - NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: Ixina France, EveHR, Equifax Australia / Pepper Money, Grazia website iPhone exploit.
 - NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1544; markets CLOSED for New Year's Day)
+- CORRECTION, MMA: Usman Nurmagomedov is NOT among the PFL fighters waiting on MVP. He fought out his PFL contract in July 2026 and was already a free agent (MMA News, Dec 31). Editions earlier on Jan 1 listed him as undecided; now fixed on the page.
+- MMA, NEW: Bidarian calls the "350 released" figure "wildly inaccurate" and says the PFL had "less than 200 fighters on committed contracts" (ESPN, LowKickMMA). No list published; neither number can be checked. Do NOT write that 350 were cut. Dan Hardy's reaction added. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- IRAN: Trump was EXPECTED to meet his national security team on Jan 1 (Axios, 12:41 PM ET). That it took place, and any decision, are NOT confirmed. UK staff temporarily withdrawn; embassy works remotely. Cause of Thursday night's explosions still NOT known. Gadi Eisenkot is Israel's prime minister (Axios).
+- MARKETS: no trading; figures carried from Dec 31 and not re-checked this run.
+- CYBER, NEW: Equifax Australia (number of files NOT given; Pepper Money was NOT hacked), Ixina France (viewing or copying NOT established), Camden Council now over 150 people. HaloPSA due date Jan 3 re-confirmed (The Hacker News). No KEV additions newer than HaloPSA found (one search).
+- TAGS: "New" tags from the 3:05 PM edition were removed.
+- FETCH NOTE: Yahoo Finance pages could not be opened (not returned by a search this run).
+- NEXT RUN: check whether the Iran meeting produced a decision. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: EveHR, Endowus, CSE Italy bank outage until Jan 4, Supré.
+- NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
