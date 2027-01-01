@@ -30329,3 +30329,15 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp was full of old db_* clones owned by another user, so the STEP 0 clone failed there. Cloning with --depth 5 into the home directory worked.
 - NEXT RUN: check whether the Iran meeting produced a decision and whether CISA adds Rocket.Chat. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened (CyberSIXT): Belgian insurer, GoldSilberShop, Blue Light Card, Saraswat Bank, Animax; also VINCI Autoroutes via Basware.
 - NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1719; markets CLOSED for New Year's Day)
+- CYBER: Rocket.Chat CVE-2026-162163: OpenCVE and Armis still show no known exploitation. CISA's SSVC note dates from Dec 30; Rocket.Chat's own warning of attacks was added Jan 1, 11:48 AM ET (CyberSIXT). Not a contradiction; explained on the page. The vendor advisory itself was still NOT read by us.
+- CYBER, NEW: vitescan botnet (Lupovis figures, NOT confirmed by anyone else), Belgian insurer and AI agent (4,586,948 ENTRIES, not people; insurer NOT named), Binance Wallet / Relay Protocol (amount lost NOT given). No KEV additions newer than HaloPSA found (two searches); due date Jan 3 repeated.
+- IRAN: no outcome of Trump's Jan 1 meeting found (two searches).
+- MARKETS: no trading; S&P 500 close seen again in search results, other figures not re-checked. Reuters week-ahead items added (CPI Jan 13).
+- MMA, NEW: Marcin Różalski dead at 48: CAUSE NOT GIVEN by prosecutors; do not state or imply one. Hokit/Ulberg callout: NOT booked. McGregor was interviewed by Irish police as a WITNESS (his solicitor's word); NO charges against him. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 5:00 PM edition were removed.
+- FETCH NOTE: the CNBC week-ahead page gave a client error.
+- SANDBOX NOTE: /tmp is still full of old db_* clones owned by another user; clone into the home directory instead.
+- NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Check the Iran meeting and whether CISA adds Rocket.Chat. Leads not opened (CyberSIXT): GoldSilberShop, Animax.
+- NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
