@@ -30222,3 +30222,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: cisa.gov gave a client error; web_fetch opens a page only if its exact URL came from a search or the task.
 - NEXT RUN: final after-hours list; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-2041; markets CLOSED for the day and the year)
+- AFTER HOURS, FINAL: TheStreet Pro's list is now marked "Final for Dec 31, 2026" and replaces the 7:37 PM list: AMRX +7.3%, EMBJ +4.5%, FDX +2.0%, CHRW -4.2%, NNI -3.5%, BKD -3.0%, ROIV -1.8%, PAM +2.0% (not +7.3%). CAUTION: BAP, CRBG, KOF, WTTR, UI, COLM and SAM are in neither final top 50: do not repeat their 7:37 PM moves.
+- MARKETS, NEW: third straight losing December for the S&P 500, a first in data back to 1928 (TheStreet Pro, 4:37 PM ET). Trump declined to comment to NBC on the outcome of Wednesday's Iran meeting (Seoul Economic Daily, AI-translated). Closes match the AP table (search results). No decision on Iran found (two searches).
+- CYBER, NEW: MHC Medical Network (Singapore; number affected NOT given), Cordlife (break-in confirmed; the seller's 513 records and its claims on three other victims are NOT confirmed), AG Mednet's Judi platform (Nov 5; number of accounts NOT given). KEV count through Dec 30: 72 in December, 398 in 2026 (Daily CISO, version 2026.12.30); HaloPSA is not in those totals. No KEV additions newer than HaloPSA found (one search).
+- MMA: ESPN champions page fetched ~8:27 PM ET: all 11 belts match (Van 1 = known lag). Nothing new found. UFC odds NOT refreshed.
+- FETCH NOTE: cisa.gov gave a client error; wtop.com disallows fetching.
+- NEXT RUN: any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due (change "today"/"tomorrow" wording); six due Jan 2; HaloPSA Jan 3. Markets closed Jan 1.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
