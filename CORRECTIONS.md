@@ -30213,3 +30213,12 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is still full; cloning into the home directory with --depth 20 worked.
 - NEXT RUN: any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-2023; markets CLOSED for the day and the year)
+- AFTER HOURS: TheStreet Pro list, 7:37 PM ET, replaces the 6:55 PM list: BAP +10.9%, PAM +7.3%, CRBG +4.0%, KOF -10.0%, WTTR -6.7%, UI -5.4%, COLM -5.0%, SAM -4.1%. CAUTION: Equitable and Toyota (-3.4% each at 6:55 PM) are no longer in the top 50 losers: do not repeat those moves. This is not the final 8 PM list.
+- MARKETS, NEW: China car ban (Connected Vehicle Security Act, H.R. 8730) takes effect Jan 1, 2027. Forbes and TipRanks say it was signed WEDNESDAY Dec 30; AP said early Thursday: the page now gives no signing day. 2026 movers from the New York Post. Closes match. No decision on Iran found (one search).
+- CYBER, NEW: QEMU CVE-2026-137688, 8.2 (Red Hat, preliminary); not exploited, not in KEV as of Dec 28. No KEV additions newer than HaloPSA found (one search).
+- MMA, NEW: MVP MMA roster cuts. Bilostenniy's release is reported by MMA Fighting and MMA Mania (read through a summary site); McKee, Rosta and "into the hundreds" are Ariel Helwani's reporting, NOT confirmed by MVP. Do not call Bilostenniy the current MVP/PFL champion without checking. ESPN champions page fetched ~7:45 PM ET: all 11 belts match (Van 1 = known lag). UFC odds NOT refreshed.
+- FETCH NOTE: cisa.gov gave a client error; web_fetch opens a page only if its exact URL came from a search or the task.
+- NEXT RUN: final after-hours list; any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due; six due Jan 2; HaloPSA Jan 3.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
