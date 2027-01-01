@@ -30269,3 +30269,12 @@ deleting and report how many days were removed.
 - ARCHIVE NOTE: gen_archive_dayh3_v2.py works with the live archive.html shell.
 - NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: Ixina France, EveHR, Kaseya's warning on Simplesat/Rewst/MSPbots, Volkanovski's reported split from coach Joe Lopez (forum thread title only).
 - NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, MIDDAY EDITION, archive stamp 2027-01-01-1405; markets CLOSED for New Year's Day)
+- MARKETS: no trading. NEW: forecasts for next week (FX Leaders: payrolls +70,000, unemployment 4.1%, ISM factory 55.1, job openings 7.75 million; Fed decision Jan 27). One other outlet has payrolls at 67,000. Hormuz traffic about 75% below normal (Gulf News, citing UKMTO). Cause of the Iran explosions still NOT known.
+- CYBER, NEW: Foxit Admin Console breach (BreachNews, citing Foxit). Huntress's first sweep was 75 of 100 tenants; its later count is more than 230 of more than 350 (Reformed IT). Foxit has NOT said how many customers are affected, and use of the tokens to read data is NOT confirmed. No CVE. HaloPSA due date Jan 3 re-confirmed (The Hacker News). No KEV additions newer than HaloPSA (NamiQ).
+- MMA, NEW: Robbie Ring and Jackson Glass among the MVP MMA cuts (Heavy, citing Mike Heck). ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 1:35 PM edition were removed.
+- FETCH NOTE: mmanews.com daily roundup gave a client error; schaeffersresearch.com could not be fetched.
+- NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: Ixina France, EveHR, Kaseya's warning on Simplesat/Rewst/MSPbots, CommSec, PowerSchool settlement.
+- NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
