@@ -30341,3 +30341,14 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is still full of old db_* clones owned by another user; clone into the home directory instead.
 - NEXT RUN: KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Check the Iran meeting and whether CISA adds Rocket.Chat. Leads not opened (CyberSIXT): GoldSilberShop, Animax.
 - NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1742; markets CLOSED for New Year's Day)
+- IRAN, NEW: three explosions in MASHHAD at about 5 PM ET (1:30 AM Saturday local; Fars via Reuters/Arab News, Iran International, Clash Report). CAUSE UNKNOWN; do NOT call it a U.S. or Israeli strike. The assassination claim (Sabereen News) is unverified. No U.S. or Israeli statement found. Thursday's U.S. denials concern the SOUTHERN blasts only.
+- IRAN, NEW: the New York Post (unnamed sources) says Trump is EXPECTED to approve strikes; NOT announced. We read it only through Clash Report and Ynet.
+- CYBER, NEW: Animax (supplier NOT named, number affected NOT given; no established link to Mobexpert). No KEV additions newer than HaloPSA found (two searches).
+- MARKETS: no trading; figures carried from Dec 31.
+- MMA: nothing newer found (five searches). ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 5:19 PM edition were removed.
+- SANDBOX NOTE: /tmp is still full of old db_* clones; clone with --depth 5 into the home directory.
+- NEXT RUN: check first whether anyone has explained the Mashhad blasts or announced strikes. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened (CyberSIXT): GoldSilberShop, Blue Light Card, Saraswat Bank.
+- NOTE: only parts of the top blocks and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
