@@ -30231,3 +30231,12 @@ deleting and report how many days were removed.
 - FETCH NOTE: cisa.gov gave a client error; wtop.com disallows fetching.
 - NEXT RUN: any Iran decision. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due (change "today"/"tomorrow" wording); six due Jan 2; HaloPSA Jan 3. Markets closed Jan 1.
 - NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2026-12-31 (Thursday, AFTERNOON EDITION, archive stamp 2026-12-31-2114; markets CLOSED for the day and the year)
+- IRAN, NEW (SUPERSEDES "no decision" as the latest word): explosions reported in Bandar Abbas and on Qeshm Island from about 6:13 PM ET (Iran International, citing state media); cause NOT known. CENTCOM officials deny any U.S. strike (Jerusalem Post). Trump, Thursday evening: "Nothing imminent, but Iran is misbehaving" (Jerusalem Post, 9:06 PM ET). Do NOT write that the U.S. struck Iran, and do not repeat the unverified refinery or IRGC-site claims. Closes and yearly gains match Reuters/AP figures (via NewsCord).
+- CYBER: no KEV additions newer than HaloPSA found (two searches); HaloPSA due date and versions re-confirmed (Patchwire). Lead NOT used: ESMT (Taiwan chip designer, Dec 26 filing), not opened.
+- MMA: ESPN champions page fetched ~9:15 PM ET: all 11 belts match (Van 1 = known lag). A.J. McKee item added. UFC odds NOT refreshed.
+- FETCH NOTE: cisa.gov, cnbc.com and israelnationalnews.com gave client errors; nbcnews.com disallows fetching.
+- SANDBOX NOTE: /tmp is full and a full clone timed out; git clone --depth 5 into the home directory took 3 seconds.
+- NEXT RUN: cause of the Iran explosions. KEV: three flaws due Dec 31 become overdue on Jan 1, when six more fall due (change "today"/"tomorrow" wording); six due Jan 2; HaloPSA Jan 3. Markets closed Jan 1.
+- NOTE: only part of the top block and the last Dec 31 run logs of this file were read. Unchanged page items were carried, not re-verified.
