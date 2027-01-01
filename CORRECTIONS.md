@@ -30308,3 +30308,13 @@ deleting and report how many days were removed.
 - FETCH NOTE: Yahoo Finance pages could not be opened (not returned by a search this run).
 - NEXT RUN: check whether the Iran meeting produced a decision. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened: EveHR, Endowus, CSE Italy bank outage until Jan 4, Supré.
 - NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1624; markets CLOSED for New Year's Day)
+- CYBER, NEW: Michelin (own statement, 9:15 AM ET; data theft, ransomware and plant impact NOT confirmed), Accor (FrenchBreaches only, from Accor's customer notice; number affected and copying NOT given), Skello (FrenchBreaches only; copying NOT confirmed). No KEV additions newer than HaloPSA found (one search); due date Jan 3 repeated.
+- IRAN: still no confirmation that Trump's Jan 1 security meeting took place, and no decision reported (three searches). CENTCOM: more than 20 warships, 323 ships redirected and 17 disabled in 2026 (Jerusalem Post). JMIC: 22 vessels struck in December (Rudaw); HNGN says 13 in the week of Dec 14-20.
+- MARKETS: no trading; figures carried from Dec 31 and not re-checked this run.
+- MMA, NEW: Helwani ties the MVP MMA cuts to having no TV deal: his explanation, NOT confirmed by MVP. ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 3:44 PM edition and older leftover "Updated" tags were removed.
+- FETCH NOTE: mmanews.com daily roundup and irishstar.com gave client errors.
+- NEXT RUN: check whether the Iran meeting produced a decision. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened (FrenchBreaches): Sellsy, VINCI Autoroutes via Basware, Teads, Stryker, Prada and Poste Italiane claims.
+- NOTE: only the start of the top block and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
