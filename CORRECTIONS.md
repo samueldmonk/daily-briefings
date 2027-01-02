@@ -30397,3 +30397,14 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is full of old db_* clones owned by another user; clone with --depth 5 into the home directory.
 - NEXT RUN: lead with Khamenei's condition, casualties, Hormuz, U.S. bases and bitcoin. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
 - NOTE: only parts of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-2043; markets CLOSED for New Year's Day; outside the 8 AM–6 PM window)
+- IRAN, NEW: UAE defense ministry says air defenses answered a missile threat; no impact or casualties reported in Dubai. The origin of the missiles is NOT stated in the UAE alert. Jordan reports missiles in its airspace. CENTCOM: "major combat operations" (Dawn). NYT (three sources, read through Gulf News): the Mashhad bunker housing Khamenei was hit; his and Vahidi's fate still NOT known. Iran's Medical Council chief, through Press TV: a two-year-old killed and eight children injured in Tehran; NOT independently confirmed.
+- IRAN, NOT PUBLISHED: an attack on the U.S. embassy in Baghdad (social media claims only; explosions heard, cause unknown); strikes on Bahrain (one outlet, no detail); MOAB use (no source found in search).
+- MARKETS, NEW: bitcoin $46,634.85, down 5.47% in 24 hours (ETHNews, 7:55 PM ET). No oil price since the strikes. Dec 31 closes carried, NOT re-checked.
+- CYBER, NEW: NetBlocks 8% connectivity in Iran; Relay loss about $10.9 million is ZachXBT's ESTIMATE, not confirmed by Relay. No KEV additions newer than HaloPSA found (one search); due date Jan 3 re-confirmed (The Hacker News, copy saved 6:24 AM ET).
+- MMA: nothing newer found (two searches). ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 8:09 PM edition were removed.
+- FETCH NOTE: the Iran International live blog was not returned by a search, so it could not be opened; Daily News Egypt gave a client error; the Dawn live blog (Pakistan time = ET + 10 hours) was the freshest readable source.
+- NEXT RUN: lead with Khamenei's condition, Gulf energy sites, casualties, Hormuz and bitcoin. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
+- NOTE: only parts of this file were read. Unchanged page items were carried, not re-verified.
