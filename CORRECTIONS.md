@@ -30385,3 +30385,15 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is full of old db_* clones owned by another user; clone into the home directory.
 - NEXT RUN: lead with Khamenei's condition, damage, Hormuz and bitcoin. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
 - NOTE: only parts of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-2009; markets CLOSED for New Year's Day; outside the 8 AM–6 PM window)
+- IRAN, NEW: Eisenkot says it "may be a prolonged effort" (AFP/Arab News); a senior U.S. official says strikes should last days (Axios via Iran International). Fars reports 2 killed and about 20 injured in Mashhad (IntelliNews and CNN, read ONLY in search results); no nationwide toll. Khamenei's and IRGC chief Vahidi's fate NOT known; the Security Council statement does not mention Khamenei's condition. Hits on U.S. bases or energy sites NOT confirmed.
+- IRAN, LEAD NOT PUBLISHED: first use of the MOAB bomb in this conflict (CNN via Iran International, 7:58 PM ET).
+- MARKETS, NEW: bitcoin $46,881 (Global Eye 24, 7:27 PM ET). No oil price since the strikes. Dec 31 closes carried, NOT re-checked.
+- CYBER, NEW: near-total internet blackout in Iran (NetBlocks via AFP; CAUSE NOT GIVEN); Anthropic/Sift chat titles and the ChatGPT Mac app upload bug (The Hacker News). No KEV additions newer than HaloPSA found (two searches); CISA alert page gave a client error.
+- MMA: nothing newer found (two searches). ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 7:33 PM edition were removed.
+- FETCH NOTE: Daily News Egypt gave a client error; the saved copies of the ABC Australia, CBS and NBC live pages were older than our 7:33 PM edition.
+- SANDBOX NOTE: /tmp is full of old db_* clones owned by another user; clone with --depth 5 into the home directory.
+- NEXT RUN: lead with Khamenei's condition, casualties, Hormuz, U.S. bases and bitcoin. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
+- NOTE: only parts of this file were read. Unchanged page items were carried, not re-verified.
