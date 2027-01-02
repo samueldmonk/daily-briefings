@@ -30352,3 +30352,15 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is still full of old db_* clones; clone with --depth 5 into the home directory.
 - NEXT RUN: check first whether anyone has explained the Mashhad blasts or announced strikes. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording. Leads not opened (CyberSIXT): GoldSilberShop, Blue Light Card, Saraswat Bank.
 - NOTE: only parts of the top blocks and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1909; markets CLOSED for New Year's Day)
+- IRAN, MAJOR UPDATE, SUPERSEDES the 5:42 PM entry ("cause unknown; do NOT call it a U.S. or Israeli strike"): the U.S. and Israel launched new strikes on Iran on Friday evening ET. Trump confirmed the U.S. attack (Yahoo Finance, 6:40 PM ET) and Israel's military confirmed a joint operation (Dallas Express, Middle East Eye). Iran fired missiles at Israel; launches at U.S. bases are Nour News's claim, hits NOT known.
+- IRAN: Axios (three unnamed sources, read through other outlets) says Israel targeted Mojtaba Khamenei in Mashhad. NOT officially confirmed; his condition is NOT known. Do NOT write that he was killed or survived without a source. Thursday night's blasts in the south are a SEPARATE event, still unexplained.
+- MARKETS: no trading. Dec 31 closes for the S&P 500, Dow, Nasdaq and Russell 2000 re-checked on Yahoo Finance. Brent reopens Sunday Jan 3, 6 PM ET. No reliable price reaction found.
+- CYBER: Rocket.Chat's own advisory READ (GHSA-c4hh-x6mf-88r9): CVSS 9.8, exploitation and fixed versions confirmed. NEW: Golden Owl report on energy networks (The National); there is NO evidence Iran has used the access on sale. No KEV additions newer than HaloPSA found (two searches); the CISA catalog page gave a client error.
+- MMA: nothing newer found (two searches). ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 5:42 PM edition were removed.
+- FETCH NOTE: CNN and NBC live pages are blocked by robots.txt; Axios pages could not be opened.
+- SANDBOX NOTE: /tmp is still full of old db_* clones owned by another user; clone into the home directory instead.
+- NEXT RUN: lead with the latest on the strikes, Khamenei's condition, Hormuz and Sunday's Tehran talks. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
+- NOTE: only parts of the top blocks and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
