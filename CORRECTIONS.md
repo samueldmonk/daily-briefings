@@ -30374,3 +30374,14 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is full of old db_* clones owned by another user; clone into the home directory.
 - NEXT RUN: lead with Khamenei's condition, damage, Hormuz and bitcoin. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
 - NOTE: only parts of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1933; markets CLOSED for New Year's Day; outside the 8 AM–6 PM window)
+- IRAN, NEW: two unnamed U.S. officials told CBS News that Mojtaba Khamenei was a target (read through the Middle East Forum brief, as of about 6:45 PM ET). His condition is still NOT known; neither government has publicly confirmed an attempt. Explosions reported in 12 cities; two civilian buildings in Mashhad hit, per Iranian state TV. Hits on U.S. bases NOT confirmed; an undated item about interceptions near a base in Jordan was not used.
+- MARKETS, NEW: bitcoin near $47,400, down about 4%, low $47,021 (Bloomingbit, 6:44 PM ET). No oil price since the strikes. Dec 31 index closes seen again in search results.
+- CYBER: no KEV additions newer than HaloPSA found (one search); due date Jan 3 re-confirmed (The Hacker News, copy saved 6:24 AM ET).
+- MMA: nothing newer found (two searches). ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 7:22 PM edition were removed.
+- FETCH NOTE: npr.org is blocked by robots.txt; the CBS live page could not be opened.
+- SANDBOX NOTE: /tmp is full of old db_* clones owned by another user; clone into the home directory.
+- NEXT RUN: lead with Khamenei's condition, damage, Hormuz and bitcoin. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
+- NOTE: only parts of this file were read. Unchanged page items were carried, not re-verified.
