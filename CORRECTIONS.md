@@ -30364,3 +30364,13 @@ deleting and report how many days were removed.
 - SANDBOX NOTE: /tmp is still full of old db_* clones owned by another user; clone into the home directory instead.
 - NEXT RUN: lead with the latest on the strikes, Khamenei's condition, Hormuz and Sunday's Tehran talks. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
 - NOTE: only parts of the top blocks and the last run logs of this file were read. Unchanged page items were carried, not re-verified.
+
+## Run log — added 2027-01-01 (Friday, AFTERNOON EDITION, archive stamp 2027-01-01-1922; markets CLOSED for New Year's Day; outside the 8 AM–6 PM window)
+- IRAN, NEW: campaign named Operation True Alliance (Israeli military); Iran's airspace closed until 8 AM local Saturday, Israel's and Iraq's also closed; incoming speaker Jeffries says the House will advance "binding legislation" early next week (no date given). Khamenei's fate is NOT established: i24News alone says the attempt succeeded; do NOT write that he was killed.
+- MARKETS, NEW: bitcoin fell from about $49,600 to below $47,500 as strike reports came in (UkrMedia News, Bybit futures; Global Eye 24 gives about $47,400 at 6:13 PM ET). No oil price since the strikes. Dec 31 index closes seen again in search results.
+- CYBER: no KEV additions newer than HaloPSA found; no CISA alert tied to the strikes found. CISA's catalog page could not be opened.
+- MMA: nothing newer found (three searches). ESPN champions page (copy saved 8:52 PM ET, Dec 31): all 11 belts match (Van 1 = known lag). Odds NOT refreshed.
+- TAGS: "New" tags from the 7:09 PM edition were removed.
+- SANDBOX NOTE: /tmp is full of old db_* clones owned by another user; clone into the home directory.
+- NEXT RUN: lead with Khamenei's condition, damage, Hormuz and bitcoin. KEV: the Jan 1 batch becomes overdue on Jan 2, when Trellix x3, vCenter and PaperCut x2 fall due; HaloPSA Jan 3. Change "today" wording.
+- NOTE: only parts of this file were read. Unchanged page items were carried, not re-verified.
